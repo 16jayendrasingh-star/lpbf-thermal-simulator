@@ -1,0 +1,32 @@
+import json
+from pathlib import Path
+
+from streamlit.testing.v1 import AppTest
+
+
+def test_saved_and_live_views():
+    app = AppTest.from_file("../app/main.py", default_timeout=45).run()
+    assert not app.exception
+    b = json.loads(Path("docs/runs.json").read_text())["B"]["outputs"]
+    assert app.metric[0].value == f"{b['width_m'] * 1e6:.1f} µm"
+    app.number_input[0].set_value(90.0)
+    app.number_input[1].set_value(1.2)
+    app.button[0].click().run()
+    assert not app.exception and not app.error
+    assert app.metric[0].value != f"{b['width_m'] * 1e6:.1f} µm"
+    for page in (
+        "Process map",
+        "Search",
+        "Experiment",
+        "Transfer study",
+        "Replication",
+    ):
+        app.segmented_control[0].set_value(page).run()
+        assert not app.exception and not app.error
+        if page == "Search":
+            assert len(app.dataframe) == 3
+            assert len(app.dataframe[1].value) == 3
+            assert len(app.dataframe[2].value) == 18
+        if page == "Replication":
+            assert len(app.dataframe) == 1
+            assert len(app.dataframe[0].value) == 14

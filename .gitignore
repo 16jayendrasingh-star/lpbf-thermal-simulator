@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+results/
+data/raw/
+*.npz
+*.egg-info/
+dist/
+!docs/demo.npz

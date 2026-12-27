@@ -1,0 +1,446 @@
+[
+  {
+    "case": "A",
+    "mesh_um": 3.5,
+    "step_us": 0.35,
+    "frames": [
+      {
+        "position_um": 560,
+        "blur_um": 0.0,
+        "cooling_MK_s": 3.3141232282718525
+      },
+      {
+        "position_um": 560,
+        "blur_um": 2.9,
+        "cooling_MK_s": 3.162842389175793
+      },
+      {
+        "position_um": 660,
+        "blur_um": 0.0,
+        "cooling_MK_s": 3.3185313693715863
+      },
+      {
+        "position_um": 660,
+        "blur_um": 2.9,
+        "cooling_MK_s": 3.165558534507958
+      },
+      {
+        "position_um": 760,
+        "blur_um": 0.0,
+        "cooling_MK_s": 3.2898335361676785
+      },
+      {
+        "position_um": 760,
+        "blur_um": 2.9,
+        "cooling_MK_s": 3.137498587871716
+      }
+    ]
+  },
+  {
+    "case": "B",
+    "mesh_um": 3.5,
+    "step_us": 0.35,
+    "frames": [
+      {
+        "position_um": 560,
+        "blur_um": 0.0,
+        "cooling_MK_s": 5.258373079685467
+      },
+      {
+        "position_um": 560,
+        "blur_um": 2.9,
+        "cooling_MK_s": 5.069793153362088
+      },
+      {
+        "position_um": 660,
+        "blur_um": 0.0,
+        "cooling_MK_s": 5.213257948937793
+      },
+      {
+        "position_um": 660,
+        "blur_um": 2.9,
+        "cooling_MK_s": 5.027388865973997
+      },
+      {
+        "position_um": 760,
+        "blur_um": 0.0,
+        "cooling_MK_s": 5.230196943888816
+      },
+      {
+        "position_um": 760,
+        "blur_um": 2.9,
+        "cooling_MK_s": 5.052269707230201
+      }
+    ]
+  },
+  {
+    "case": "C",
+    "mesh_um": 3.5,
+    "step_us": 0.35,
+    "frames": [
+      {
+        "position_um": 560,
+        "blur_um": 0.0,
+        "cooling_MK_s": 6.569794156520676
+      },
+      {
+        "position_um": 560,
+        "blur_um": 2.9,
+        "cooling_MK_s": 6.410346322599546
+      },
+      {
+        "position_um": 660,
+        "blur_um": 0.0,
+        "cooling_MK_s": 6.572986847019576
+      },
+      {
+        "position_um": 660,
+        "blur_um": 2.9,
+        "cooling_MK_s": 6.393605459194069
+      },
+      {
+        "position_um": 760,
+        "blur_um": 0.0,
+        "cooling_MK_s": 6.563647653541665
+      },
+      {
+        "position_um": 760,
+        "blur_um": 2.9,
+        "cooling_MK_s": 6.404390054073511
+      }
+    ]
+  },
+  {
+    "case": "A",
+    "mesh_um": 4.2,
+    "step_us": 0.35,
+    "frames": [
+      {
+        "position_um": 560,
+        "blur_um": 0.0,
+        "cooling_MK_s": 3.2632341511748924
+      },
+      {
+        "position_um": 560,
+        "blur_um": 2.9,
+        "cooling_MK_s": 3.118552175591948
+      },
+      {
+        "position_um": 660,
+        "blur_um": 0.0,
+        "cooling_MK_s": 3.2895202283454195
+      },
+      {
+        "position_um": 660,
+        "blur_um": 2.9,
+        "cooling_MK_s": 3.137844741313231
+      },
+      {
+        "position_um": 760,
+        "blur_um": 0.0,
+        "cooling_MK_s": 3.269506261015381
+      },
+      {
+        "position_um": 760,
+        "blur_um": 2.9,
+        "cooling_MK_s": 3.11573108384117
+      }
+    ]
+  },
+  {
+    "case": "B",
+    "mesh_um": 4.2,
+    "step_us": 0.35,
+    "frames": [
+      {
+        "position_um": 560,
+        "blur_um": 0.0,
+        "cooling_MK_s": 5.193691303673828
+      },
+      {
+        "position_um": 560,
+        "blur_um": 2.9,
+        "cooling_MK_s": 5.005851791810329
+      },
+      {
+        "position_um": 660,
+        "blur_um": 0.0,
+        "cooling_MK_s": 5.137764348963585
+      },
+      {
+        "position_um": 660,
+        "blur_um": 2.9,
+        "cooling_MK_s": 4.961132989284916
+      },
+      {
+        "position_um": 760,
+        "blur_um": 0.0,
+        "cooling_MK_s": 5.145356241286925
+      },
+      {
+        "position_um": 760,
+        "blur_um": 2.9,
+        "cooling_MK_s": 4.978627051008695
+      }
+    ]
+  },
+  {
+    "case": "C",
+    "mesh_um": 4.2,
+    "step_us": 0.35,
+    "frames": [
+      {
+        "position_um": 560,
+        "blur_um": 0.0,
+        "cooling_MK_s": 6.4587698420116695
+      },
+      {
+        "position_um": 560,
+        "blur_um": 2.9,
+        "cooling_MK_s": 6.310345224237254
+      },
+      {
+        "position_um": 660,
+        "blur_um": 0.0,
+        "cooling_MK_s": 6.4384883393611005
+      },
+      {
+        "position_um": 660,
+        "blur_um": 2.9,
+        "cooling_MK_s": 6.276880491652629
+      },
+      {
+        "position_um": 760,
+        "blur_um": 0.0,
+        "cooling_MK_s": 6.448863159585509
+      },
+      {
+        "position_um": 760,
+        "blur_um": 2.9,
+        "cooling_MK_s": 6.295496920262248
+      }
+    ]
+  },
+  {
+    "case": "A",
+    "mesh_um": 5,
+    "step_us": 0.5,
+    "frames": [
+      {
+        "position_um": 560,
+        "blur_um": 0.0,
+        "cooling_MK_s": 3.214681865128459
+      },
+      {
+        "position_um": 560,
+        "blur_um": 2.9,
+        "cooling_MK_s": 3.077247713535541
+      },
+      {
+        "position_um": 660,
+        "blur_um": 0.0,
+        "cooling_MK_s": 3.238559339519692
+      },
+      {
+        "position_um": 660,
+        "blur_um": 2.9,
+        "cooling_MK_s": 3.067181168721983
+      },
+      {
+        "position_um": 760,
+        "blur_um": 0.0,
+        "cooling_MK_s": 3.189362166279678
+      },
+      {
+        "position_um": 760,
+        "blur_um": 2.9,
+        "cooling_MK_s": 3.049609265291256
+      }
+    ]
+  },
+  {
+    "case": "B",
+    "mesh_um": 5,
+    "step_us": 0.5,
+    "frames": [
+      {
+        "position_um": 560,
+        "blur_um": 0.0,
+        "cooling_MK_s": 5.0601876780882415
+      },
+      {
+        "position_um": 560,
+        "blur_um": 2.9,
+        "cooling_MK_s": 4.894580236328706
+      },
+      {
+        "position_um": 660,
+        "blur_um": 0.0,
+        "cooling_MK_s": 5.039507785481441
+      },
+      {
+        "position_um": 660,
+        "blur_um": 2.9,
+        "cooling_MK_s": 4.859886104029949
+      },
+      {
+        "position_um": 760,
+        "blur_um": 0.0,
+        "cooling_MK_s": 5.042051002070013
+      },
+      {
+        "position_um": 760,
+        "blur_um": 2.9,
+        "cooling_MK_s": 4.87671266355833
+      }
+    ]
+  },
+  {
+    "case": "C",
+    "mesh_um": 5,
+    "step_us": 0.5,
+    "frames": [
+      {
+        "position_um": 560,
+        "blur_um": 0.0,
+        "cooling_MK_s": 6.354137195310709
+      },
+      {
+        "position_um": 560,
+        "blur_um": 2.9,
+        "cooling_MK_s": 6.197149705296647
+      },
+      {
+        "position_um": 660,
+        "blur_um": 0.0,
+        "cooling_MK_s": 6.310749967585003
+      },
+      {
+        "position_um": 660,
+        "blur_um": 2.9,
+        "cooling_MK_s": 6.159554487538385
+      },
+      {
+        "position_um": 760,
+        "blur_um": 0.0,
+        "cooling_MK_s": 6.351179484660456
+      },
+      {
+        "position_um": 760,
+        "blur_um": 2.9,
+        "cooling_MK_s": 6.189554376926573
+      }
+    ]
+  },
+  {
+    "case": "A",
+    "mesh_um": 5,
+    "step_us": 0.25,
+    "frames": [
+      {
+        "position_um": 560,
+        "blur_um": 0.0,
+        "cooling_MK_s": 3.2103182376174035
+      },
+      {
+        "position_um": 560,
+        "blur_um": 2.9,
+        "cooling_MK_s": 3.0732375153226363
+      },
+      {
+        "position_um": 660,
+        "blur_um": 0.0,
+        "cooling_MK_s": 3.230512843737221
+      },
+      {
+        "position_um": 660,
+        "blur_um": 2.9,
+        "cooling_MK_s": 3.060965553424489
+      },
+      {
+        "position_um": 760,
+        "blur_um": 0.0,
+        "cooling_MK_s": 3.184502333413754
+      },
+      {
+        "position_um": 760,
+        "blur_um": 2.9,
+        "cooling_MK_s": 3.0452544283572824
+      }
+    ]
+  },
+  {
+    "case": "B",
+    "mesh_um": 5,
+    "step_us": 0.25,
+    "frames": [
+      {
+        "position_um": 560,
+        "blur_um": 0.0,
+        "cooling_MK_s": 5.042200370068989
+      },
+      {
+        "position_um": 560,
+        "blur_um": 2.9,
+        "cooling_MK_s": 4.878722571823491
+      },
+      {
+        "position_um": 660,
+        "blur_um": 0.0,
+        "cooling_MK_s": 5.026146760817249
+      },
+      {
+        "position_um": 660,
+        "blur_um": 2.9,
+        "cooling_MK_s": 4.84815414758849
+      },
+      {
+        "position_um": 760,
+        "blur_um": 0.0,
+        "cooling_MK_s": 5.02297610591113
+      },
+      {
+        "position_um": 760,
+        "blur_um": 2.9,
+        "cooling_MK_s": 4.860196389693756
+      }
+    ]
+  },
+  {
+    "case": "C",
+    "mesh_um": 5,
+    "step_us": 0.25,
+    "frames": [
+      {
+        "position_um": 560,
+        "blur_um": 0.0,
+        "cooling_MK_s": 6.330645969033232
+      },
+      {
+        "position_um": 560,
+        "blur_um": 2.9,
+        "cooling_MK_s": 6.177051829751602
+      },
+      {
+        "position_um": 660,
+        "blur_um": 0.0,
+        "cooling_MK_s": 6.287789725419244
+      },
+      {
+        "position_um": 660,
+        "blur_um": 2.9,
+        "cooling_MK_s": 6.137345320215289
+      },
+      {
+        "position_um": 760,
+        "blur_um": 0.0,
+        "cooling_MK_s": 6.327210866692583
+      },
+      {
+        "position_um": 760,
+        "blur_um": 2.9,
+        "cooling_MK_s": 6.171194603827708
+      }
+    ]
+  }
+]

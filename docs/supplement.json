@@ -1,0 +1,285 @@
+{
+  "url": "https://data.nist.gov/od/ds/mds2-2923/Master_TrackList_Measurements.xlsx",
+  "sha256": "6cd32669f5c84cdb9e90890ba40ddc5548c85b0dbb95cf038f2f6fc69da67a52",
+  "rows": {
+    "8": {
+      "machine": "AMMT",
+      "diameter_um": 50,
+      "n": 4,
+      "width_um": 105.54,
+      "width_U_um": 4.956485784530719,
+      "depth_um": 154.263,
+      "depth_U_um": 16.365007804251178
+    },
+    "9": {
+      "machine": "AMMT",
+      "diameter_um": 80,
+      "n": 2,
+      "width_um": 142.31349999999998,
+      "width_U_um": 13.176781894808808,
+      "depth_um": 93.5585,
+      "depth_U_um": 10.948881103269912
+    },
+    "10": {
+      "machine": "AMMT",
+      "diameter_um": 122,
+      "n": 2,
+      "width_um": 124.14750000000001,
+      "width_U_um": 7.221653454302638,
+      "depth_um": 50.539500000000004,
+      "depth_U_um": 5.1942446619955245
+    },
+    "11": {
+      "machine": "AMMT",
+      "diameter_um": 144,
+      "n": 2,
+      "width_um": 121.15450000000001,
+      "width_U_um": 9.524490976261196,
+      "depth_um": 41.426,
+      "depth_U_um": 4.689133150636696
+    },
+    "12": {
+      "machine": "AMMT",
+      "diameter_um": 167,
+      "n": 4,
+      "width_um": 135.788,
+      "width_U_um": 6.426800193788286,
+      "depth_um": 37.291250000000005,
+      "depth_U_um": 4.17620712220988
+    },
+    "13": {
+      "machine": "AMMT",
+      "diameter_um": 211,
+      "n": 2,
+      "width_um": 154.4225,
+      "width_U_um": 9.549323517043542,
+      "depth_um": 31.802500000000002,
+      "depth_U_um": 5.199611951485324
+    },
+    "14": {
+      "machine": "AMMT",
+      "diameter_um": 256,
+      "n": 2,
+      "width_um": 167.83749999999998,
+      "width_U_um": 11.98411887582568,
+      "depth_um": 28.193,
+      "depth_U_um": 6.272990414753079
+    },
+    "42": {
+      "machine": "EOS M270",
+      "diameter_um": 122.222,
+      "n": 2,
+      "width_um": 121.792,
+      "width_U_um": 6.419059746933657,
+      "depth_um": 72.1445,
+      "depth_U_um": 8.799383263600076
+    },
+    "43": {
+      "machine": "EOS M270",
+      "diameter_um": 124.86906019393147,
+      "n": 2,
+      "width_um": 123.38499999999999,
+      "width_U_um": 13.584981209196576,
+      "depth_um": 50.0295,
+      "depth_U_um": 6.519699138241657
+    },
+    "44": {
+      "machine": "EOS M270",
+      "diameter_um": 144.444,
+      "n": 2,
+      "width_um": 122.5565,
+      "width_U_um": 7.910892681358335,
+      "depth_um": 47.926,
+      "depth_U_um": 9.283929526484782
+    },
+    "45": {
+      "machine": "EOS M270",
+      "diameter_um": 146.24673659731,
+      "n": 4,
+      "width_um": 136.95975,
+      "width_U_um": 10.88150551406262,
+      "depth_um": 42.1905,
+      "depth_U_um": 5.819495767623714
+    },
+    "47": {
+      "machine": "EOS M270",
+      "diameter_um": 153.7046493982775,
+      "n": 2,
+      "width_um": 143.58800000000002,
+      "width_U_um": 7.740956346833645,
+      "depth_um": 34.605999999999995,
+      "depth_U_um": 6.237798933372571
+    },
+    "48": {
+      "machine": "EOS M270",
+      "diameter_um": 166.666,
+      "n": 2,
+      "width_um": 134.793,
+      "width_U_um": 6.822148237227331,
+      "depth_um": 43.6565,
+      "depth_U_um": 5.863672805062455
+    },
+    "49": {
+      "machine": "EOS M270",
+      "diameter_um": 188.888,
+      "n": 8,
+      "width_um": 149.97825,
+      "width_U_um": 8.387836668693948,
+      "depth_um": 38.234500000000004,
+      "depth_U_um": 5.5029817288854055
+    },
+    "51": {
+      "machine": "EOS M270",
+      "diameter_um": 192.87330191239622,
+      "n": 2,
+      "width_um": 148.6865,
+      "width_U_um": 7.120115118025056,
+      "depth_um": 39.004000000000005,
+      "depth_U_um": 5.787396228391489
+    },
+    "52": {
+      "machine": "EOS M270",
+      "diameter_um": 196.87477823950917,
+      "n": 2,
+      "width_um": 155.746,
+      "width_U_um": 7.855030693460085,
+      "depth_um": 41.617000000000004,
+      "depth_U_um": 8.447380827570402
+    },
+    "56": {
+      "machine": "EOS M270",
+      "diameter_um": 199.28302260368136,
+      "n": 2,
+      "width_um": 156.8825,
+      "width_U_um": 7.83935645066616,
+      "depth_um": 35.2485,
+      "depth_U_um": 5.269612339910879
+    },
+    "57": {
+      "machine": "EOS M270",
+      "diameter_um": 200.89146246865926,
+      "n": 2,
+      "width_um": 154.29500000000002,
+      "width_U_um": 9.301366104586796,
+      "depth_um": 35.69,
+      "depth_U_um": 5.7399069303287495
+    },
+    "58": {
+      "machine": "EOS M270",
+      "diameter_um": 204.92246033173816,
+      "n": 2,
+      "width_um": 156.78050000000002,
+      "width_U_um": 8.698560071561333,
+      "depth_um": 35.69,
+      "depth_U_um": 5.7399069303287495
+    },
+    "59": {
+      "machine": "EOS M270",
+      "diameter_um": 208.9669434951474,
+      "n": 2,
+      "width_um": 159.3295,
+      "width_U_um": 20.851179456555652,
+      "depth_um": 36.646,
+      "depth_U_um": 8.941192779564924
+    },
+    "60": {
+      "machine": "EOS M270",
+      "diameter_um": 211.11,
+      "n": 2,
+      "width_um": 160.477,
+      "width_U_um": 7.543447274456153,
+      "depth_um": 35.2435,
+      "depth_U_um": 5.348087093971919
+    },
+    "61": {
+      "machine": "EOS M270",
+      "diameter_um": 213.02414386325015,
+      "n": 2,
+      "width_um": 166.659,
+      "width_U_um": 8.448357167093736,
+      "depth_um": 34.2875,
+      "depth_U_um": 7.586593092656344
+    },
+    "62": {
+      "machine": "EOS M270",
+      "diameter_um": 221.17389463413082,
+      "n": 2,
+      "width_um": 168.316,
+      "width_U_um": 7.787789738415131,
+      "depth_um": 36.837,
+      "depth_U_um": 5.64362300604851
+    },
+    "63": {
+      "machine": "EOS M270",
+      "diameter_um": 229.36658899083255,
+      "n": 2,
+      "width_um": 175.45499999999998,
+      "width_U_um": 14.663822159882994,
+      "depth_um": 29.369,
+      "depth_U_um": 8.701607440262748
+    },
+    "64": {
+      "machine": "EOS M270",
+      "diameter_um": 233.332,
+      "n": 2,
+      "width_um": 169.272,
+      "width_U_um": 8.007849331674521,
+      "depth_um": 35.18,
+      "depth_U_um": 5.298616115185173
+    },
+    "65": {
+      "machine": "EOS M270",
+      "diameter_um": 237.5977847153681,
+      "n": 2,
+      "width_um": 184.624,
+      "width_U_um": 11.019076737064509,
+      "depth_um": 30.585,
+      "depth_U_um": 4.918668388048132
+    },
+    "66": {
+      "machine": "EOS M270",
+      "diameter_um": 245.86361491020244,
+      "n": 2,
+      "width_um": 186.217,
+      "width_U_um": 8.594912081496588,
+      "depth_um": 29.814500000000002,
+      "depth_U_um": 5.376398271729971
+    },
+    "68": {
+      "machine": "EOS M270",
+      "diameter_um": 254.16070044457155,
+      "n": 2,
+      "width_um": 183.23399999999998,
+      "width_U_um": 10.656524507755067,
+      "depth_um": 28.262500000000003,
+      "depth_U_um": 4.789502208760844
+    },
+    "69": {
+      "machine": "EOS M270",
+      "diameter_um": 255.55400000000003,
+      "n": 2,
+      "width_um": 179.023,
+      "width_U_um": 8.160882482094937,
+      "depth_um": 32.6305,
+      "depth_U_um": 5.236627250313411
+    },
+    "70": {
+      "machine": "EOS M270",
+      "diameter_um": 277.776,
+      "n": 2,
+      "width_um": 185.26850000000002,
+      "width_U_um": 30.16158405640743,
+      "depth_um": 27.4685,
+      "depth_U_um": 4.736765977823794
+    },
+    "71": {
+      "machine": "EOS M270",
+      "diameter_um": 322.22,
+      "n": 4,
+      "width_um": 189.34725,
+      "width_U_um": 10.642717522603673,
+      "depth_um": 20.936,
+      "depth_U_um": 4.748916176643303
+    }
+  }
+}

@@ -1,0 +1,49 @@
+# Model card — IN625 single-track LPBF thermal simulator
+
+## Overview
+
+A reproducible CPU-based 3D transient heat-conduction suite for single straight laser scans on bare Inconel 625 (IN625) plate. Three solver variants are preserved side-by-side so baselines remain comparable:
+
+| Variant | Module | Discretization & physics | Role |
+|---|---|---|---|
+| Reference / app control | `src/lpbf/solver.py` + `material.py` | Uniform explicit FVM half-domain, enthalpy inversion, `k(T)`/`c_p(T)` held flat above datasheet limits, latent heat 290 kJ/kg (constant-property mode when `latent_J_kg = 0`), optional top convection, cooldown | Baseline study, CLI, process map, discrete search replay, Streamlit live solve |
+| Compiled transfer variant | `src/lpbf/research.py` | Numba-compiled insulated half-domain, no cooldown, surface or half-normal depth-distributed Gaussian source | B-only calibration, 63/189-point transfer grid and three-fold check (agrees with reference surface solver within `10^-8` K) |
+| Nonuniform surface-loss variant | `src/lpbf/resolved.py` | Nonuniform explicit FVM (uniform core + 18% expansion), reconstructed face temperatures, optional liquid `c_p`/`k` blend, coupled radiative + Clausius–Clapeyron evaporative flux | Mesh-refinement check, temporal vs. spatial cooling, 31-setting supplemental comparison, virtual camera study |
+
+## Intended use
+
+- Research and educational exploration of 3D transient conduction, enthalpy phase-change numerics, mesh/time convergence, energy accounting, calibration transfer, and equal-budget search comparison.
+- Demonstrating failure-visible scientific workflows: explicit energy residuals, warning flags, cached manifests, and separation of calibration from evaluation.
+
+## Out-of-scope uses (do not use for)
+
+- Qualifying LPBF machine parameters, certifying parts, or recommending production laser settings.
+- Predicting defect-free printing, keyhole formation/stability, lack-of-fusion porosity, spatter, denudation, or residual stress.
+- Replacing thermography, metallography, or multiphysics CFD/free-surface models.
+
+## Omitted physics
+
+All variants omit melt-pool fluid flow (Marangoni/buoyancy convection), free-surface deformation, recoil pressure, keyhole multiple reflections, plume/plasma attenuation, vapor mass removal from geometry, powder-bed dynamics and porosity, solid-state phase transformations, alloy composition variation, and mechanical stress/distortion. Density is fixed at 8440 kg/m³.
+
+## Evaluation data and calibration status
+
+- **NIST AMB2018-02 AMMT A, B, C** ([Lane et al., pub_id 927485](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=927485)): bare IN625, corrected powers (137.9 / 179.2 W), 170 µm D4σ beam. Originally B guided development; in the transfer study, absorptivity `A` (and optional depth spread `σ`) were fitted on B only, with A and C already observed in earlier work. **Retrospective, not blind validation.**
+- **NIST mds2-2923 supplemental tracks** ([Weaver et al., 2023](https://doi.org/10.18434/mds2-2923)): 7 AMMT and 24 EOS M270 IN625 settings at 195 W and 800 mm/s (`D4σ ≥ 120 µm` for EOS M270), evaluated with frozen `A = 0.30` and protocol written before reading outcome columns. Now observed; cannot serve as blind evidence for future fits.
+- **Independent laboratory replication** and **matched raw AMMT camera frames** remain open external future work. No synthetic or retrospective dataset is substituted for blind validation. Any future evaluation should freeze the model, extraction rules, and comparison protocol before inspecting the new dataset (following the template of [replication-protocol.md](replication-protocol.md)).
+
+## Key quantitative behavior and known failures
+
+- **Baseline (`A = 0.35`, insulated, 10 µm):** width overpredicted by +12 to +24 µm across A–C; B depth within 1.0%, A/C depths off by +12.8% and −12.4%.
+- **Surface fit (`A = 0.30`, insulated, 10 µm):** cut A/C mean absolute width error from 18.01 to 5.48 µm and depth error from 4.54 to 3.40 µm; adding depth spread `σ` improved B but worsened A/C transfer.
+- **Supplemental 31-setting check (`A = 0.30`, 5 µm core):** insulated width/depth MAE of 11.92/25.64 µm (AMMT, 7 settings) and 9.11/7.90 µm (EOS M270, 24 settings). Adding surface vaporization and radiation lowered peak temperatures yet worsened depth MAE to 36.91 µm (AMMT) and 11.52 µm (EOS M270). Extreme narrow-beam AMMT track (50 µm, measured 154.3 µm deep) collapsed to 47.7 µm insulated / 21.3 µm with losses — clear conduction-model breakdown.
+- **Cooling rates:** temporal fixed-point cooling stabilized within <2% between 4.2 and 3.5 µm meshes, and virtual camera exposure/blur lowered estimates, yet blurred rates (3.16–6.40 MK/s) remained 2.7–4.7× the reported AMMT means (1.08–1.90 MK/s).
+- **High-temperature & extrapolation flags:** all A–C runs exceed the 3186.15 K nickel boiling proxy (a diagnostic, not measured alloy boiling) and extrapolate Special Metals `k(T)`/`c_p(T)` above 982/1093 °C. Peak temperatures are never silently clamped.
+
+## Uncertainty and warnings
+
+Runs report explicit warning flags (`high_temperature`, `properties_extrapolated`, `outer_boundary_heating`, `section_still_hot`) and discrete energy residuals (`< 2 × 10^-9` across campaign runs, `< 1.4 × 10^-10` across the 39 baseline runs). Geometry agreement never implies thermal peak or cooling accuracy; five B-compatible grid pairs span 3049–3277 K on A, straddling the boiling proxy.
+
+## Compute profile and licensing
+
+- CPU-only, Python 3.12 (`uv.lock`), no GPU required. Single 10 µm baseline run takes ~0.4 s constant-property; nonuniform 3.5–5 µm runs use Numba and multi-threading with atomic disk caches under `results/`.
+- **Code license:** MIT License — see [LICENSE](../LICENSE). Third-party data, publications, and dependencies retain their own terms; see [notices.md](notices.md) and [data/README.md](../data/README.md).

@@ -1,0 +1,372 @@
+[
+  {
+    "name": "constant_20um",
+    "probe_K": 1422.5062169177227,
+    "cooling_K_s": 2754395.6683286135,
+    "shape_zyx": [
+      15,
+      15,
+      71
+    ],
+    "steps": 1001,
+    "actual_dt_s": 9.99000999000999e-07,
+    "peak_cell_K": 3700.829371217131,
+    "boundary_peak_K": 305.7505587499021,
+    "max_missing_power_fraction": 1.819322470453244e-12,
+    "absorbed_J": 0.06272,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.06271999999989454,
+    "relative_energy_residual": -1.6813984303504792e-12,
+    "width_m": 0.00013846696042507813,
+    "depth_m": 4.044939468393162e-05,
+    "warnings": [
+      "high_temperature"
+    ],
+    "runtime_s": 0.16701922500033106,
+    "error_K": 37.53762313734069
+  },
+  {
+    "name": "constant_10um",
+    "probe_K": 1424.7352003270285,
+    "cooling_K_s": 2765997.8737503844,
+    "shape_zyx": [
+      30,
+      30,
+      141
+    ],
+    "steps": 1001,
+    "actual_dt_s": 9.99000999000999e-07,
+    "peak_cell_K": 4552.601498534969,
+    "boundary_peak_K": 305.13455130297694,
+    "max_missing_power_fraction": 2.0131674105527964e-12,
+    "absorbed_J": 0.06272,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.06271999999989443,
+    "relative_energy_residual": -1.683168556346374e-12,
+    "width_m": 0.00014833938885692964,
+    "depth_m": 3.9738882530774356e-05,
+    "warnings": [
+      "high_temperature"
+    ],
+    "runtime_s": 2.7368473850001465,
+    "error_K": 39.76660654664647
+  },
+  {
+    "name": "constant_7um",
+    "probe_K": 1400.4873034647542,
+    "cooling_K_s": 2773021.177249378,
+    "shape_zyx": [
+      43,
+      43,
+      201
+    ],
+    "steps": 1001,
+    "actual_dt_s": 9.99000999000999e-07,
+    "peak_cell_K": 4839.101781617983,
+    "boundary_peak_K": 304.8014348867655,
+    "max_missing_power_fraction": 1.8494095144205858e-12,
+    "absorbed_J": 0.06272,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.06271999999991068,
+    "relative_energy_residual": -1.4240663636972871e-12,
+    "width_m": 0.00015094843627515688,
+    "depth_m": 3.9501728322854805e-05,
+    "warnings": [
+      "high_temperature"
+    ],
+    "runtime_s": 10.595949354999902,
+    "error_K": 15.518709684372197
+  },
+  {
+    "name": "constant_base",
+    "probe_K": 1427.0077254692396,
+    "cooling_K_s": 2767271.440273831,
+    "shape_zyx": [
+      30,
+      30,
+      141
+    ],
+    "steps": 501,
+    "actual_dt_s": 1.9960079840319363e-06,
+    "peak_cell_K": 4557.377672994578,
+    "boundary_peak_K": 305.1108125331475,
+    "max_missing_power_fraction": 1.9908519277578307e-12,
+    "absorbed_J": 0.06272,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.06271999999989443,
+    "relative_energy_residual": -1.683168556346374e-12,
+    "width_m": 0.00014836437714532816,
+    "depth_m": 3.980384639070042e-05,
+    "warnings": [
+      "high_temperature"
+    ],
+    "runtime_s": 1.3475677160004125,
+    "error_K": 42.03913168885765
+  },
+  {
+    "name": "constant_half",
+    "probe_K": 1423.6146717175368,
+    "cooling_K_s": 2765360.5387228667,
+    "shape_zyx": [
+      30,
+      30,
+      141
+    ],
+    "steps": 2001,
+    "actual_dt_s": 4.997501249375312e-07,
+    "peak_cell_K": 4550.236151113167,
+    "boundary_peak_K": 305.1464171538729,
+    "max_missing_power_fraction": 2.024713730008898e-12,
+    "absorbed_J": 0.06271999999999998,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.0627199999998945,
+    "relative_energy_residual": -1.6818409618494533e-12,
+    "width_m": 0.00014832734858082273,
+    "depth_m": 3.970650257430467e-05,
+    "warnings": [
+      "high_temperature"
+    ],
+    "runtime_s": 5.737143734999336,
+    "error_K": 38.646077937154814
+  },
+  {
+    "name": "constant_long",
+    "probe_K": 1075.2726830704396,
+    "cooling_K_s": 2762409.3420068235,
+    "shape_zyx": [
+      30,
+      30,
+      221
+    ],
+    "steps": 1001,
+    "actual_dt_s": 1.998001998001998e-06,
+    "peak_cell_K": 4557.387302269589,
+    "boundary_peak_K": 336.4356681600972,
+    "max_missing_power_fraction": 1.9908519277578307e-12,
+    "absorbed_J": 0.12544,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.12543999999978914,
+    "relative_energy_residual": -1.6809558988515056e-12,
+    "width_m": 0.00014836445941722313,
+    "depth_m": 3.9803946145642775e-05,
+    "warnings": [
+      "high_temperature"
+    ],
+    "runtime_s": 4.741469304999555,
+    "error_K": -3.5136685813617987
+  },
+  {
+    "name": "constant_wide",
+    "probe_K": 1427.0077254692396,
+    "cooling_K_s": 2767271.440319283,
+    "shape_zyx": [
+      45,
+      45,
+      171
+    ],
+    "steps": 501,
+    "actual_dt_s": 1.9960079840319363e-06,
+    "peak_cell_K": 4557.377672994578,
+    "boundary_peak_K": 298.1674115678246,
+    "max_missing_power_fraction": 2.220446049250313e-16,
+    "absorbed_J": 0.06272,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.0627200000000003,
+    "relative_energy_residual": 4.867846488710428e-15,
+    "width_m": 0.000148364377145328,
+    "depth_m": 3.980384639070037e-05,
+    "warnings": [
+      "high_temperature"
+    ],
+    "runtime_s": 4.767131979999249,
+    "error_K": 42.03913168885765
+  },
+  {
+    "name": "phase_20um",
+    "probe_K": 1416.6805454226558,
+    "cooling_K_s": null,
+    "shape_zyx": [
+      15,
+      15,
+      71
+    ],
+    "steps": 1001,
+    "actual_dt_s": 9.99000999000999e-07,
+    "peak_cell_K": 3234.411748771314,
+    "boundary_peak_K": 302.6370760708914,
+    "max_missing_power_fraction": 1.819322470453244e-12,
+    "absorbed_J": 0.06272,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.06271999999989453,
+    "relative_energy_residual": -1.681619696099966e-12,
+    "width_m": 0.00013722482370534175,
+    "depth_m": 3.675806161371508e-05,
+    "warnings": [
+      "properties_extrapolated",
+      "high_temperature",
+      "section_still_hot"
+    ],
+    "runtime_s": 0.3810881299996254
+  },
+  {
+    "name": "phase_10um",
+    "probe_K": 1353.6635302731936,
+    "cooling_K_s": null,
+    "shape_zyx": [
+      30,
+      30,
+      141
+    ],
+    "steps": 1001,
+    "actual_dt_s": 9.99000999000999e-07,
+    "peak_cell_K": 3917.5645058040723,
+    "boundary_peak_K": 301.8970487652493,
+    "max_missing_power_fraction": 2.0131674105527964e-12,
+    "absorbed_J": 0.06272,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.06271999999989435,
+    "relative_energy_residual": -1.684496150843295e-12,
+    "width_m": 0.0001465967081440514,
+    "depth_m": 3.632652103507842e-05,
+    "warnings": [
+      "properties_extrapolated",
+      "high_temperature",
+      "section_still_hot"
+    ],
+    "runtime_s": 3.965581934999136
+  },
+  {
+    "name": "phase_7um",
+    "probe_K": 1337.3375941475651,
+    "cooling_K_s": null,
+    "shape_zyx": [
+      43,
+      43,
+      201
+    ],
+    "steps": 1001,
+    "actual_dt_s": 9.99000999000999e-07,
+    "peak_cell_K": 4153.780702219845,
+    "boundary_peak_K": 301.6202257308389,
+    "max_missing_power_fraction": 1.8494095144205858e-12,
+    "absorbed_J": 0.06272,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.06271999999991068,
+    "relative_energy_residual": -1.4240663636972871e-12,
+    "width_m": 0.00014834422817516777,
+    "depth_m": 3.672344686543982e-05,
+    "warnings": [
+      "properties_extrapolated",
+      "high_temperature",
+      "section_still_hot"
+    ],
+    "runtime_s": 15.30780637099997
+  },
+  {
+    "name": "phase_base",
+    "probe_K": 1354.4676918010628,
+    "cooling_K_s": null,
+    "shape_zyx": [
+      30,
+      30,
+      141
+    ],
+    "steps": 501,
+    "actual_dt_s": 1.9960079840319363e-06,
+    "peak_cell_K": 3921.878629797023,
+    "boundary_peak_K": 301.87341435255166,
+    "max_missing_power_fraction": 1.9908519277578307e-12,
+    "absorbed_J": 0.06272,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.06271999999989435,
+    "relative_energy_residual": -1.684496150843295e-12,
+    "width_m": 0.00014662581200472716,
+    "depth_m": 3.636668765002139e-05,
+    "warnings": [
+      "properties_extrapolated",
+      "high_temperature",
+      "section_still_hot"
+    ],
+    "runtime_s": 2.0044157860011182
+  },
+  {
+    "name": "phase_half",
+    "probe_K": 1353.2560430856288,
+    "cooling_K_s": null,
+    "shape_zyx": [
+      30,
+      30,
+      141
+    ],
+    "steps": 2001,
+    "actual_dt_s": 4.997501249375312e-07,
+    "peak_cell_K": 3915.424118280393,
+    "boundary_peak_K": 301.90887699693513,
+    "max_missing_power_fraction": 2.024713730008898e-12,
+    "absorbed_J": 0.06271999999999998,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.06271999999989435,
+    "relative_energy_residual": -1.6842748850938086e-12,
+    "width_m": 0.0001465814438354361,
+    "depth_m": 3.6306462370680894e-05,
+    "warnings": [
+      "properties_extrapolated",
+      "high_temperature",
+      "section_still_hot"
+    ],
+    "runtime_s": 8.238310877000913
+  },
+  {
+    "name": "phase_long",
+    "probe_K": 1246.166073705159,
+    "cooling_K_s": 9979477.357796993,
+    "shape_zyx": [
+      30,
+      30,
+      221
+    ],
+    "steps": 1001,
+    "actual_dt_s": 1.998001998001998e-06,
+    "peak_cell_K": 3921.889638474733,
+    "boundary_peak_K": 333.9248948989961,
+    "max_missing_power_fraction": 1.9908519277578307e-12,
+    "absorbed_J": 0.12544,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.12543999999978903,
+    "relative_energy_residual": -1.681840961849453e-12,
+    "width_m": 0.00014662606194482792,
+    "depth_m": 3.6366804330355246e-05,
+    "warnings": [
+      "properties_extrapolated",
+      "high_temperature"
+    ],
+    "runtime_s": 8.673675587000616
+  },
+  {
+    "name": "phase_wide",
+    "probe_K": 1354.4676918010628,
+    "cooling_K_s": null,
+    "shape_zyx": [
+      45,
+      45,
+      171
+    ],
+    "steps": 501,
+    "actual_dt_s": 1.9960079840319363e-06,
+    "peak_cell_K": 3921.878629797023,
+    "boundary_peak_K": 298.1512880382658,
+    "max_missing_power_fraction": 2.220446049250313e-16,
+    "absorbed_J": 0.06272,
+    "boundary_loss_J": 0.0,
+    "stored_J": 0.06272,
+    "relative_energy_residual": 0.0,
+    "width_m": 0.00014662581200472716,
+    "depth_m": 3.636668765002139e-05,
+    "warnings": [
+      "properties_extrapolated",
+      "high_temperature",
+      "section_still_hot"
+    ],
+    "runtime_s": 6.115097873000195
+  }
+]

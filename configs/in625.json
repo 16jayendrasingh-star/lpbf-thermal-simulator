@@ -1,0 +1,21 @@
+{
+  "power_W": 179.2,
+  "speed_m_s": 0.8,
+  "radius_m": 8.5e-05,
+  "absorptivity": 0.35,
+  "initial_K": 298.15,
+  "density_kg_m3": 8440,
+  "cp_J_kgK": 590,
+  "k_W_mK": 20.8,
+  "solidus_K": 1563.15,
+  "liquidus_K": 1623.15,
+  "warning_K": 3186.15,
+  "dx_m": 1e-05,
+  "dt_s": 2e-06,
+  "track_m": 0.0008,
+  "padding_m": 0.0003,
+  "half_width_m": 0.0003,
+  "depth_m": 0.0003,
+  "latent_J_kg": 290000,
+  "cooldown_s": 0.0008
+}
