@@ -20,6 +20,9 @@ def test_saved_and_live_views():
         "Experiment",
         "Transfer study",
         "Replication",
+        "Printability (v2)",
+        "Ti-6Al-4V (v2)",
+        "UQ & BO (v2)",
     ):
         app.segmented_control[0].set_value(page).run()
         assert not app.exception and not app.error

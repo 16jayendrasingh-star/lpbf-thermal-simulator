@@ -18,6 +18,9 @@ These sources are cited and linked rather than redistributed in raw form (see [d
 
 - **Special Metals Corporation** — *INCONEL alloy 625* technical bulletin (nominal composition, density, solidus/liquidus, `k(T)`, `c_p(T)`): https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-625.pdf
 - **Lin et al.** — High-temperature liquid property values and evaporative/radiative loss equations (Eqs. 16–17): https://yan.cee.illinois.edu/files/2021/08/LinAM.pdf#page=15
+- **Mills, K. C. (2002) & Boivineau et al. (2006)** — Ti-6Al-4V thermophysical property correlations (`configs/ti64.json`, `src/lpbf/alloy.py`).
+- **Akbari et al. (2022), *MeltpoolNet* (*Addit. Manuf.* 55, 102817)**, compiling **Cunningham et al. (2019, *Science* 363, 849–852)** and **Dilip et al. (2017, *Prog. Addit. Manuf.*)** — local gitignored evaluation CSVs only (no upstream license file; raw files are not redistributed).
+- **Weaver, Williams, Ricker, Deisenroth, Mekhontsev, Young, Lane & Levine (2022)** — NIST AMB2022-03 optical microscopy dataset (`mds2-2718`), DOI: https://doi.org/10.18434/mds2-2718 (NIST open data terms). IN718 datasheet knots from Mills (2002) and VDM/Special Metals.
 
 ## Software dependencies
 

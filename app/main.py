@@ -25,6 +25,9 @@ mode = st.segmented_control(
         "Experiment",
         "Transfer study",
         "Replication",
+        "Printability (v2)",
+        "Ti-6Al-4V (v2)",
+        "UQ & BO (v2)",
     ],
     default="Simulation",
     selection_mode="single",
@@ -41,7 +44,19 @@ def details(row):
         st.download_button("Save results", json.dumps(row, indent=2), "run.json")
 
 
-if mode == "Replication":
+if mode == "UQ & BO (v2)":
+    from lpbf.stage3_ui import render
+
+    render()
+elif mode == "Ti-6Al-4V (v2)":
+    from lpbf.ti64_ui import render
+
+    render()
+elif mode == "Printability (v2)":
+    from lpbf.printability_ui import render
+
+    render()
+elif mode == "Replication":
     from lpbf.replication_ui import render
 
     render()

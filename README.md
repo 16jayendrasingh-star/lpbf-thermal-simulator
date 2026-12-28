@@ -1,4 +1,10 @@
-# LPBF thermal simulator
+# LPBF thermal simulator · v2.0.0
+
+[Read the four-page v2 research brief](docs/v2.pdf) · [Stage 1](docs/stage1-printability.md) · [Stage 2](docs/stage2-ti64.md) · [Stage 3](docs/stage3-uq-bo-in718.md)
+
+Version 2 extends the archived IN625 work to Ti-6Al-4V and IN718, with analytical checks, printability indicators, sensitivity analysis and constrained optimization. Open the three v2 views in the local app after setup. Rebuild the brief with `uv run scripts/v2_report.py`. The v1 report and numerical controls remain available below.
+
+## Version 1 baseline
 
 **New study · [Mesh refinement, cooling and 31 supplemental conditions](docs/replication.md)**
 
@@ -94,3 +100,39 @@ uv run --locked pytest -q
 ```
 
 Read the [camera response note](docs/camera.md), [model card](docs/model-card.md), [data acquisition guide](data/README.md) and [attribution and licensing notices](docs/notices.md). The combined PDF is saved at [docs/study.pdf](docs/study.pdf).
+
+## v2 · Stage 1: IN625 printability map, analytical benchmark and solidification G–R
+
+Run from the project root after the locked sync to reproduce the 121-cell IN625 printability sweep, Rosenthal / Eagar–Tsai comparison, 34-track NIST keyhole-collapse test and `G–R` solidification map (leaving all `v1.0.0` baselines intact):
+
+```sh
+uv run --locked python -m lpbf.printability
+uv run --locked python -m lpbf.printability_plots
+uv run --locked pytest -q
+```
+
+Read the [Stage 1 report](docs/stage1-printability.md) ([PDF figure](docs/v2_printability_in625.pdf)) or open **Printability (v2)** in the Streamlit app.
+
+## v2 · Stage 2: Ti-6Al-4V preregistered validation & cross-alloy collapse
+
+Run from the project root (with SHA-256-verified local CSVs in `data/raw/`, see [data/README.md](data/README.md)) to reproduce the Mills (2002) Ti-6Al-4V printability map, Cunningham et al. (2019) bare-plate keyhole-onset evaluation (`ROC-AUC = 0.985`, `F1 = 0.947` unfitted), Dilip et al. (2017) powder-bed mismatch check, `MeltpoolNet` pooled-label check, and cross-alloy collapse figure:
+
+```sh
+uv run --locked python -m lpbf.ti64_study
+uv run --locked python -m lpbf.ti64_plots
+uv run --locked pytest -q
+```
+
+Read the [Stage 2 report](docs/stage2-ti64.md) ([protocol](docs/stage2-protocol.md), [PDF figure](docs/v2_ti64_printability.pdf)) or open **Ti-6Al-4V (v2)** in the Streamlit app.
+
+## v2 · Stage 3: IN718 (`AMB2022-03`), global Sobol UQ, Bayesian identifiability & continuous constrained BO
+
+Run from the project root to reproduce the bare-plate IN718 evaluation (`6/7 ok`, keyhole regime), `448`-run direct 3D FVM Sobol sensitivity (`max |res| = 6.66e-16`), Bayesian `(A, σ)` posterior (`ESS = 4.27`, `P(T_A > 3186 K | B) = 35.7%`), and `5`-seed continuous constrained Matérn 5/2 GP-BO benchmark (with `5 µm` and `A ± 10%` winner checks):
+
+```sh
+uv run --locked python -m lpbf.stage3_study
+uv run --locked python -m lpbf.stage3_plots
+uv run --locked pytest -q
+```
+
+Read the [Stage 3 report](docs/stage3-uq-bo-in718.md) ([IN718 protocol](docs/stage3-in718-protocol.md), [PDF figure](docs/v2_stage3_uq_bo.pdf)) or open **UQ & BO (v2)** in the Streamlit app.

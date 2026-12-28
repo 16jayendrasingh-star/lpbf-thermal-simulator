@@ -1,0 +1,17 @@
+{
+  "name": "IN718",
+  "source": "Mills (2002); VDM / Special Metals IN718 datasheet knots (20-700 C, held flat above 700 C)",
+  "density_kg_m3": 8190.0,
+  "initial_K": 298.15,
+  "solidus_K": 1533.15,
+  "liquidus_K": 1609.15,
+  "boiling_proxy_K": 3186.15,
+  "latent_J_kg": 227000.0,
+  "absorptivity_conduction": 0.30,
+  "absorptivity_source": "Frozen from Stage 1 IN625 bare-plate conduction baseline; unfitted",
+  "knots_C": [20, 100, 200, 300, 400, 500, 600, 700],
+  "k_W_mK": [11.4, 12.1, 13.5, 15.2, 17.1, 19.3, 21.5, 23.8],
+  "cp_J_kgK": [435, 458, 468, 485, 501, 520, 545, 580],
+  "ref_k_W_mK": 23.8,
+  "ref_cp_J_kgK": 580.0
+}

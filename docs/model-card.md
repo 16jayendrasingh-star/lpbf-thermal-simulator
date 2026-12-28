@@ -1,6 +1,12 @@
-# Model card — IN625 single-track LPBF thermal simulator
+# Model card — LPBF thermal simulator
 
-## Overview
+## Version 2 scope
+
+Version 2 adds Ti-6Al-4V and IN718, analytical references, screening indicators and uncertainty and optimization studies. The live baseline remains IN625. Use the v2 studies to compare trends, assess model assumptions and reproduce research analyses. The indicators do not establish safe operating conditions or predict certified part quality.
+
+The controlled titanium keyhole ranking (ROC-AUC 0.985) falls to 0.526 on pooled labels. In the titanium map 19 of 121 cases fail. Six of seven IN718 cases solved, with 79.9 µm depth MAE on completed cases. Retain failures in comparisons. The optimizer uses simulated conditions and its feasibility changes with assumed absorption. See the [v2 brief](v2.md) for scope and the [source notices](notices.md) for attribution.
+
+## Version 1 overview
 
 A reproducible CPU-based 3D transient heat-conduction suite for single straight laser scans on bare Inconel 625 (IN625) plate. Three solver variants are preserved side-by-side so baselines remain comparable:
 

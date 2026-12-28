@@ -1,0 +1,25 @@
+{
+  "name": "Ti-6Al-4V",
+  "source": "Mills (2002), Recommended Values of Thermophysical Properties for Selected Commercial Alloys; Boivineau et al. (2006) liquid compilation",
+  "density_kg_m3": 4420.0,
+  "initial_K": 298.15,
+  "alpha_beta_K": 1268.0,
+  "solidus_K": 1877.0,
+  "liquidus_K": 1923.0,
+  "boiling_proxy_K": 3533.0,
+  "latent_J_kg": 286000.0,
+  "absorptivity_conduction": 0.35,
+  "absorptivity_source": "Bare-plate conduction-mode near-IR (1064-1070 nm) baseline from Trapp/Matthews/Ye literature; unfitted",
+  "k_piecewise": {
+    "solid_alpha_beta": [1.2595, 0.0157],
+    "solid_beta": [3.5127, 0.0127],
+    "liquid_flat_W_mK": 33.4
+  },
+  "cp_piecewise": {
+    "solid_alpha_beta": [483.04, 0.2150],
+    "solid_beta": [412.70, 0.1801],
+    "liquid_flat_J_kgK": 831.0
+  },
+  "ref_T_mid_K": 1087.575,
+  "ref_T_rt_K": 298.15
+}
