@@ -1,0 +1,813 @@
+{
+  "baseline_sha256": "8d4adb0229a3c426e2977b2fc6391be821438940f11fd0e93eb3cd81e9392512",
+  "solver_sha256": "a9ed66ef629f66f13f8c1e842442d36d21f87f48f1be67b0ceef63170d71d9a9",
+  "results": {
+    "0": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 8594,
+      "coupling": 0.7733556229875478,
+      "escape": 0.22664383983023073,
+      "unresolved": 5.371822199218564e-07,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 51.90150382324179,
+      "vapor_J_m": 177.37655550945735,
+      "radiation_J_m": 0.31189078870251263,
+      "thermal_residual": -2.288097201606696e-14,
+      "optical_residual": -1.5543122344752192e-15,
+      "speed_max_m_s": 2.042741790657606,
+      "peak_K": 4146.7724549639315,
+      "max_slope": 75.00500441695566,
+      "max_displacement_um": 613.9320190173572,
+      "volume_drift_m2": 1.6601845766184286e-23,
+      "edge_K": 304.26789495377466,
+      "width_um": 150.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true
+      }
+    },
+    "1.1": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 5938,
+      "coupling": 0.8540769372185619,
+      "escape": 0.14592093412100549,
+      "unresolved": 2.128660432149057e-06,
+      "input_J_m": 296.8749994142173,
+      "stored_J_m": 36.94974618587827,
+      "vapor_J_m": 216.34563266807496,
+      "radiation_J_m": 0.25871138249207326,
+      "thermal_residual": -3.973055810321225e-14,
+      "optical_residual": -3.3306690738754696e-16,
+      "speed_max_m_s": 1.7428078690328943,
+      "peak_K": 4153.981077812654,
+      "max_slope": 81.81156057947037,
+      "max_displacement_um": 556.0812260538474,
+      "volume_drift_m2": 3.2634061875340056e-23,
+      "edge_K": 303.4171359095264,
+      "width_um": 120.0,
+      "relative_depth_um": 25.0,
+      "settings": {
+        "geometric": true
+      }
+    },
+    "1.2": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 10235,
+      "coupling": 0.7193011966774409,
+      "escape": 0.28069829770984234,
+      "unresolved": 5.056127144883962e-07,
+      "input_J_m": 296.87499941421487,
+      "stored_J_m": 60.307411191207166,
+      "vapor_J_m": 152.9107776326925,
+      "radiation_J_m": 0.32435351834585946,
+      "thermal_residual": -4.643209802423638e-14,
+      "optical_residual": -2.3314683517128287e-15,
+      "speed_max_m_s": 2.6351910277779695,
+      "peak_K": 4054.834782946974,
+      "max_slope": 72.96114950007498,
+      "max_displacement_um": 619.7256816587792,
+      "volume_drift_m2": 2.94089839286693e-23,
+      "edge_K": 303.51726669536095,
+      "width_um": 170.0,
+      "relative_depth_um": 35.0,
+      "settings": {
+        "geometric": true
+      }
+    },
+    "2.1": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 6875,
+      "coupling": 0.7433341539307586,
+      "escape": 0.25666559693976937,
+      "unresolved": 2.491294730874327e-07,
+      "input_J_m": 237.4999995313731,
+      "stored_J_m": 43.97489148819306,
+      "vapor_J_m": 132.3527999160931,
+      "radiation_J_m": 0.21416980591781906,
+      "thermal_residual": -2.0343960474536455e-14,
+      "optical_residual": 1.1102230246251565e-15,
+      "speed_max_m_s": 1.8733305807891873,
+      "peak_K": 4182.780836714463,
+      "max_slope": 57.540775312958345,
+      "max_displacement_um": 505.7692366221549,
+      "volume_drift_m2": 2.4123498337802472e-23,
+      "edge_K": 304.6877458673496,
+      "width_um": 140.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true
+      }
+    },
+    "2.2": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 10313,
+      "coupling": 0.7893814985034997,
+      "escape": 0.21061728446842132,
+      "unresolved": 1.2170280766361498e-06,
+      "input_J_m": 356.24999929705774,
+      "stored_J_m": 59.18176379889226,
+      "vapor_J_m": 221.62222626155864,
+      "radiation_J_m": 0.41316822649983165,
+      "thermal_residual": -8.823694229348017e-14,
+      "optical_residual": -2.4424906541753444e-15,
+      "speed_max_m_s": 2.9143329868268935,
+      "peak_K": 4119.006494156929,
+      "max_slope": 87.6401942476756,
+      "max_displacement_um": 703.9793325284714,
+      "volume_drift_m2": 2.49366499671666e-23,
+      "edge_K": 303.3097716789916,
+      "width_um": 150.0,
+      "relative_depth_um": 35.0,
+      "settings": {
+        "geometric": true
+      }
+    },
+    "3.1": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 8594,
+      "coupling": 0.7930809749776555,
+      "escape": 0.20691853792911383,
+      "unresolved": 4.87093228795388e-07,
+      "input_J_m": 338.54166599866664,
+      "stored_J_m": 54.3070996150113,
+      "vapor_J_m": 213.83035923881002,
+      "radiation_J_m": 0.35349568694929795,
+      "thermal_residual": -3.458878318798304e-14,
+      "optical_residual": -1.887379141862766e-15,
+      "speed_max_m_s": 2.4118330365803597,
+      "peak_K": 4157.390188093595,
+      "max_slope": 79.8084947802265,
+      "max_displacement_um": 657.6887282640241,
+      "volume_drift_m2": 2.222614453595284e-23,
+      "edge_K": 303.9147560378956,
+      "width_um": 150.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true
+      }
+    },
+    "3.2": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 8594,
+      "coupling": 0.7386134768162622,
+      "escape": 0.26138617905906414,
+      "unresolved": 3.441246783549511e-07,
+      "input_J_m": 255.20833282976412,
+      "stored_J_m": 49.12415023180818,
+      "vapor_J_m": 139.11803132828706,
+      "radiation_J_m": 0.25813246376945664,
+      "thermal_residual": -3.597144358191519e-14,
+      "optical_residual": 4.6629367034256575e-15,
+      "speed_max_m_s": 2.020802745421502,
+      "peak_K": 4130.404873234191,
+      "max_slope": 65.82077468845925,
+      "max_displacement_um": 548.8681561696587,
+      "volume_drift_m2": 3.367802998283098e-23,
+      "edge_K": 302.3881659133251,
+      "width_um": 140.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true
+      }
+    },
+    "coarse": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 8594,
+      "coupling": 0.7715963592372707,
+      "escape": 0.22840336866440716,
+      "unresolved": 2.720983231265747e-07,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 52.50810721128121,
+      "vapor_J_m": 176.2597350991204,
+      "radiation_J_m": 0.29982638616391816,
+      "thermal_residual": -3.341196332053293e-14,
+      "optical_residual": 8.881784197001252e-16,
+      "speed_max_m_s": 1.478348652751049,
+      "peak_K": 4060.9016857331644,
+      "max_slope": 69.93361582911761,
+      "max_displacement_um": 559.7186400561226,
+      "volume_drift_m2": 4.840793293558326e-23,
+      "edge_K": 299.5463447983945,
+      "width_um": 150.0,
+      "relative_depth_um": 31.25,
+      "settings": {
+        "geometric": true,
+        "h_um": 6.25
+      }
+    },
+    "fine": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 8594,
+      "coupling": 0.7638631232866391,
+      "escape": 0.23613633013297797,
+      "unresolved": 5.465803810006981e-07,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 51.353950797374786,
+      "vapor_J_m": 175.09853408425965,
+      "radiation_J_m": 0.31937939660554404,
+      "thermal_residual": -7.323825770833149e-14,
+      "optical_residual": -2.1094237467877974e-15,
+      "speed_max_m_s": 3.020680680376461,
+      "peak_K": 4214.239901466377,
+      "max_slope": 93.27333977594952,
+      "max_displacement_um": 670.5362672863208,
+      "volume_drift_m2": 1.2617402782300057e-23,
+      "edge_K": 305.1545370040074,
+      "width_um": 144.0,
+      "relative_depth_um": 32.0,
+      "settings": {
+        "geometric": true,
+        "h_um": 4.0
+      }
+    },
+    "finer": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 8594,
+      "coupling": 0.7686186714267502,
+      "escape": 0.23138027880416073,
+      "unresolved": 1.0497690899369945e-06,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 51.97695174111686,
+      "vapor_J_m": 175.87383001664605,
+      "radiation_J_m": 0.33288587177207135,
+      "thermal_residual": -1.2292538940849364e-13,
+      "optical_residual": 8.881784197001252e-16,
+      "speed_max_m_s": 5.582237451980023,
+      "peak_K": 4217.685867200509,
+      "max_slope": 117.80467497806313,
+      "max_displacement_um": 710.7224990445827,
+      "volume_drift_m2": 2.4648658765100138e-23,
+      "edge_K": 309.18005738523436,
+      "width_um": 150.0,
+      "relative_depth_um": 31.25,
+      "settings": {
+        "geometric": true,
+        "h_um": 3.125
+      }
+    },
+    "half_dt": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 17188,
+      "coupling": 0.7711503474522939,
+      "escape": 0.22884929188442263,
+      "unresolved": 3.6066329280976893e-07,
+      "input_J_m": 296.874999414214,
+      "stored_J_m": 51.870876664000384,
+      "vapor_J_m": 176.75361649057746,
+      "radiation_J_m": 0.31076579356247636,
+      "thermal_residual": -1.024378245070785e-13,
+      "optical_residual": 9.325873406851315e-15,
+      "speed_max_m_s": 2.023817870557116,
+      "peak_K": 4142.800059033698,
+      "max_slope": 73.3455648594172,
+      "max_displacement_um": 613.7165037233177,
+      "volume_drift_m2": 2.3852447794681095e-23,
+      "edge_K": 301.6329572988782,
+      "width_um": 140.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true,
+        "step_us": 0.02
+      }
+    },
+    "64_hits": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 8594,
+      "coupling": 0.773356043437459,
+      "escape": 0.22664395656252376,
+      "unresolved": 1.6412277624405876e-14,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 51.901504057206516,
+      "vapor_J_m": 177.3766799375166,
+      "radiation_J_m": 0.3118909477443547,
+      "thermal_residual": -2.7189104822439403e-14,
+      "optical_residual": -7.771561172376096e-16,
+      "speed_max_m_s": 2.042741699490762,
+      "peak_K": 4146.7724549639315,
+      "max_slope": 75.00496064481031,
+      "max_displacement_um": 613.9323270402137,
+      "volume_drift_m2": 4.2012834183813295e-23,
+      "edge_K": 304.26789495377466,
+      "width_um": 150.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true,
+        "budget": 64
+      }
+    },
+    "no_flow": {
+      "warnings": [
+        "steep_wall",
+        "displacement_exceeds_domain",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 8594,
+      "coupling": 0.7762649586443174,
+      "escape": 0.2237346194737051,
+      "unresolved": 4.218819746133573e-07,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 49.00244439510529,
+      "vapor_J_m": 181.14054117029227,
+      "radiation_J_m": 0.31067357738111545,
+      "thermal_residual": -9.755527399318926e-14,
+      "optical_residual": -2.886579864025407e-15,
+      "speed_max_m_s": 0.0,
+      "peak_K": 4131.721048646352,
+      "max_slope": 74.15317692650146,
+      "max_displacement_um": 608.0316987712914,
+      "volume_drift_m2": 1.6830544661942947e-23,
+      "edge_K": 303.14460391183763,
+      "width_um": 150.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true,
+        "flow": false
+      }
+    },
+    "0_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 2490,
+      "steps": 8594,
+      "coupling": 0.3526800380755738,
+      "escape": 0.6473199619244192,
+      "unresolved": 0.0,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 52.04695780508965,
+      "vapor_J_m": 52.601875091100396,
+      "radiation_J_m": 0.053053200896902956,
+      "thermal_residual": -1.5126332964596568e-14,
+      "optical_residual": -6.8833827526759706e-15,
+      "speed_max_m_s": 2.3401527340563444,
+      "peak_K": 4021.366645307549,
+      "max_slope": 7.02194516659251,
+      "max_displacement_um": 28.034130482098725,
+      "volume_drift_m2": 1.4738373282224824e-24,
+      "edge_K": 300.1471959780203,
+      "width_um": 140.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true,
+        "constrained": true
+      }
+    },
+    "1.1_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 2044,
+      "steps": 5938,
+      "coupling": 0.3524959202906935,
+      "escape": 0.6475040797093066,
+      "unresolved": 0.0,
+      "input_J_m": 296.8749994142173,
+      "stored_J_m": 37.31114477982753,
+      "vapor_J_m": 67.2942484577945,
+      "radiation_J_m": 0.041832892191503476,
+      "thermal_residual": -2.872088537581608e-16,
+      "optical_residual": 0.0,
+      "speed_max_m_s": 1.963815146107932,
+      "peak_K": 4263.290171426312,
+      "max_slope": 8.936862664712933,
+      "max_displacement_um": 24.999999999999996,
+      "volume_drift_m2": 7.665648172651417e-25,
+      "edge_K": 303.600204894319,
+      "width_um": 110.0,
+      "relative_depth_um": 25.0,
+      "settings": {
+        "geometric": true,
+        "constrained": true
+      }
+    },
+    "1.2_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 2683,
+      "steps": 10235,
+      "coupling": 0.3492808967572656,
+      "escape": 0.6507191032427369,
+      "unresolved": 0.0,
+      "input_J_m": 296.87499941421487,
+      "stored_J_m": 60.02336672041076,
+      "vapor_J_m": 43.61171292312308,
+      "radiation_J_m": 0.0576863766700556,
+      "thermal_residual": -1.9434465770969044e-14,
+      "optical_residual": 2.4424906541753444e-15,
+      "speed_max_m_s": 2.46755710016924,
+      "peak_K": 3919.1302634488093,
+      "max_slope": 7.181183128583368,
+      "max_displacement_um": 29.999999999999996,
+      "volume_drift_m2": 1.596657105574356e-24,
+      "edge_K": 298.4367390050862,
+      "width_um": 160.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true,
+        "constrained": true
+      }
+    },
+    "2.1_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 2029,
+      "steps": 6875,
+      "coupling": 0.3491412447366718,
+      "escape": 0.6508587552633247,
+      "unresolved": 0.0,
+      "input_J_m": 237.4999995313731,
+      "stored_J_m": 44.29976925177294,
+      "vapor_J_m": 38.58203245483534,
+      "radiation_J_m": 0.03924375473372801,
+      "thermal_residual": -2.333571936785064e-15,
+      "optical_residual": -3.4416913763379853e-15,
+      "speed_max_m_s": 1.8078231652656882,
+      "peak_K": 4075.108262225682,
+      "max_slope": 6.31650825545435,
+      "max_displacement_um": 24.999999999999996,
+      "volume_drift_m2": 9.147955830346442e-25,
+      "edge_K": 300.4016330207067,
+      "width_um": 140.0,
+      "relative_depth_um": 25.0,
+      "settings": {
+        "geometric": true,
+        "constrained": true
+      }
+    },
+    "2.2_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 3071,
+      "steps": 10313,
+      "coupling": 0.3503911215664928,
+      "escape": 0.6496088784335049,
+      "unresolved": 0.0,
+      "input_J_m": 356.24999929705774,
+      "stored_J_m": 59.216720006875825,
+      "vapor_J_m": 65.54325024416625,
+      "radiation_J_m": 0.06686656071296655,
+      "thermal_residual": -9.294397628562783e-15,
+      "optical_residual": -2.4424906541753444e-15,
+      "speed_max_m_s": 2.5103190734170946,
+      "peak_K": 4044.602629977535,
+      "max_slope": 7.221194601638785,
+      "max_displacement_um": 29.999999999999996,
+      "volume_drift_m2": 1.3044307387716225e-24,
+      "edge_K": 301.2829175722534,
+      "width_um": 140.0,
+      "relative_depth_um": 35.0,
+      "settings": {
+        "geometric": true,
+        "constrained": true
+      }
+    },
+    "3.1_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 2634,
+      "steps": 8594,
+      "coupling": 0.34759274560748143,
+      "escape": 0.6524072543925186,
+      "unresolved": 0.0,
+      "input_J_m": 338.54166599866664,
+      "stored_J_m": 54.491985439047724,
+      "vapor_J_m": 63.12410076214551,
+      "radiation_J_m": 0.05854098580623588,
+      "thermal_residual": -2.3674846745172857e-14,
+      "optical_residual": 0.0,
+      "speed_max_m_s": 2.4007752396933215,
+      "peak_K": 4081.3005143504724,
+      "max_slope": 8.100318062135562,
+      "max_displacement_um": 29.999999999999996,
+      "volume_drift_m2": 2.037114238146592e-24,
+      "edge_K": 301.1903563172381,
+      "width_um": 140.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true,
+        "constrained": true
+      }
+    },
+    "3.2_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 2322,
+      "steps": 8594,
+      "coupling": 0.35204689691692514,
+      "escape": 0.6479531030830755,
+      "unresolved": 0.0,
+      "input_J_m": 255.20833282976412,
+      "stored_J_m": 48.92763492321924,
+      "vapor_J_m": 40.8713537521827,
+      "radiation_J_m": 0.0463129646559784,
+      "thermal_residual": -9.243435966869847e-15,
+      "optical_residual": 6.661338147750939e-16,
+      "speed_max_m_s": 1.9025979749826885,
+      "peak_K": 3984.158984865011,
+      "max_slope": 6.695332370047155,
+      "max_displacement_um": 25.75825523296044,
+      "volume_drift_m2": 1.7957098481791167e-24,
+      "edge_K": 301.93465276826646,
+      "width_um": 130.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true,
+        "constrained": true
+      }
+    },
+    "coarse_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 2484,
+      "steps": 8594,
+      "coupling": 0.34817847616312886,
+      "escape": 0.6518215238368663,
+      "unresolved": 0.0,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 52.02376812273118,
+      "vapor_J_m": 51.28991221642623,
+      "radiation_J_m": 0.051804567812702,
+      "thermal_residual": -4.020923952614278e-15,
+      "optical_residual": -4.773959005888173e-15,
+      "speed_max_m_s": 1.5644227624385556,
+      "peak_K": 3987.3905459359494,
+      "max_slope": 6.0949649203376035,
+      "max_displacement_um": 26.757016265255853,
+      "volume_drift_m2": 2.837560373301906e-24,
+      "edge_K": 298.8763273511943,
+      "width_um": 137.5,
+      "relative_depth_um": 31.25,
+      "settings": {
+        "geometric": true,
+        "h_um": 6.25,
+        "constrained": true
+      }
+    },
+    "fine_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 2482,
+      "steps": 8594,
+      "coupling": 0.3498395739698119,
+      "escape": 0.6501604260301903,
+      "unresolved": 0.0,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 51.91115120057943,
+      "vapor_J_m": 51.89425913635912,
+      "radiation_J_m": 0.05321298041335899,
+      "thermal_residual": -1.8046289644471224e-14,
+      "optical_residual": 2.220446049250313e-15,
+      "speed_max_m_s": 2.8294816995583467,
+      "peak_K": 4022.4898706372164,
+      "max_slope": 8.310969031627936,
+      "max_displacement_um": 27.999999999999996,
+      "volume_drift_m2": 1.1248597539537108e-24,
+      "edge_K": 299.92743566288755,
+      "width_um": 136.0,
+      "relative_depth_um": 32.0,
+      "settings": {
+        "geometric": true,
+        "h_um": 4.0,
+        "constrained": true
+      }
+    },
+    "finer_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 2464,
+      "steps": 8594,
+      "coupling": 0.3475870646731643,
+      "escape": 0.652412935326834,
+      "unresolved": 0.0,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 51.80208734246676,
+      "vapor_J_m": 51.33447066462751,
+      "radiation_J_m": 0.05335161413392284,
+      "thermal_residual": -2.125345517810404e-14,
+      "optical_residual": -1.7763568394002505e-15,
+      "speed_max_m_s": 3.870556322976611,
+      "peak_K": 4025.657713522326,
+      "max_slope": 10.486780962053405,
+      "max_displacement_um": 28.125000000000007,
+      "volume_drift_m2": 2.3822801641527196e-24,
+      "edge_K": 299.9327979358163,
+      "width_um": 137.5,
+      "relative_depth_um": 31.25,
+      "settings": {
+        "geometric": true,
+        "h_um": 3.125,
+        "constrained": true
+      }
+    },
+    "half_dt_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 5007,
+      "steps": 17188,
+      "coupling": 0.3525865331225121,
+      "escape": 0.6474134668774889,
+      "unresolved": 0.0,
+      "input_J_m": 296.874999414214,
+      "stored_J_m": 51.987128845849895,
+      "vapor_J_m": 52.63392275938354,
+      "radiation_J_m": 0.053075208962123525,
+      "thermal_residual": -3.360343588970519e-14,
+      "optical_residual": 8.881784197001252e-16,
+      "speed_max_m_s": 2.174486222454239,
+      "peak_K": 4032.004057347327,
+      "max_slope": 6.997065556486146,
+      "max_displacement_um": 27.91483514575398,
+      "volume_drift_m2": 2.0837010502455788e-24,
+      "edge_K": 302.0300193316961,
+      "width_um": 140.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true,
+        "step_us": 0.02,
+        "constrained": true
+      }
+    },
+    "64_hits_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 2490,
+      "steps": 8594,
+      "coupling": 0.3526800380755738,
+      "escape": 0.6473199619244192,
+      "unresolved": 0.0,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 52.04695780508965,
+      "vapor_J_m": 52.601875091100396,
+      "radiation_J_m": 0.053053200896902956,
+      "thermal_residual": -1.5126332964596568e-14,
+      "optical_residual": -6.8833827526759706e-15,
+      "speed_max_m_s": 2.3401527340563444,
+      "peak_K": 4021.366645307549,
+      "max_slope": 7.02194516659251,
+      "max_displacement_um": 28.034130482098725,
+      "volume_drift_m2": 1.4738373282224824e-24,
+      "edge_K": 300.1471959780203,
+      "width_um": 140.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true,
+        "budget": 64,
+        "constrained": true
+      }
+    },
+    "no_flow_limited": {
+      "warnings": [
+        "melt_limit_active",
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 2583,
+      "steps": 8594,
+      "coupling": 0.34742301324263897,
+      "escape": 0.65257698675736,
+      "unresolved": 0.0,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 49.32873210026158,
+      "vapor_J_m": 53.76070718313373,
+      "radiation_J_m": 0.05176756949317367,
+      "thermal_residual": -1.6514509091094356e-14,
+      "optical_residual": -1.1102230246251565e-15,
+      "speed_max_m_s": 0.0,
+      "peak_K": 4061.0004927552554,
+      "max_slope": 6.461800797916109,
+      "max_displacement_um": 26.842478022204364,
+      "volume_drift_m2": 1.3721933745519665e-24,
+      "edge_K": 298.931301123548,
+      "width_um": 140.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": true,
+        "flow": false,
+        "constrained": true
+      }
+    },
+    "control": {
+      "warnings": [
+        "steep_wall",
+        "above_boiling_proxy"
+      ],
+      "contact_steps": 0,
+      "steps": 8594,
+      "coupling": 0.7364990704459422,
+      "escape": 0.26350092955405646,
+      "unresolved": 0.0,
+      "input_J_m": 296.8749994142154,
+      "stored_J_m": 53.67115073861233,
+      "vapor_J_m": 164.84771595744465,
+      "radiation_J_m": 0.12929441114148246,
+      "thermal_residual": -3.637978814270061e-14,
+      "optical_residual": -1.3322676295501878e-15,
+      "speed_max_m_s": 2.2818026885785296,
+      "peak_K": 4149.241026459338,
+      "max_slope": 10.169302319249407,
+      "max_displacement_um": 196.257969611987,
+      "volume_drift_m2": 1.3603349132904062e-23,
+      "edge_K": 316.29689938756417,
+      "width_um": 140.0,
+      "relative_depth_um": 30.0,
+      "settings": {
+        "geometric": false
+      }
+    }
+  }
+}

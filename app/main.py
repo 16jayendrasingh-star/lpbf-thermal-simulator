@@ -11,8 +11,8 @@ from lpbf.experiment import base, fingerprint
 from lpbf.search import loss
 from lpbf.solver import solve
 
-st.set_page_config(page_title="IN625 · Thermal lab", layout="wide")
-st.caption("LASER POWDER BED FUSION   /   SINGLE TRACK   /   IN625")
+st.set_page_config(page_title="LPBF · Thermal lab", layout="wide")
+st.caption("LASER POWDER BED FUSION   /   SINGLE TRACK   /   MULTI-ALLOY")
 st.title("Thermal lab")
 data = json.loads(Path("docs/runs.json").read_text())
 study = json.loads(Path("docs/search.json").read_text())
@@ -28,6 +28,7 @@ mode = st.segmented_control(
         "Printability (v2)",
         "Ti-6Al-4V (v2)",
         "UQ & BO (v2)",
+        "Melt flow (v3)",
     ],
     default="Simulation",
     selection_mode="single",
@@ -44,7 +45,11 @@ def details(row):
         st.download_button("Save results", json.dumps(row, indent=2), "run.json")
 
 
-if mode == "UQ & BO (v2)":
+if mode == "Melt flow (v3)":
+    from lpbf.v3_view import render
+
+    render()
+elif mode == "UQ & BO (v2)":
     from lpbf.stage3_ui import render
 
     render()

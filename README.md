@@ -1,4 +1,31 @@
-# LPBF thermal simulator · v2.0.0
+# LPBF thermal simulator · V3.0.0
+
+[Release notes and verification](docs/v3-release.md) · [Depth benchmark](docs/depth.csv) · [Run locally](#run-locally)
+
+This research release adds a moving-grid comparison under **Melt flow (v3) → Moving grid**. It underpredicts fusion depth at all seven microscopy settings. Live cavity geometry remains unverified.
+
+[Moving interface and experimental checks](docs/moving.md) · [Fusion geometry results](docs/sections.json)
+
+[New V3 curvature study](docs/curvature.md) · [Seven-setting comparison CSV](docs/curvature.csv)
+
+Open **Melt flow (v3) → Curvature study** to compare finite-slope forces, melt-limited motion and the initial alpha. The new variants remain experimental.
+
+**Does a moving surface explain laser coupling?** The new IN718 transverse slice combines thermocapillary circulation, recoil, capillarity and multiple specular reflections. It cuts the optical mean absolute error from 33.36 to 10.73 percentage points versus fixed 30% absorption, but overestimates all seven NIST means. The retrospective case 0 correction is reported separately.
+
+[Research brief PDF](docs/v3-study.pdf) · [Methods and limitations](docs/v3.md) · [Comparison CSV](docs/v3-coupling.csv) · [Protocol](docs/v3-protocol.md)
+
+![Surface and optical response](docs/v3.png)
+
+Run the local app as described below and open **Melt flow (v3)**. The saved 61-frame case works offline after setup. The V2 3D controls and datasets remain separate. Rebuild V3 from the project root with the following commands. The first downloads two digest-checked public files if absent. The optional PDF build uses isolated script dependencies.
+
+```sh
+uv sync --locked
+uv run --locked python -m lpbf.v3
+uv run --locked python -m lpbf.v3_view
+uv run scripts/v3_report.py
+```
+
+## [V2.0.0 release](https://github.com/16jayendrasingh-star/lpbf-thermal-simulator/releases/tag/v2.0.0)
 
 [Read the four-page v2 research brief](docs/v2.pdf) · [Stage 1](docs/stage1-printability.md) · [Stage 2](docs/stage2-ti64.md) · [Stage 3](docs/stage3-uq-bo-in718.md)
 

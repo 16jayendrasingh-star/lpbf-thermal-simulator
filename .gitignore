@@ -8,3 +8,5 @@ data/raw/
 *.egg-info/
 dist/
 !docs/demo.npz
+!docs/v3-demo.npz
+!docs/curvature-demo.npz

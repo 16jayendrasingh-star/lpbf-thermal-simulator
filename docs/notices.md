@@ -25,3 +25,7 @@ These sources are cited and linked rather than redistributed in raw form (see [d
 ## Software dependencies
 
 Python runtime and development dependencies are declared in [pyproject.toml](../pyproject.toml) and pinned in [uv.lock](../uv.lock) (including NumPy, SciPy, Matplotlib, Numba, Pandas, Plotly, Streamlit, openpyxl, pytest, and Ruff). Each retains its respective upstream license.
+
+## V3 data and methods
+
+Deisenroth et al., [Dynamic Laser Coupling of Scanned Single Tracks on Bare IN718 with Varying Beam Diameter, Scan Speed, and Power](https://doi.org/10.18434/mds2-3842), [NIST terms](https://www.nist.gov/open/license). Only derived numerical summaries are bundled. [Lin et al., Table 2 and equations 16–18](https://yan.cee.illinois.edu/files/2021/08/LinAM.pdf#page=15) supply IN625 proxy parameters for the reduced study. No third-party solver code or experimental images are included.

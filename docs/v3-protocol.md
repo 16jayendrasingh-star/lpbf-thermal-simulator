@@ -1,0 +1,5 @@
+# V3 exploratory protocol
+
+Use the seven settings of NIST mds2-3842 at their own diameters, not the smaller microscopy beam settings. Compare the applied-energy-weighted optical capture in a transverse IN718 slice with the mean of three track means at each condition. Use the central 60% of each measured duration. Equal weight per condition. Compare against the V2 flat 0.30 baseline using mean absolute error. The summary file duplicates the second filename for case 3.2. Use the unique third archive member 3_2_3sv.txt and report sensitivity to omitting it.
+
+Use the V2 IN718 thermal tables, 30% absorption per hit and Lin et al. IN625 flow and vapor parameters as explicit proxies. Fix 5 µm and 0.04 µs nominal resolution and a 32-interaction budget. Test the nominal case with changes to spacing, time step, bounce budget and physical terms. These numerical choices are exploratory. The first and last samples of track 0_1 were visible during format inspection. No fitting to coupling values. Treat comparisons as retrospective even when the target was unused in V2.

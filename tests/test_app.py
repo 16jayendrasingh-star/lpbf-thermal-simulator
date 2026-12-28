@@ -23,6 +23,7 @@ def test_saved_and_live_views():
         "Printability (v2)",
         "Ti-6Al-4V (v2)",
         "UQ & BO (v2)",
+        "Melt flow (v3)",
     ):
         app.segmented_control[0].set_value(page).run()
         assert not app.exception and not app.error
@@ -33,3 +34,15 @@ def test_saved_and_live_views():
         if page == "Replication":
             assert len(app.dataframe) == 1
             assert len(app.dataframe[0].value) == 14
+
+
+def test_v3_surface_comparison():
+    app = AppTest.from_file("../app/main.py", default_timeout=45).run()
+    app.segmented_control[0].set_value("Melt flow (v3)").run()
+    app.radio[0].set_value("Curvature study").run()
+    assert not app.exception and not app.error
+    assert len(app.dataframe[0].value) == 7
+    app.radio[0].set_value("Moving grid").run()
+    assert not app.exception and not app.error
+    assert len(app.dataframe[0].value) == 7
+    assert app.metric[2].value == "11.85 µm"

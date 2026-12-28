@@ -1,0 +1,8 @@
+Case,Measured,Alpha,Finite slope,Finite slope (µm),Finite slope status,Melt limit,Melt limit (µm),Melt limit status
+0,63.48357092860978,73.64990704459422,77.33556229875478,613.9320190173572,"steep_wall, displacement_exceeds_domain, above_boiling_proxy",35.26800380755738,28.034130482098725,"melt_limit_active, steep_wall, above_boiling_proxy"
+1.1,72.9334920096463,83.43863714713159,85.40769372185619,556.0812260538474,"steep_wall, displacement_exceeds_domain, above_boiling_proxy",35.24959202906935,24.999999999999996,"melt_limit_active, steep_wall, above_boiling_proxy"
+1.2,54.78073972088029,67.63887904747679,71.93011966774408,619.7256816587792,"steep_wall, displacement_exceeds_domain, above_boiling_proxy",34.92808967572656,29.999999999999996,"melt_limit_active, steep_wall, above_boiling_proxy"
+2.1,61.57411072727273,71.49286522765748,74.33341539307587,505.7692366221549,"steep_wall, displacement_exceeds_domain, above_boiling_proxy",34.91412447366718,24.999999999999996,"melt_limit_active, steep_wall, above_boiling_proxy"
+2.2,64.47719777033065,75.56736265359368,78.93814985034997,703.9793325284714,"steep_wall, displacement_exceeds_domain, above_boiling_proxy",35.03911215664928,29.999999999999996,"melt_limit_active, steep_wall, above_boiling_proxy"
+3.1,66.52886318303811,76.90726671882811,79.30809749776554,657.6887282640241,"steep_wall, displacement_exceeds_domain, above_boiling_proxy",34.759274560748146,29.999999999999996,"melt_limit_active, steep_wall, above_boiling_proxy"
+3.2,59.74835100912507,69.96331753415369,73.86134768162623,548.8681561696587,"steep_wall, displacement_exceeds_domain, above_boiling_proxy",35.204689691692515,25.75825523296044,"melt_limit_active, steep_wall, above_boiling_proxy"

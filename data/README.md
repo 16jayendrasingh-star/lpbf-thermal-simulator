@@ -44,3 +44,7 @@ See [docs/notices.md](../docs/notices.md) for consolidated attribution and proje
 
 - **DOI:** https://doi.org/10.18434/mds2-2718 · Terms: NIST open data (`2718_README.txt`).
 - **File (gitignored locally):** `data/raw/AMB2022-718-SH1-MeltPool_Cross-Section_Measurement_Results.xlsx` (`sha256 = 2cfaac96aaca3dabb77b7029f842cdcc7e75c5a2cf3577d0734823246364a931`, verified against `.sha256` sidecar). Evaluated under frozen protocol [docs/stage3-in718-protocol.md](../docs/stage3-in718-protocol.md).
+
+## V3 optical data
+
+[Deisenroth et al., NIST mds2-3842](https://doi.org/10.18434/mds2-3842) provides IN718 coupling traces. Run `uv run --locked python -m lpbf.v3` to acquire the summary CSV and ZIP into data/raw. File digests are in src/lpbf/v3.py and docs/v3.json. The loader reads ZIP members directly. Case 3.2 uses 3_2_3sv.txt for the third repeat to correct the duplicated 3_2_2sv.txt in the file manifest. See [the protocol](../docs/v3-protocol.md) for the test design.

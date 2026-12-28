@@ -1,5 +1,11 @@
 # Model card — LPBF thermal simulator
 
+## V3 research release
+
+The [moving-grid study](moving.md) underpredicts fusion depth at all seven settings. The [statistical comparison](v3-release.md) uses the same measurement campaign and has no independent validation. Use V3 for solver evaluation and teaching.
+
+The [V3 experiment](v3.md) estimates optical capture for a transverse IN718 slice. It is a reduced physics study with IN625 transport proxies. It does not validate melt depth, surface morphology, fluid velocity or process safety. Steep slopes exceed the capillary approximation in every condition. The one-point correction is post hoc and affects comparison tables only. Independent replication remains open.
+
 ## Version 2 scope
 
 Version 2 adds Ti-6Al-4V and IN718, analytical references, screening indicators and uncertainty and optimization studies. The live baseline remains IN625. Use the v2 studies to compare trends, assess model assumptions and reproduce research analyses. The indicators do not establish safe operating conditions or predict certified part quality.
