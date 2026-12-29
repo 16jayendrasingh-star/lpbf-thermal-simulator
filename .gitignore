@@ -10,3 +10,7 @@ dist/
 !docs/demo.npz
 !docs/v3-demo.npz
 !docs/curvature-demo.npz
+!docs/v4-snapshot.npz
+!docs/confined.npz
+!docs/v4-pass.npz
+!docs/v4-bounded.npz

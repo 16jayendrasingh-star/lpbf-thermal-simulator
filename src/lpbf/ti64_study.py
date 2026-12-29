@@ -7,6 +7,8 @@ aggregate/binned validation summaries are written to docs/v2_ti64_stage2.json.
 """
 
 import json
+import os
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 from pathlib import Path
@@ -115,13 +117,15 @@ def _binary_metrics(scores, labels, threshold):
 
 def _make_enthalpy_fn(cfg):
     k_mid, cp_mid = eval_ti64_ref(cfg, cfg["ref_T_mid_K"])
+    k_rt = float(cfg["ref_k_rt_tab_W_mK"])
+    cp_rt = float(cfg["ref_cp_rt_tab_J_kgK"])
     rho = float(cfg["density_kg_m3"])
     t_s = float(cfg["solidus_K"])
     t_0 = float(cfg["initial_K"])
     alpha_mid = k_mid / (rho * cp_mid)
 
     def calc(power_W, speed_m_s, d4sigma_um, *, rt=False):
-        k_val, cp_val = (6.7, 546.0) if rt else (k_mid, cp_mid)
+        k_val, cp_val = (k_rt, cp_rt) if rt else (k_mid, cp_mid)
         return normalized_enthalpy(
             power_W=power_W,
             speed_m_s=speed_m_s,
@@ -140,9 +144,9 @@ def _make_enthalpy_fn(cfg):
         "cp_mid_J_kgK": float(cp_mid),
         "alpha_mid_m2_s": float(alpha_mid),
         "h_s_mid_J_m3": float(rho * cp_mid * (t_s - t_0)),
-        "k_rt_tab_W_mK": 6.7,
-        "cp_rt_tab_J_kgK": 546.0,
-        "h_s_rt_tab_J_m3": float(rho * 546.0 * (t_s - t_0)),
+        "k_rt_tab_W_mK": k_rt,
+        "cp_rt_tab_J_kgK": cp_rt,
+        "h_s_rt_tab_J_m3": float(rho * cp_rt * (t_s - t_0)),
     }
     return calc, meta
 
@@ -324,7 +328,7 @@ def run_stage2():
         for r in dil.to_dict("records")
     ]
 
-    with ThreadPoolExecutor(10) as pool:
+    with ThreadPoolExecutor(min(10, os.cpu_count() or 1)) as pool:
         grid_raw = list(pool.map(lambda s: _cached_run(props, digest, s), grid_specs))
         cun_raw = list(pool.map(lambda s: _cached_run(props, digest, s), cun_specs))
         dil_raw = list(pool.map(lambda s: _cached_run(props, digest, s), dil_specs))
@@ -530,6 +534,13 @@ def run_stage2():
             "n_total": len(cun_pairs),
             "n_ok": cun_ok,
             "n_failed": cun_fail,
+            "error_counts": dict(
+                Counter(
+                    r.get("error", "unknown")
+                    for _, r in cun_pairs
+                    if r["status"] != "ok"
+                )
+            ),
             "max_abs_residual": float(
                 max(abs(r["residual"]) for _, r in cun_pairs if r["status"] == "ok")
             ),
@@ -561,6 +572,13 @@ def run_stage2():
             "n_total": len(dil_pairs),
             "n_ok": dil_ok,
             "n_failed": len(dil_pairs) - dil_ok,
+            "error_counts": dict(
+                Counter(
+                    r.get("error", "unknown")
+                    for _, r in dil_pairs
+                    if r["status"] != "ok"
+                )
+            ),
             "width_mae_um": float(np.mean(np.abs(dil_w_err))) if dil_w_err else None,
             "width_bias_um": float(np.mean(dil_w_err)) if dil_w_err else None,
             "depth_mae_um": float(np.mean(np.abs(dil_d_err))) if dil_d_err else None,

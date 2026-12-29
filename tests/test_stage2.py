@@ -5,7 +5,10 @@ import numpy as np
 import pytest
 
 from lpbf.alloy import eval_ti64_ref, load_ti64, run_alloy, ti64_properties
-from lpbf.ti64_study import roc_auc
+from lpbf.resolved import run as resolved_run
+from lpbf.stage3_study import in625_properties
+from lpbf.study_keys import archive_key
+from lpbf.ti64_study import _digest_sources, roc_auc
 
 
 def test_ti64_properties_monotone_and_limits():
@@ -61,6 +64,23 @@ def test_alloy_validation_and_energy_conservation():
     assert out["boiling_proxy"] == (out["peak_face_K"] > props["t_v"])
 
 
+def test_alloy_matches_resolved_in625():
+    ref = resolved_run(179.2, 0.8, 170.0, 10.0, 0.5, "control", 450.0)
+    got = run_alloy(
+        in625_properties(),
+        power_W=179.2,
+        speed_m_s=0.8,
+        d4sigma_um=170.0,
+        absorptivity=0.30,
+        h_um=10.0,
+        step_us=0.5,
+        margin_um=450.0,
+    )
+    assert got["width_um"] == pytest.approx(ref["width_um"], abs=0.05)
+    assert got["depth_um"] == pytest.approx(ref["depth_um"], abs=0.05)
+    assert got["peak_face_K"] == pytest.approx(ref["peak_face_K"], abs=0.5)
+
+
 def test_roc_auc_exact():
     assert roc_auc([1.0, 2.0, 3.0, 4.0], [0, 0, 1, 1]) == pytest.approx(1.0)
     assert roc_auc([4.0, 3.0, 2.0, 1.0], [0, 0, 1, 1]) == pytest.approx(0.0)
@@ -72,10 +92,16 @@ def test_stage2_artifact_integrity():
     path = Path("docs/v2_ti64_stage2.json")
     assert path.exists()
     data = json.loads(path.read_text())
+    current = _digest_sources()
+    assert data["source_digest"] in {current, archive_key(current)}
     assert data["sweep"]["n_total"] == 121
     assert len(data["grid"]) == 121
-    assert data["cunningham_2019_summary"]["n_total"] == 70
-    assert data["dilip_2017_summary"]["n_total"] == 16
+    cun = data["cunningham_2019_summary"]
+    dil = data["dilip_2017_summary"]
+    assert cun["n_total"] == 70
+    assert sum(cun["error_counts"].values()) == cun["n_failed"]
+    assert dil["n_total"] == 16
+    assert sum(dil["error_counts"].values()) == dil["n_failed"]
     assert data["classification_summary"]["n_binary_eval"] > 50
     for rec in data["grid"]:
         if rec["status"] == "ok":

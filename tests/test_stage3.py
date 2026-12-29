@@ -5,6 +5,8 @@ from pathlib import Path
 import numpy as np
 import pytest
 
+from lpbf.stage3_study import _digest_sources
+from lpbf.study_keys import archive_key
 from lpbf.uq_bo import (
     MaternGP,
     baseline_search_run,
@@ -66,6 +68,29 @@ def test_constrained_bo_handles_failures_and_improves():
     assert len(bo["history"]) == 15
     assert bo["final_best_feasible"] is not None
     assert bo["final_best_feasible"] <= max(0.05, lhs["final_best_feasible"] + 0.02)
+
+
+def test_constrained_bo_ignores_nonfinite_obj():
+    def synth_nan(x):
+        if x[0] > 0.7:
+            return {
+                "status": "ok",
+                "feasible": False,
+                "obj": float("nan"),
+                "runtime_s": 0.0,
+            }
+        return {
+            "status": "ok",
+            "feasible": True,
+            "obj": float(abs(x[0] - 0.3)),
+            "runtime_s": 0.0,
+        }
+
+    bo = constrained_bo_run(
+        synth_nan, [(0.0, 1.0), (0.0, 1.0)], budget=8, n_init=4, seed=0
+    )
+    assert bo["final_best_feasible"] is not None
+    assert np.isfinite(bo["final_best_feasible"])
 
 
 def test_bayesian_posterior_normalized():
@@ -160,15 +185,25 @@ def test_bayesian_posterior_normalized():
     assert np.sum(out["posterior_matrix"]) == pytest.approx(1.0)
     assert out["map_pair"]["a"] == 0.30
     assert 0.0 <= out["predictive"]["A"]["prob_exceeds_boiling_proxy"] <= 1.0
+    # Step-function discrete quantiles must land strictly on support values.
+    assert out["predictive"]["A"]["peak_K"]["q05"] in {3100.0, 3150.0, 3300.0}
+    assert out["predictive"]["A"]["peak_K"]["q50"] in {3100.0, 3150.0, 3300.0}
+    assert out["predictive"]["A"]["peak_K"]["q95"] in {3100.0, 3150.0, 3300.0}
 
 
 def test_stage3_artifact_integrity():
     path = Path("docs/v2_stage3.json")
     assert path.exists()
     d = json.loads(path.read_text())
+    current = _digest_sources()
+    assert d["source_digest"] in {current, archive_key(current)}
     assert d["in718_amb2022"]["n_conditions"] == 7
     assert d["in718_amb2022"]["n_replicates_total"] == 42
-    assert d["sobol_uq"]["n_fvm_evals"] == 448
+    assert (
+        sum(d["in718_amb2022"]["error_counts"].values())
+        == d["in718_amb2022"]["n_failed"]
+    )
+    assert d["sobol_uq"]["n_fvm_evals"] == 1792
     assert d["sobol_uq"]["max_abs_residual"] < 1e-8
     assert np.sum(d["bayesian_identifiability"]["posterior_matrix"]) == pytest.approx(
         1.0

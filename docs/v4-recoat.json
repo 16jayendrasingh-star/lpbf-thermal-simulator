@@ -1,0 +1,291 @@
+{
+  "signature": "36f3addaa6af58c48631fa57e41ffd8f0f464d995418227deb4441a7a7bc5ea6",
+  "attempts": [
+    {
+      "inputs": [
+        180.0,
+        0.96,
+        90.0
+      ],
+      "settings": {
+        "layers": 1,
+        "geometric": false,
+        "thickness_um": 0,
+        "span_um": 24.0,
+        "dwell_us": 2.0
+      },
+      "layers": [
+        {
+          "added_kg": 0.0,
+          "initial_peak_K": 298.15,
+          "section_area_um2": 1152.0,
+          "repeat_hot_area_um2": 0.0,
+          "depth_from_layer_um": 24.0
+        }
+      ],
+      "thermal_residual": 6.248474121093769e-16,
+      "mass_residual": 0.0,
+      "optical_residual": -2.9976021664879227e-15,
+      "steps": 135,
+      "max_cfl": 0.06806989989080241,
+      "div_dt": 1.4802973661668754e-17,
+      "peak_K": 3721.982672117876,
+      "absorbed_J": 0.001349999999999996,
+      "evaporated_kg": 1.4931804664496816e-12,
+      "boundary_K": 298.1501913061144,
+      "warnings": [
+        "equal_density_carrier",
+        "single_hit_optics",
+        "properties_extrapolated"
+      ],
+      "transport": "donor",
+      "enclosed_cells": []
+    },
+    {
+      "inputs": [
+        180.0,
+        0.96,
+        90.0
+      ],
+      "settings": {
+        "layers": 1,
+        "geometric": true,
+        "thickness_um": 0,
+        "span_um": 24.0,
+        "dwell_us": 2.0
+      },
+      "layers": [
+        {
+          "added_kg": 0.0,
+          "initial_peak_K": 298.15,
+          "section_area_um2": 1152.0,
+          "repeat_hot_area_um2": 0.0,
+          "depth_from_layer_um": 24.0
+        }
+      ],
+      "thermal_residual": 6.248474121093769e-16,
+      "mass_residual": -6.496390726949487e-16,
+      "optical_residual": -2.9976021664879227e-15,
+      "steps": 135,
+      "max_cfl": 0.06746620513360295,
+      "div_dt": 1.1102230246251564e-17,
+      "peak_K": 3579.342595860994,
+      "absorbed_J": 0.001349999999999996,
+      "evaporated_kg": 1.859614129279115e-12,
+      "boundary_K": 298.152203077666,
+      "warnings": [
+        "equal_density_carrier",
+        "single_hit_optics",
+        "properties_extrapolated"
+      ],
+      "transport": "PLIC",
+      "enclosed_cells": []
+    },
+    {
+      "inputs": [
+        180.0,
+        0.96,
+        90.0
+      ],
+      "settings": {
+        "layers": 2,
+        "geometric": false,
+        "thickness_um": 24,
+        "span_um": 24.0,
+        "dwell_us": 2.0
+      },
+      "layers": [
+        {
+          "added_kg": 1.3790020608000003e-08,
+          "initial_peak_K": 298.15,
+          "section_area_um2": 2016.0,
+          "repeat_hot_area_um2": 0.0,
+          "depth_from_layer_um": 24.0
+        },
+        {
+          "added_kg": 1.3724487752327754e-08,
+          "initial_peak_K": 3447.5078297404693,
+          "section_area_um2": 3168.0,
+          "repeat_hot_area_um2": 864.0,
+          "depth_from_layer_um": 48.0
+        }
+      ],
+      "thermal_residual": -4.842567443847644e-15,
+      "mass_residual": -9.704294485996509e-17,
+      "optical_residual": 2.6645352591003757e-15,
+      "steps": 270,
+      "max_cfl": 0.12714282760534998,
+      "div_dt": 3.515706244646329e-17,
+      "peak_K": 3803.181750498452,
+      "absorbed_J": 0.002700000000000007,
+      "evaporated_kg": 8.500384518120739e-12,
+      "boundary_K": 298.152902888464,
+      "warnings": [
+        "equal_density_carrier",
+        "single_hit_optics",
+        "homogenized_feed",
+        "properties_extrapolated"
+      ],
+      "transport": "donor",
+      "enclosed_cells": []
+    },
+    {
+      "inputs": [
+        180.0,
+        0.96,
+        90.0
+      ],
+      "settings": {
+        "layers": 2,
+        "geometric": true,
+        "thickness_um": 24,
+        "span_um": 24.0,
+        "dwell_us": 2.0
+      },
+      "layers": [
+        {
+          "added_kg": 1.3790020608000003e-08,
+          "initial_peak_K": 298.15,
+          "section_area_um2": 2016.0,
+          "repeat_hot_area_um2": 0.0,
+          "depth_from_layer_um": 24.0
+        },
+        {
+          "added_kg": 1.377807952772395e-08,
+          "initial_peak_K": 3213.6262907830974,
+          "section_area_um2": 4032.0,
+          "repeat_hot_area_um2": 1440.0,
+          "depth_from_layer_um": 60.0
+        }
+      ],
+      "thermal_residual": -4.842567443847644e-15,
+      "mass_residual": -1.091512617250733e-15,
+      "optical_residual": 2.6645352591003757e-15,
+      "steps": 270,
+      "max_cfl": 0.1441075822072019,
+      "div_dt": 2.960594732333751e-17,
+      "peak_K": 3805.907331977694,
+      "absorbed_J": 0.002700000000000007,
+      "evaporated_kg": 5.1100725757940705e-12,
+      "boundary_K": 298.1528871770399,
+      "warnings": [
+        "equal_density_carrier",
+        "single_hit_optics",
+        "homogenized_feed",
+        "properties_extrapolated"
+      ],
+      "transport": "PLIC",
+      "enclosed_cells": []
+    },
+    {
+      "inputs": [
+        180.0,
+        0.96,
+        90.0
+      ],
+      "settings": {
+        "layers": 3,
+        "geometric": false,
+        "thickness_um": 24,
+        "span_um": 24.0,
+        "dwell_us": 2.0
+      },
+      "layers": [
+        {
+          "added_kg": 1.3790020608000003e-08,
+          "initial_peak_K": 298.15,
+          "section_area_um2": 2016.0,
+          "repeat_hot_area_um2": 0.0,
+          "depth_from_layer_um": 24.0
+        },
+        {
+          "added_kg": 1.3724485717091468e-08,
+          "initial_peak_K": 3447.508876970626,
+          "section_area_um2": 3168.0,
+          "repeat_hot_area_um2": 864.0,
+          "depth_from_layer_um": 48.0
+        },
+        {
+          "added_kg": 1.3677707409825322e-08,
+          "initial_peak_K": 3409.001034695183,
+          "section_area_um2": 3744.0,
+          "repeat_hot_area_um2": 1440.0,
+          "depth_from_layer_um": 60.0
+        }
+      ],
+      "thermal_residual": -9.164428710937435e-15,
+      "mass_residual": 0.0,
+      "optical_residual": 7.105427357601002e-15,
+      "steps": 405,
+      "max_cfl": 0.1297085681159248,
+      "div_dt": 3.8857805861880476e-17,
+      "peak_K": 3807.705638365539,
+      "absorbed_J": 0.004050000000000028,
+      "evaporated_kg": 1.5402506697415105e-11,
+      "boundary_K": 298.1675714003482,
+      "warnings": [
+        "equal_density_carrier",
+        "single_hit_optics",
+        "homogenized_feed",
+        "properties_extrapolated"
+      ],
+      "transport": "donor",
+      "enclosed_cells": []
+    },
+    {
+      "inputs": [
+        180.0,
+        0.96,
+        90.0
+      ],
+      "settings": {
+        "layers": 3,
+        "geometric": true,
+        "thickness_um": 24,
+        "span_um": 24.0,
+        "dwell_us": 2.0
+      },
+      "layers": [
+        {
+          "added_kg": 1.3790020608000003e-08,
+          "initial_peak_K": 298.15,
+          "section_area_um2": 2016.0,
+          "repeat_hot_area_um2": 0.0,
+          "depth_from_layer_um": 24.0
+        },
+        {
+          "added_kg": 1.377816470559125e-08,
+          "initial_peak_K": 3217.081056820129,
+          "section_area_um2": 4032.0,
+          "repeat_hot_area_um2": 1440.0,
+          "depth_from_layer_um": 60.0
+        },
+        {
+          "added_kg": 1.3774176568612519e-08,
+          "initial_peak_K": 3337.592429503792,
+          "section_area_um2": 5760.0,
+          "repeat_hot_area_um2": 3456.0,
+          "depth_from_layer_um": 84.0
+        }
+      ],
+      "thermal_residual": -9.372711181640559e-15,
+      "mass_residual": -1.1990553826865402e-15,
+      "optical_residual": 7.105427357601002e-15,
+      "steps": 405,
+      "max_cfl": 0.14414914168188464,
+      "div_dt": 2.960594732333751e-17,
+      "peak_K": 3806.9996897547458,
+      "absorbed_J": 0.004050000000000028,
+      "evaporated_kg": 8.1970023811878e-12,
+      "boundary_K": 298.20212965335185,
+      "warnings": [
+        "equal_density_carrier",
+        "single_hit_optics",
+        "homogenized_feed",
+        "properties_extrapolated"
+      ],
+      "transport": "PLIC",
+      "enclosed_cells": []
+    }
+  ]
+}

@@ -283,7 +283,7 @@ def run_alloy(
         "peak_face_K": float(peak),
         "edge_K": float(np.interp(edge_u, props["H"], props["t"])),
         "boiling_proxy": bool(peak > props["t_v"]),
-        "extrapolated": bool(peak > props["t_l"]),
+        "extrapolated": bool(peak > props["t_l"] or props["t_0"] < 298.15),
         "stored_J": stored,
         "absorbed_J": energy,
         "residual": float(residual),

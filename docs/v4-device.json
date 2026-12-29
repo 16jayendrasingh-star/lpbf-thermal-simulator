@@ -1,0 +1,215 @@
+{
+  "signature": "36f3addaa6af58c48631fa57e41ffd8f0f464d995418227deb4441a7a7bc5ea6",
+  "device": "NVIDIA GeForce RTX 3050 A Laptop GPU",
+  "cupy": "14.3.0",
+  "field_errors": [
+    4.440892098500626e-16,
+    1.4432899320127035e-15,
+    1.2212453270876722e-15,
+    1.3877787807814457e-15,
+    1.1102230246251565e-16,
+    1.1102230246251565e-16,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "comparisons": [
+    {
+      "settings": {
+        "h_um": 12.0,
+        "span_um": 24.0,
+        "layers": 2,
+        "thickness_um": 24.0,
+        "dwell_us": 2.0
+      },
+      "inputs": [
+        180.0,
+        0.96,
+        90.0
+      ],
+      "cpu": {
+        "layers": [
+          {
+            "added_kg": 1.3790020608000003e-08,
+            "initial_peak_K": 298.15,
+            "section_area_um2": 2016.0,
+            "repeat_hot_area_um2": 0.0,
+            "depth_from_layer_um": 24.0
+          },
+          {
+            "added_kg": 1.3724487752327754e-08,
+            "initial_peak_K": 3447.5078297404693,
+            "section_area_um2": 3168.0,
+            "repeat_hot_area_um2": 864.0,
+            "depth_from_layer_um": 48.0
+          }
+        ],
+        "thermal_residual": -4.842567443847644e-15,
+        "mass_residual": -9.704294485996509e-17,
+        "optical_residual": 2.6645352591003757e-15,
+        "steps": 270,
+        "max_cfl": 0.12714282760534998,
+        "div_dt": 3.515706244646329e-17,
+        "peak_K": 3803.181750498452,
+        "absorbed_J": 0.002700000000000007,
+        "evaporated_kg": 8.500384518120739e-12,
+        "boundary_K": 298.152902888464,
+        "warnings": [
+          "equal_density_carrier",
+          "single_hit_optics",
+          "homogenized_feed",
+          "properties_extrapolated"
+        ],
+        "transport": "donor",
+        "enclosed_cells": []
+      },
+      "cpu_seconds": [
+        4.73441147399717,
+        4.6739467270017485,
+        4.840759059996344
+      ],
+      "gpu": {
+        "layers": [
+          {
+            "added_kg": 1.3790020608000001e-08,
+            "initial_peak_K": 298.15,
+            "section_area_um2": 2016.0,
+            "repeat_hot_area_um2": 0.0,
+            "depth_from_layer_um": 24.0
+          },
+          {
+            "added_kg": 1.3724487752327756e-08,
+            "initial_peak_K": 3447.5078297404625,
+            "section_area_um2": 3168.0,
+            "repeat_hot_area_um2": 864.0,
+            "depth_from_layer_um": 48.0
+          }
+        ],
+        "thermal_residual": -4.842567443847644e-15,
+        "mass_residual": 9.704294485996509e-17,
+        "optical_residual": 2.6645352591003757e-15,
+        "steps": 270,
+        "max_cfl": 0.12714282760534984,
+        "div_dt": 2.960594732333751e-17,
+        "peak_K": 3803.1817504984515,
+        "absorbed_J": 0.002700000000000007,
+        "evaporated_kg": 8.500384518120608e-12,
+        "boundary_K": 298.152902888464,
+        "warnings": [
+          "equal_density_carrier",
+          "single_hit_optics",
+          "homogenized_feed",
+          "properties_extrapolated"
+        ],
+        "transport": "donor",
+        "enclosed_cells": []
+      },
+      "gpu_seconds": [
+        3.2324416109986487,
+        3.471115223997913,
+        3.2194613909960026
+      ],
+      "speedup": 1.464654909121311
+    },
+    {
+      "settings": {
+        "h_um": 8.0,
+        "span_um": 24.0,
+        "layers": 2,
+        "thickness_um": 24.0,
+        "dwell_us": 2.0
+      },
+      "inputs": [
+        180.0,
+        0.96,
+        90.0
+      ],
+      "cpu": {
+        "layers": [
+          {
+            "added_kg": 1.41256507392e-08,
+            "initial_peak_K": 298.15,
+            "section_area_um2": 2048.0,
+            "repeat_hot_area_um2": 0.0,
+            "depth_from_layer_um": 32.0
+          },
+          {
+            "added_kg": 1.3997127118263179e-08,
+            "initial_peak_K": 3496.1492541025464,
+            "section_area_um2": 2688.0,
+            "repeat_hot_area_um2": 512.0,
+            "depth_from_layer_um": 56.0
+          }
+        ],
+        "thermal_residual": 1.851399739583341e-15,
+        "mass_residual": 0.0,
+        "optical_residual": -4.3298697960381105e-15,
+        "steps": 270,
+        "max_cfl": 0.18892011214980692,
+        "div_dt": 9.020562075079397e-17,
+        "peak_K": 4621.109479344544,
+        "absorbed_J": 0.0026999999999999884,
+        "evaporated_kg": 1.8434514583222412e-11,
+        "boundary_K": 298.15028450440417,
+        "warnings": [
+          "equal_density_carrier",
+          "single_hit_optics",
+          "homogenized_feed",
+          "properties_extrapolated"
+        ],
+        "transport": "donor",
+        "enclosed_cells": []
+      },
+      "cpu_seconds": [
+        17.526804742999957,
+        23.926485124000465,
+        19.04877578400192
+      ],
+      "gpu": {
+        "layers": [
+          {
+            "added_kg": 1.4125650739199998e-08,
+            "initial_peak_K": 298.15,
+            "section_area_um2": 2048.0,
+            "repeat_hot_area_um2": 0.0,
+            "depth_from_layer_um": 32.0
+          },
+          {
+            "added_kg": 1.3997127118261518e-08,
+            "initial_peak_K": 3496.149254102337,
+            "section_area_um2": 2688.0,
+            "repeat_hot_area_um2": 512.0,
+            "depth_from_layer_um": 56.0
+          }
+        ],
+        "thermal_residual": 2.0365397135416753e-15,
+        "mass_residual": -1.6845970232996013e-16,
+        "optical_residual": -4.3298697960381105e-15,
+        "steps": 270,
+        "max_cfl": 0.1889201121498617,
+        "div_dt": 5.689893001203927e-17,
+        "peak_K": 4621.10947941433,
+        "absorbed_J": 0.0026999999999999884,
+        "evaporated_kg": 1.8434514583193893e-11,
+        "boundary_K": 298.15028450440417,
+        "warnings": [
+          "equal_density_carrier",
+          "single_hit_optics",
+          "homogenized_feed",
+          "properties_extrapolated"
+        ],
+        "transport": "donor",
+        "enclosed_cells": []
+      },
+      "gpu_seconds": [
+        2.638992331994814,
+        2.507434593004291,
+        2.9756255259999307
+      ],
+      "speedup": 7.218200505191674
+    }
+  ]
+}

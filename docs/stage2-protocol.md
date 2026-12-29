@@ -50,3 +50,7 @@ Frozen **before inspecting any Ti-6Al-4V outcome column** (`depth of meltpool`, 
 ## 4. Reporting rules
 
 Retain every failure, out-of-bounds table error, missing metric, and negative result. Do **not** adjust `A`, `k(T)`, `c_p(T)`, thresholds, or inclusion rules after inspecting outcomes.
+
+---
+
+*Post-release clarification:* `configs/ti64.json` originally carried an unused `ref_T_rt_K: 298.15` field while `ti64_study.py` used the tabulated Mills (2002) room-temperature pair `(6.7 W/(m·K), 546.0 J/(kg·K))` (whereas the piecewise-linear correlation evaluates to `(5.94, 547.1)` at `298.15 K`). The config now declares `ref_k_rt_tab_W_mK` and `ref_cp_rt_tab_J_kgK` explicitly without changing any numerical values. Cunningham et al. (2019) and Dilip et al. (2017) rows were loaded from `MeltpoolNet` and not cross-checked directly against the *Science* supplementary table.

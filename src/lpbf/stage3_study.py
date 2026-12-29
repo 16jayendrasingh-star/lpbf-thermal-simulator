@@ -6,6 +6,8 @@ Writes results to ``docs/v2_stage3.json`` with atomic caches under
 """
 
 import json
+import os
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 from math import pi
@@ -215,6 +217,9 @@ def _run_in718_amb2022():
         "n_replicates_total": len(bp1),
         "n_ok": len(ok),
         "n_failed": len(records) - len(ok),
+        "error_counts": dict(
+            Counter(r.get("error", "unknown") for r in records if r["status"] != "ok")
+        ),
         "width_mae_um": float(np.mean([abs(r["width_err_um"]) for r in ok]))
         if ok
         else None,
@@ -227,7 +232,7 @@ def _run_in718_amb2022():
 
 
 def _run_sobol_uq(digest):
-    """Direct 3D FVM Sobol UQ (N=64, 5 inputs = 448 runs) + Eagar-Tsai check."""
+    """Direct 3D FVM Sobol UQ (N=256, 5 inputs = 1792 runs) + Eagar-Tsai check."""
     names = ["absorptivity", "k_scale", "cp_scale", "d4sigma_um", "initial_K"]
     bounds = [
         (0.24, 0.36),  # A ±20% around 0.30
@@ -236,7 +241,7 @@ def _run_sobol_uq(digest):
         (153.0, 187.0),  # D4sigma ±10% around 170 um
         (288.15, 348.15),  # substrate preheat / ambient range
     ]
-    n_base = 64
+    n_base = 256
     pts, d = saltelli_design(n_base, bounds, seed=2026)
     cache_dir = Path("results/v2_stage3/sobol")
     cache_dir.mkdir(parents=True, exist_ok=True)
@@ -291,7 +296,7 @@ def _run_sobol_uq(digest):
         return rec
 
     t0 = perf_counter()
-    with ThreadPoolExecutor(10) as pool:
+    with ThreadPoolExecutor(min(10, os.cpu_count() or 1)) as pool:
         results = list(pool.map(_eval_one, pts))
     fvm_time = perf_counter() - t0
 
@@ -309,8 +314,8 @@ def _run_sobol_uq(digest):
                 **sobol_indices_jansen(vals, n_base, d, n_boot=300, seed=42),
             }
 
-    # Cross-check on exact analytical Eagar-Tsai (N=128 -> 896 evals, constant properties).
-    n_et = 128
+    # Cross-check on exact analytical Eagar-Tsai (N=512 -> 3584 evals, constant properties).
+    n_et = 512
     pts_et, d_et = saltelli_design(n_et, bounds, seed=2027)
 
     def _eval_et(row):
@@ -329,7 +334,7 @@ def _run_sobol_uq(digest):
         )
         return dims["width_m"] * 1e6, dims["depth_m"] * 1e6, dims["peak_K"]
 
-    with ThreadPoolExecutor(10) as pool:
+    with ThreadPoolExecutor(min(10, os.cpu_count() or 1)) as pool:
         et_res = list(pool.map(_eval_et, pts_et))
     et_arr = np.asarray(et_res, dtype=float)
     indices_et = {
@@ -436,7 +441,7 @@ def _run_constrained_bo():
         + [("lhs", s) for s in seeds]
         + [("grid", 0)]
     )
-    with ThreadPoolExecutor(11) as pool:
+    with ThreadPoolExecutor(min(11, os.cpu_count() or 1)) as pool:
         all_runs = list(pool.map(_run_seed, specs))
     bo_runs = all_runs[:5]
     lhs_runs = all_runs[5:10]

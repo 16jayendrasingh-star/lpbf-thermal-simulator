@@ -1,0 +1,22 @@
+setting,power_W,speed_m_s,beam_um,status,metric,measured,v3,fixed,reflected
+section0,285.0,0.8,67.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",width_um,156.1355,128.0,100.0,80.0
+section0,285.0,0.8,67.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",depth_um,176.45600000000002,43.73659882825213,110.0,180.0
+section1,245.0,0.96,67.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",width_um,129.4325,120.0,80.0,80.0
+section1,245.0,0.96,67.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",depth_um,116.932,39.56598459241496,90.0,120.0
+section2,285.0,0.96,49.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",width_um,106.2025,112.0,60.0,80.0
+section2,285.0,0.96,49.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",depth_um,227.21699999999998,36.82855018849338,120.0,210.0
+section3,285.0,0.96,67.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",width_um,136.28650000000002,128.0,100.0,80.0
+section3,285.0,0.96,67.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",depth_um,139.7135,40.42609754212177,100.0,140.0
+section4,285.0,0.96,82.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",width_um,141.68000000000004,144.0,80.0,100.0
+section4,285.0,0.96,82.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",depth_um,102.419,42.76639206035311,90.0,80.0
+section5,325.0,0.96,67.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",width_um,134.26250000000002,128.0,100.0,80.0
+section5,325.0,0.96,67.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",depth_um,166.06000000000003,41.31629268594352,110.0,170.0
+section6,285.0,1.2,67.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",width_um,112.9415,128.0,100.0,80.0
+section6,285.0,1.2,67.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",depth_um,109.733,36.540083507324916,90.0,90.0
+0,285.0,0.96,110.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",coupling_pct,63.48357092860978,33.855918387500104,30.0,33.63569041432209
+1.1,285.0,0.96,76.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",coupling_pct,72.9334920096463,33.716619401328614,30.0,41.33162248628629
+1.2,285.0,0.96,131.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",coupling_pct,54.78073972088029,33.223908279592386,30.0,31.158125434570437
+2.1,285.0,1.2,110.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",coupling_pct,61.57411072727273,33.51111084024731,30.0,32.19045455144543
+2.2,285.0,0.8,110.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",coupling_pct,64.47719777033065,33.72693956824459,30.0,34.65713366941249
+3.1,325.0,0.96,110.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",coupling_pct,66.52886318303811,33.51880500541877,30.0,34.41218946308935
+3.2,245.0,0.96,110.0,"transverse_ray_proxy, diffuse_interface, equal_density_carrier, properties_extrapolated, boundary_heating",coupling_pct,59.74835100912507,33.84989407243532,30.0,32.62293990530245

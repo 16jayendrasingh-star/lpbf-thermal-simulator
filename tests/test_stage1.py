@@ -6,6 +6,7 @@ import numpy as np
 import pytest
 
 from lpbf.analytical import eagar_tsai, eagar_tsai_dimensions, rosenthal
+from lpbf.printability import _digest_sources
 from lpbf.regimes import (
     KING_TO_HANN_FACTOR,
     aspect_ratio,
@@ -19,6 +20,7 @@ from lpbf.regimes import (
 )
 from lpbf.solver import Case
 from lpbf.study import reference
+from lpbf.study_keys import archive_key
 
 
 def test_rosenthal_pde_and_singularity():
@@ -215,13 +217,23 @@ def test_stage1_artifact_integrity():
     path = Path("docs/v2_printability_in625.json")
     assert path.exists()
     data = json.loads(path.read_text())
+    current = _digest_sources()
+    assert data["source_digest"] in {current, archive_key(current)}
     assert data["sweep"]["n_total"] == 121
     assert len(data["grid"]) == 121
     assert len(data["experimental_regimes"]) == 34
+    missing_len = []
     for rec in data["grid"]:
         if rec["status"] == "ok":
             assert abs(rec["residual"]) < 1e-8
             assert rec["width_um"] >= 0 and rec["depth_um"] >= 0
+            if rec["length_um"] is None:
+                missing_len.append((rec["power_W"], rec["speed_m_s"], rec["regime"]))
+    assert missing_len == [
+        (60.0, 1.4, "no_melt"),
+        (60.0, 1.7, "no_melt"),
+        (60.0, 2.0, "no_melt"),
+    ]
     assert data["analytical_comparison"]["rms_fvm_vs_et_finite_K"] < 50.0
     for case in ("A", "B", "C"):
         assert data["solidification_gr"][case]["n_points"] >= 10

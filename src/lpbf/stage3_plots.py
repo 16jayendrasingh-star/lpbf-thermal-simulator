@@ -58,7 +58,7 @@ def build_figures():
             label=lbl,
         )
     ax_sob.set(
-        title="(a) Direct 3D FVM Total Sobol Sₜᵢ  (448 Runs, 95% Bootstrap CI)",
+        title=f"(a) Direct 3D FVM Total Sobol Sₜᵢ  ({sob['n_fvm_evals']} Runs, 95% Bootstrap CI)",
         xticks=x,
         xticklabels=params,
         ylabel="Total-order Sobol index Sₜᵢ",
@@ -321,7 +321,7 @@ def build_figures():
     a2.axhline(0.5, color="#6b7280", ls="--", lw=1.3, label="D/W = 0.5 marker")
     a2.set(
         title="(b) Three-Alloy Collapse: IN625 + IN718 + Ti-6Al-4V",
-        xlabel="Normalized enthalpy ΔH/hₛ (σ = D4σ/4, unfitted A)",
+        xlabel="Normalized enthalpy ΔH/hₛ  (σ = D4σ/4)\nT_ref/Tₛ: IN625 0.66, IN718 0.64, Ti-6Al-4V 0.58",
         ylabel="Measured aspect ratio (D/W)",
     )
     a2.legend(fontsize=7.3, frameon=True, framealpha=0.92)

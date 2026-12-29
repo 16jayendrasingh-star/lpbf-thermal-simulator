@@ -36,13 +36,14 @@ See [docs/notices.md](../docs/notices.md) for consolidated attribution and proje
 
 - **Repository / citation:** https://github.com/BaratiLab/MeltpoolNet · Akbari et al. (2022), *Additive Manufacturing* 55, 102817 (`doi:10.1016/j.addma.2022.102817`).
 - **License note:** the upstream GitHub repository has no explicit LICENSE file, so both CSVs remain gitignored in `data/raw/` and are **never redistributed**. `docs/v2_ti64_stage2.json` stores only digests, simulation outputs, and aggregate validation metrics.
-- **Files & pinned SHA-256 digests:**
-  - `data/raw/meltpoolnet_regression.csv` — `197b111bcb3c531d38c8dd7ea0d4e1f78c8b6b03e0fd900a5505c2b18414a4f6` (includes Cunningham et al. 2019 *Science* `paper ID = '34'` and Dilip et al. 2017 `paper ID = '2'`).
-  - `data/raw/meltpoolnet_classification.csv` — `5c2a2a719af790acd5f948f7f17c22c806b41f48283ca31e7cdf439c63a2bf80`.
+- **Files, direct URLs & pinned SHA-256 digests:**
+  - `data/raw/meltpoolnet_regression.csv` — https://raw.githubusercontent.com/BaratiLab/MeltpoolNet/main/Data/meltpoolnet_regression.csv · `sha256 = 197b111bcb3c531d38c8dd7ea0d4e1f78c8b6b03e0fd900a5505c2b18414a4f6` (includes Cunningham et al. 2019 *Science* `paper ID = '34'` and Dilip et al. 2017 `paper ID = '2'`).
+  - `data/raw/meltpoolnet_classification.csv` — https://raw.githubusercontent.com/BaratiLab/MeltpoolNet/main/Data/meltpoolnet_classification.csv · `sha256 = 5c2a2a719af790acd5f948f7f17c22c806b41f48283ca31e7cdf439c63a2bf80`.
 
 ## 5. NIST AMB2022-03 — bare-plate IN718 (Stage 3a)
 
 - **DOI:** https://doi.org/10.18434/mds2-2718 · Terms: NIST open data (`2718_README.txt`).
+- **Direct URL:** https://data.nist.gov/od/ds/ark:/88434/mds2-2718/AMB2022-718-SH1-MeltPool_Cross-Section_Measurement_Results.xlsx
 - **File (gitignored locally):** `data/raw/AMB2022-718-SH1-MeltPool_Cross-Section_Measurement_Results.xlsx` (`sha256 = 2cfaac96aaca3dabb77b7029f842cdcc7e75c5a2cf3577d0734823246364a931`, verified against `.sha256` sidecar). Evaluated under frozen protocol [docs/stage3-in718-protocol.md](../docs/stage3-in718-protocol.md).
 
 ## V3 optical data

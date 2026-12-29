@@ -1,0 +1,65 @@
+case,control,limit_um,status,depth_um,width_um,coupling_pp,version,group
+section2,Mesh 5 → 4 µm,5,fail,10.272110700,7.260580514,0.036639573,before,original
+section2,Time 0.1 → 0.05 µs at 5 µm,3,fail,8.864602830,0.505885276,0.049732670,before,original
+section2,Adaptive at 5 µm,5,fail,7.121159971,1.063680356,0.176602745,before,original
+section2,Scan 480 → 640 µm,3,pass,2.597185417,0.921862604,0.295022824,before,original
+section2,Window at 640 µm,3,pass,1.174183946,1.060215650,0.145115699,before,original
+section2,Gas 0.5 → 0.25 cells,3,fail,13.484167625,0.729375585,0.124542125,before,original
+section3,Mesh 5 → 4 µm,5,pass,4.627298595,1.582785412,0.058394783,before,original
+section3,Time 0.1 → 0.05 µs at 5 µm,3,fail,6.181055672,4.743783933,0.070819495,before,original
+section3,Adaptive at 5 µm,5,fail,1.511207507,5.347724358,0.157405294,before,original
+section3,Scan 480 → 640 µm,3,fail,4.934553417,0.203486699,0.138792409,before,original
+section3,Window at 640 µm,3,fail,3.598966077,1.127907435,0.036856318,before,original
+section3,Gas 0.5 → 0.25 cells,3,pass,2.963321459,0.309676343,0.089076795,before,original
+section0,step_us 0.2 → 0.1,3,fail,15.082730628,0.335642832,0.485997014,before,followup
+section0,step_us 0.1 → 0.05,3,pass,0.987554274,0.637509797,0.399691508,before,followup
+section1,step_us 0.2 → 0.1,3,fail,3.574754890,1.172113632,0.638319717,before,followup
+section1,step_us 0.1 → 0.05,3,fail,5.389681414,0.651069977,0.600114819,before,followup
+section2,step_us 0.2 → 0.1,3,fail,5.167327695,3.583344996,0.264180091,before,followup
+section2,step_us 0.1 → 0.05,3,fail,8.192896495,1.835754984,0.613628910,before,followup
+section2,gas_limit 0.5 → 0.25,3,fail,13.484167625,0.729375585,0.124559312,before,followup
+section2,gas_limit 0.25 → 0.125,3,fail,13.741008229,0.242628462,0.190572423,before,followup
+section2,gas_limit 0.125 → 0.1,3,unresolved,,,,before,followup
+section3,step_us 0.2 → 0.1,3,fail,3.043099933,1.314051350,0.624962779,before,followup
+section3,step_us 0.1 → 0.05,3,pass,0.251165668,1.257566106,0.399742932,before,followup
+section3,gas_limit 0.5 → 0.25,3,pass,2.963321459,0.309676341,0.089057440,before,followup
+section3,gas_limit 0.25 → 0.125,3,fail,5.139282474,1.179173742,0.325156997,before,followup
+section3,gas_limit 0.125 → 0.1,3,pass,2.213059836,1.504067075,0.038082274,before,followup
+section4,step_us 0.2 → 0.1,3,pass,0.607133550,1.964053093,0.616244096,before,followup
+section4,step_us 0.1 → 0.05,3,pass,0.391955537,2.694687169,0.641440483,before,followup
+section5,step_us 0.2 → 0.1,3,pass,1.750187321,1.079283834,0.408815494,before,followup
+section5,step_us 0.1 → 0.05,3,fail,5.806222156,1.280545915,0.466211772,before,followup
+section6,step_us 0.2 → 0.1,3,pass,2.630520466,1.068877738,0.524804533,before,followup
+section6,step_us 0.1 → 0.05,3,pass,0.685425665,0.043887222,0.414725794,before,followup
+section2,Mesh 5 → 4 µm,5,fail,10.272110700,7.260580514,0.036639573,after,original
+section2,Time 0.1 → 0.05 µs at 5 µm,3,fail,8.864602830,0.505885276,0.049732670,after,original
+section2,Adaptive at 5 µm,5,fail,7.121159971,1.063680356,0.176602745,after,original
+section2,Scan 480 → 640 µm,3,pass,2.597185417,0.921862604,0.295022824,after,original
+section2,Window at 640 µm,3,pass,1.174183946,1.060215650,0.145115699,after,original
+section2,Gas 0.5 → 0.25 cells,3,fail,13.484167625,0.729375585,0.124542125,after,original
+section3,Mesh 5 → 4 µm,5,pass,4.627298595,1.582785412,0.058394783,after,original
+section3,Time 0.1 → 0.05 µs at 5 µm,3,fail,6.181055672,4.743783933,0.070819495,after,original
+section3,Adaptive at 5 µm,5,fail,1.511207507,5.347724358,0.157405294,after,original
+section3,Scan 480 → 640 µm,3,fail,4.934553417,0.203486699,0.138792409,after,original
+section3,Window at 640 µm,3,fail,3.598966077,1.127907435,0.036856318,after,original
+section3,Gas 0.5 → 0.25 cells,3,pass,2.963321459,0.309676343,0.089076795,after,original
+section0,step_us 0.2 → 0.1,3,fail,15.082730628,0.335642832,0.485997014,after,followup
+section0,step_us 0.1 → 0.05,3,pass,0.987554274,0.637509797,0.399691508,after,followup
+section1,step_us 0.2 → 0.1,3,fail,3.574754890,1.172113632,0.638319717,after,followup
+section1,step_us 0.1 → 0.05,3,fail,5.389681414,0.651069977,0.600114819,after,followup
+section2,step_us 0.2 → 0.1,3,fail,5.167327695,3.583344996,0.264180091,after,followup
+section2,step_us 0.1 → 0.05,3,fail,8.192896495,1.835754984,0.613628910,after,followup
+section2,gas_limit 0.5 → 0.25,3,fail,13.484167625,0.729375585,0.124559312,after,followup
+section2,gas_limit 0.25 → 0.125,3,fail,13.741008229,0.242628462,0.190572423,after,followup
+section2,gas_limit 0.125 → 0.1,3,fail,7.762448623,1.395333227,0.040350604,after,followup
+section3,step_us 0.2 → 0.1,3,fail,3.043099933,1.314051350,0.624962779,after,followup
+section3,step_us 0.1 → 0.05,3,pass,0.251165668,1.257566106,0.399742932,after,followup
+section3,gas_limit 0.5 → 0.25,3,pass,2.963321459,0.309676341,0.089057440,after,followup
+section3,gas_limit 0.25 → 0.125,3,fail,5.139282474,1.179173742,0.325156997,after,followup
+section3,gas_limit 0.125 → 0.1,3,pass,2.213059836,1.504067075,0.038082274,after,followup
+section4,step_us 0.2 → 0.1,3,pass,0.607133550,1.964053093,0.616244096,after,followup
+section4,step_us 0.1 → 0.05,3,pass,0.391955537,2.694687169,0.641440483,after,followup
+section5,step_us 0.2 → 0.1,3,pass,1.750187321,1.079283834,0.408815494,after,followup
+section5,step_us 0.1 → 0.05,3,fail,5.806222156,1.280545915,0.466211772,after,followup
+section6,step_us 0.2 → 0.1,3,pass,2.630520466,1.068877738,0.524804533,after,followup
+section6,step_us 0.1 → 0.05,3,pass,0.685425665,0.043887222,0.414725794,after,followup

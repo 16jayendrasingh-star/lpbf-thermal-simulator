@@ -29,6 +29,7 @@ mode = st.segmented_control(
         "Ti-6Al-4V (v2)",
         "UQ & BO (v2)",
         "Melt flow (v3)",
+        "3D flow (v4)",
     ],
     default="Simulation",
     selection_mode="single",
@@ -45,7 +46,11 @@ def details(row):
         st.download_button("Save results", json.dumps(row, indent=2), "run.json")
 
 
-if mode == "Melt flow (v3)":
+if mode == "3D flow (v4)":
+    from lpbf.v4_view import render
+
+    render()
+elif mode == "Melt flow (v3)":
     from lpbf.v3_view import render
 
     render()

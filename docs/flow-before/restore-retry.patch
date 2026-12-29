@@ -1,0 +1,50 @@
+--- a/src/lpbf/flow/settings.py
++++ b/src/lpbf/flow/settings.py
+@@ -74,7 +74,6 @@
+     spread_um: float = 0.0
+     recoil_um: float = 0.0
+     angular: bool = True
+-    joint_source: bool = False
+ 
+     def __post_init__(self):
+         _numeric(self)
+@@ -83,7 +82,7 @@
+             if field.type in (int, bool) and type(x) is not field.type:
+                 raise ValueError(f"Invalid type for {field.name}")
+         if not (
+-            3.5 <= self.h_um <= 16
++            4 <= self.h_um <= 16
+             and 0 < self.step_us <= 2
+             and 0 <= self.pad_um <= 160
+             and 4 * self.h_um <= self.span_um <= 640
+--- a/src/lpbf/flow/thermal.py
++++ b/src/lpbf/flow/thermal.py
+@@ -130,17 +130,6 @@
+     return mask * gaussian_filter(weighted, sigma, mode="reflect")
+ 
+ 
+-def distribute_source(source, sigma):
+-    """Apply the same conservative lateral stencil to all vapor source terms.
+-
+-    A binary emission mask can reassign a finite pressure when a neighbouring
+-    cell starts emitting an arbitrarily small mass. A fixed linear kernel
+-    instead preserves each planar integral, including near reflecting edges.
+-    The first axis holds mass, energy and normal pressure, never spatial data.
+-    """
+-    return gaussian_filter(source, (0.0, sigma, sigma), mode="reflect")
+-
+-
+ def advance(m, e, depth, vapor, flux, dt, h, level, table, alloy, options):
+     if options.adaptive:
+         mesh.restrict(e, level)
+@@ -160,9 +149,7 @@
+         mesh.restrict(e, level)
+     # Treat recoil as a pressure distributed over a finite interface patch.
+     # Use the same pressure to compute the gas impulse and the metal forcing.
+-    if options.joint_source:
+-        source = distribute_source(source, options.recoil_um / options.h_um)
+-    elif options.recoil_um:
++    if options.recoil_um:
+         source[2] = average_pressure(source[2], options.recoil_um / options.h_um)
+     return np.broadcast_to(source[2], m.shape), source, inc, dm, de, rad
+ 

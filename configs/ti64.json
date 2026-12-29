@@ -21,5 +21,7 @@
     "liquid_flat_J_kgK": 831.0
   },
   "ref_T_mid_K": 1087.575,
-  "ref_T_rt_K": 298.15
+  "ref_k_rt_tab_W_mK": 6.7,
+  "ref_cp_rt_tab_J_kgK": 546.0,
+  "ref_rt_note": "Tabulated Mills (2002) room-temperature Ti-6Al-4V values; piecewise-linear formula gives (5.94 W/mK, 547.1 J/kgK) at 298.15 K."
 }

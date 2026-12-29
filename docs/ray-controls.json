@@ -1,0 +1,70 @@
+[
+  {
+    "case": "transfer",
+    "inputs": [
+      285,
+      0.96,
+      72
+    ],
+    "coupling": 0.44064481992088955,
+    "escaped": 0.5593551800791103,
+    "unresolved": 0.0,
+    "warnings": [
+      "transverse_ray_proxy",
+      "diffuse_interface",
+      "equal_density_carrier",
+      "properties_extrapolated",
+      "boundary_heating"
+    ],
+    "steps": 1819,
+    "h_um": 10.0,
+    "depth_um": 110.0,
+    "width_um": 80.0,
+    "peak_K": 4593.10001499385,
+    "boundary_K": 2216.4853434665874,
+    "max_column_deficit_um": 98.32759425040277,
+    "mass_loss_kg": 1.1136755642944054e-09,
+    "thermal_residual": -7.463313855907274e-16,
+    "mass_residual": 2.3684757858670006e-16,
+    "div_dt": 1.0215188674804679e-16,
+    "absorbed_J": 0.020930628946242254,
+    "vapor_J": 0.010188676107930292,
+    "radiated_J": 4.674141879461986e-06,
+    "max_component_m_s": 11.99277127519512,
+    "cfl": 0.34723881680884666
+  },
+  {
+    "case": "pad",
+    "inputs": [
+      285,
+      0.96,
+      67
+    ],
+    "coupling": 0.5689192552152802,
+    "escaped": 0.43108074478471986,
+    "unresolved": 0.0,
+    "warnings": [
+      "transverse_ray_proxy",
+      "diffuse_interface",
+      "equal_density_carrier",
+      "properties_extrapolated",
+      "boundary_heating"
+    ],
+    "steps": 2627,
+    "h_um": 10.0,
+    "depth_um": 150.0,
+    "width_um": 80.0,
+    "peak_K": 5017.187906023296,
+    "boundary_K": 1375.9615919473222,
+    "max_column_deficit_um": 150.74791426293126,
+    "mass_loss_kg": 1.7189733978781764e-09,
+    "thermal_residual": 2.8902788575901703e-15,
+    "mass_residual": 2.2556912246352386e-16,
+    "div_dt": 1.8180740589613264e-16,
+    "absorbed_J": 0.027023664622725808,
+    "vapor_J": 0.01610200997114471,
+    "radiated_J": 4.629961046782919e-06,
+    "max_component_m_s": 15.746152440822351,
+    "cfl": 0.4515554338282657
+  }
+]

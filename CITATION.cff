@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the release and the experimental datasets used in your analysis."
+type: software
+title: LPBF thermal simulator
+authors:
+  - family-names: Singh
+    given-names: Jayendra
+version: "4.0.0"
+date-released: 2026-12-29
+repository-code: "https://github.com/16jayendrasingh-star/lpbf-thermal-simulator"
+url: "https://github.com/16jayendrasingh-star/lpbf-thermal-simulator/releases/tag/v4.0.0"
+license: MIT
+keywords:
+  - laser powder bed fusion
+  - additive manufacturing
+  - heat transfer
+  - computational fluid dynamics
+  - uncertainty quantification

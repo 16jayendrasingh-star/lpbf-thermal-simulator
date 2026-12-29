@@ -1,0 +1,1206 @@
+{
+  "provenance": {
+    "source": "197b111bcb3c531d38c8dd7ea0d4e1f78c8b6b03e0fd900a5505c2b18414a4f6",
+    "solver": "8f1ae697e079528157f50d8ad318c6d521114b180d5f7a4854cf4248beaae7c2",
+    "driver": "831fe557d35d8ddd61e102fa02d9870d05dfb36b8e836485909d028cdecb8363",
+    "protocol": "447b405df42aef9cf02ee6a6f87fc8529581886ad5176dbd5599ddf5cc8fa641",
+    "predictors": "d34e15554d8338eb16748a1f8ef08287d466a60455439d0cb6a87a265deac29c",
+    "training": "72fd6046b220d65edb3f9ab4b06697b0c809c9a54c70edd926e24b00e068abb3"
+  },
+  "predictions": {
+    "772": {
+      "group": "38",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 159.32058313351,
+        "raw": 137.7806781823592,
+        "energy": 131.53798294739244
+      },
+      "depth_um": {
+        "scaling": 75.64249109711842,
+        "raw": 103.06853767457895,
+        "energy": 63.37209538574787
+      }
+    },
+    "773": {
+      "group": "38",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 203.69115204085492,
+        "raw": 130.30164964452564,
+        "energy": 203.57555517984977
+      },
+      "depth_um": {
+        "scaling": 123.6421012565399,
+        "raw": 222.91446440057774,
+        "energy": 151.7913302649536
+      }
+    },
+    "774": {
+      "group": "38",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 176.6226286384786,
+        "raw": 135.39297604772307,
+        "energy": 161.68199736973042
+      },
+      "depth_um": {
+        "scaling": 92.96398590717287,
+        "raw": 161.30659767443922,
+        "energy": 95.7456479854437
+      }
+    },
+    "775": {
+      "group": "38",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 197.03079088425025,
+        "raw": 153.9997502088537,
+        "energy": 193.52272893804337
+      },
+      "depth_um": {
+        "scaling": 115.6885157955929,
+        "raw": 184.43885076392286,
+        "energy": 137.17016796846235
+      }
+    },
+    "776": {
+      "group": "38",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 113.45602790828396,
+        "raw": 90.90273613426359,
+        "energy": 86.671882280024
+      },
+      "depth_um": {
+        "scaling": 38.35987629011765,
+        "raw": 39.92435468876277,
+        "energy": 27.513900861525215
+      }
+    },
+    "777": {
+      "group": "38",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 125.0224535742995,
+        "raw": 102.71438168856403,
+        "energy": 95.9341247688236
+      },
+      "depth_um": {
+        "scaling": 46.57984978085714,
+        "raw": 45.414905715163165,
+        "energy": 33.70869556296864
+      }
+    },
+    "778": {
+      "group": "38",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 161.87731303558067,
+        "raw": 129.6467176550112,
+        "energy": 141.69850105468964
+      },
+      "depth_um": {
+        "scaling": 78.0897481620252,
+        "raw": 110.80757714324889,
+        "energy": 73.54043993635304
+      }
+    },
+    "779": {
+      "group": "38",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 140.89611602820307,
+        "raw": 113.57884432126428,
+        "energy": 114.74445839927608
+      },
+      "depth_um": {
+        "scaling": 59.15890012274637,
+        "raw": 70.32285084884428,
+        "energy": 48.223547126736
+      }
+    },
+    "780": {
+      "group": "38",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 166.71053271034197,
+        "raw": 132.73651413459302,
+        "energy": 150.49234450108165
+      },
+      "depth_um": {
+        "scaling": 82.8224601718449,
+        "raw": 112.24273187394864,
+        "energy": 82.95155419882457
+      }
+    },
+    "781": {
+      "group": "38",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 167.18617000416234,
+        "raw": 128.4316826263461,
+        "energy": 149.18292395855798
+      },
+      "depth_um": {
+        "scaling": 83.29573137282689,
+        "raw": 101.07828954893378,
+        "energy": 81.51432588495216
+      }
+    },
+    "782": {
+      "group": "38",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 124.31330177596523,
+        "raw": 107.32910134382107,
+        "energy": 96.37616733389399
+      },
+      "depth_um": {
+        "scaling": 46.05292840324563,
+        "raw": 54.8165791384811,
+        "energy": 34.02005521212678
+      }
+    },
+    "1688": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": "Surface outside computational domain",
+          "warnings": []
+        }
+      ],
+      "width_um": {
+        "scaling": 207.21353302782882
+      },
+      "depth_um": {
+        "scaling": 271.63077956764107
+      }
+    },
+    "1689": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "boundary_heating",
+            "properties_extrapolated"
+          ]
+        },
+        {
+          "pad_um": 100,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 146.5220943576004,
+        "raw": 127.51528029717882,
+        "energy": 151.8893481831129
+      },
+      "depth_um": {
+        "scaling": 135.81538978382054,
+        "raw": 169.9491838136987,
+        "energy": 154.30745505816148
+      }
+    },
+    "1690": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 119.63478907335039,
+        "raw": 98.76184787992685,
+        "energy": 104.33384400810804
+      },
+      "depth_um": {
+        "scaling": 90.54359318921371,
+        "raw": 81.41847169761579,
+        "energy": 72.8086014515612
+      }
+    },
+    "1691": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 103.60676651391441,
+        "raw": 78.32256913152631,
+        "energy": 79.95591430222953
+      },
+      "depth_um": {
+        "scaling": 67.90769489191027,
+        "raw": 48.7592268447607,
+        "energy": 42.759582834322224
+      }
+    },
+    "1692": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 92.66870914162462,
+        "raw": 80.82139196459558,
+        "energy": 70.9934580663734
+      },
+      "depth_um": {
+        "scaling": 54.32615591352822,
+        "raw": 44.66116587035412,
+        "energy": 33.71079029111154
+      }
+    },
+    "1693": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 84.59457061958834,
+        "raw": 72.80231526597984,
+        "energy": 63.305013922692304
+      },
+      "depth_um": {
+        "scaling": 45.271796594606855,
+        "raw": 35.78161580122014,
+        "energy": 26.80454805926331
+      }
+    },
+    "1694": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 78.31935381124342,
+        "raw": 74.0565509689296,
+        "energy": 58.79608047757663
+      },
+      "depth_um": {
+        "scaling": 38.80439708109159,
+        "raw": 31.18332825857422,
+        "energy": 23.122193070447896
+      }
+    },
+    "1695": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 148.58289870280126,
+        "raw": 107.61953526402945,
+        "energy": 158.189744805783
+      },
+      "depth_um": {
+        "scaling": 139.6626899202535,
+        "raw": 208.61601200279944,
+        "energy": 167.37435744825058
+      }
+    },
+    "1696": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": "Surface outside computational domain",
+          "warnings": []
+        }
+      ],
+      "width_um": {
+        "scaling": 246.39686263028793
+      },
+      "depth_um": {
+        "scaling": 384.07239728069715
+      }
+    },
+    "1697": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": "Surface outside computational domain",
+          "warnings": []
+        }
+      ],
+      "width_um": {
+        "scaling": 174.22889242896682
+      },
+      "depth_um": {
+        "scaling": 192.03619864034857
+      }
+    },
+    "1698": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 142.25729496707598,
+        "raw": 98.9976450332501,
+        "energy": 145.46433369476793
+      },
+      "depth_um": {
+        "scaling": 128.02413242689906,
+        "raw": 164.50692007661274,
+        "energy": 141.528960169536
+      }
+    },
+    "1699": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 123.19843131514396,
+        "raw": 96.14382236966532,
+        "energy": 111.35152438866312
+      },
+      "depth_um": {
+        "scaling": 96.01809932017429,
+        "raw": 96.25388657926983,
+        "energy": 82.93247101099668
+      }
+    },
+    "1700": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 110.19202685680028,
+        "raw": 102.20500231037616,
+        "energy": 94.88917866656496
+      },
+      "depth_um": {
+        "scaling": 76.81447945613942,
+        "raw": 74.77225473263829,
+        "energy": 60.223452185483595
+      }
+    },
+    "1701": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 100.59109794447434,
+        "raw": 92.14908154288047,
+        "energy": 83.14283542297903
+      },
+      "depth_um": {
+        "scaling": 64.01206621344953,
+        "raw": 62.294051495947826,
+        "energy": 46.23617877028397
+      }
+    },
+    "1702": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 93.12926033518373,
+        "raw": 86.80482505831989,
+        "energy": 74.49976805167262
+      },
+      "depth_um": {
+        "scaling": 54.86748532581388,
+        "raw": 47.46289142692717,
+        "energy": 37.12291860272373
+      }
+    },
+    "1703": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": "Surface outside computational domain",
+          "warnings": []
+        }
+      ],
+      "width_um": {
+        "scaling": 197.93422048151837
+      },
+      "depth_um": {
+        "scaling": 247.8474865303367
+      }
+    },
+    "1704": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 139.96062953135487,
+        "raw": 100.99170970716472,
+        "energy": 138.6794185444794
+      },
+      "depth_um": {
+        "scaling": 123.92374326516835,
+        "raw": 160.71615290687916,
+        "energy": 128.6341544265359
+      }
+    },
+    "1705": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": "Surface outside computational domain",
+          "warnings": []
+        }
+      ],
+      "width_um": {
+        "scaling": 279.92125906270974
+      },
+      "depth_um": {
+        "scaling": 495.6949730606734
+      }
+    },
+    "1706": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "boundary_heating",
+            "properties_extrapolated"
+          ]
+        },
+        {
+          "pad_um": 100,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 161.61261427175444,
+        "raw": 109.32296786266929,
+        "energy": 176.95197378380647
+      },
+      "depth_um": {
+        "scaling": 165.23165768689114,
+        "raw": 243.41990777232303,
+        "energy": 209.43202619676438
+      }
+    },
+    "1707": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 125.18459272230963,
+        "raw": 103.19877436903394,
+        "energy": 115.20967331902116
+      },
+      "depth_um": {
+        "scaling": 99.13899461213468,
+        "raw": 113.35025208832761,
+        "energy": 88.77898228970825
+      }
+    },
+    "1708": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 114.27737547684339,
+        "raw": 92.82238292839989,
+        "energy": 100.39384822642464
+      },
+      "depth_um": {
+        "scaling": 82.61582884344557,
+        "raw": 81.865320310608,
+        "energy": 67.413437837397
+      }
+    },
+    "1709": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 105.80029116571646,
+        "raw": 98.41677314101972,
+        "energy": 88.95225388362624
+      },
+      "depth_um": {
+        "scaling": 70.8135675800962,
+        "raw": 64.31335299125223,
+        "energy": 52.923210906912615
+      }
+    },
+    "1710": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": "Surface outside computational domain",
+          "warnings": []
+        }
+      ],
+      "width_um": {
+        "scaling": 182.21127626806174
+      },
+      "depth_um": {
+        "scaling": 210.03576311034314
+      }
+    },
+    "1711": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 161.51303379329462,
+        "raw": 104.44114536354583,
+        "energy": 175.57875602262976
+      },
+      "depth_um": {
+        "scaling": 165.02809958669818,
+        "raw": 243.1302111660401,
+        "energy": 206.1940871883246
+      }
+    },
+    "1712": {
+      "group": "Runbo data",
+      "inside": true,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "boundary_heating",
+            "properties_extrapolated"
+          ]
+        },
+        {
+          "pad_um": 100,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 137.91800877838824,
+        "raw": 107.60279091711475,
+        "energy": 133.99923777026513
+      },
+      "depth_um": {
+        "scaling": 120.33298928196741,
+        "raw": 135.29269592818267,
+        "energy": 120.09831876042871
+      }
+    },
+    "1713": {
+      "group": "Runbo data",
+      "inside": true,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "boundary_heating",
+            "properties_extrapolated"
+          ]
+        },
+        {
+          "pad_um": 100,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "boundary_heating",
+            "properties_extrapolated"
+          ]
+        },
+        {
+          "pad_um": 140,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 126.67401169768327,
+        "raw": 100.33064222286416,
+        "energy": 115.83331308735511
+      },
+      "depth_um": {
+        "scaling": 101.51209671364619,
+        "raw": 97.65326514181332,
+        "energy": 89.74272002223476
+      }
+    },
+    "1714": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 117.27734614853847,
+        "raw": 99.92715225291644,
+        "energy": 104.1443196712478
+      },
+      "depth_um": {
+        "scaling": 87.01036861169675,
+        "raw": 78.7229450214929,
+        "energy": 72.54432538718042
+      }
+    },
+    "1715": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": "Surface outside computational domain",
+          "warnings": []
+        }
+      ],
+      "width_um": {
+        "scaling": 238.82034632269875
+      },
+      "depth_um": {
+        "scaling": 360.81567501190176
+      }
+    },
+    "1716": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": "Surface outside computational domain",
+          "warnings": []
+        }
+      ],
+      "width_um": {
+        "scaling": 194.99599622845898
+      },
+      "depth_um": {
+        "scaling": 240.54378334126784
+      }
+    },
+    "1717": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 168.87148637010006,
+        "raw": 105.23312826841678,
+        "energy": 181.02076460208255
+      },
+      "depth_um": {
+        "scaling": 180.40783750595088,
+        "raw": 230.99971314258497,
+        "energy": 219.1740141599484
+      }
+    },
+    "1718": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 151.0432491939892,
+        "raw": 104.20082389136869,
+        "energy": 153.5984178751789
+      },
+      "depth_um": {
+        "scaling": 144.32627000476072,
+        "raw": 165.91131701168933,
+        "energy": 157.7995485889954
+      }
+    },
+    "1719": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 137.8829912373698,
+        "raw": 110.19765414148009,
+        "energy": 132.16349877213946
+      },
+      "depth_um": {
+        "scaling": 120.27189167063392,
+        "raw": 123.2383228696689,
+        "energy": 116.83025546697161
+      }
+    },
+    "1720": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "boundary_heating",
+            "properties_extrapolated"
+          ]
+        },
+        {
+          "pad_um": 100,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 127.65484470431954,
+        "raw": 108.0437251153775,
+        "energy": 117.71069887105189
+      },
+      "depth_um": {
+        "scaling": 103.09019286054335,
+        "raw": 94.20731156888561,
+        "energy": 92.67533152216906
+      }
+    },
+    "1721": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": "Surface outside computational domain",
+          "warnings": []
+        }
+      ],
+      "width_um": {
+        "scaling": 209.63800647748445
+      },
+      "depth_um": {
+        "scaling": 278.0243225789532
+      }
+    },
+    "1722": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "boundary_heating",
+            "properties_extrapolated"
+          ]
+        },
+        {
+          "pad_um": 100,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "boundary_heating",
+            "properties_extrapolated"
+          ]
+        },
+        {
+          "pad_um": 140,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 181.55183920822824,
+        "raw": 104.32913519295124,
+        "energy": 198.5720989886005
+      },
+      "depth_um": {
+        "scaling": 208.51824193421487,
+        "raw": 254.5388203071454,
+        "energy": 263.73558085403835
+      }
+    },
+    "1723": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "boundary_heating",
+            "properties_extrapolated"
+          ]
+        },
+        {
+          "pad_um": 100,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 162.38490156388394,
+        "raw": 104.57234576448492,
+        "energy": 167.97085695470642
+      },
+      "depth_um": {
+        "scaling": 166.8145935473719,
+        "raw": 184.24542447248442,
+        "energy": 188.7122738884517
+      }
+    },
+    "1724": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 148.2364559746586,
+        "raw": 103.92679080114763,
+        "energy": 145.3761869469935
+      },
+      "depth_um": {
+        "scaling": 139.0121612894766,
+        "raw": 136.238566389558,
+        "energy": 141.35748806478358
+      }
+    },
+    "1725": {
+      "group": "Runbo data",
+      "inside": false,
+      "attempts": [
+        {
+          "pad_um": 60,
+          "error": null,
+          "warnings": [
+            "single_valued_surface",
+            "properties_extrapolated"
+          ]
+        }
+      ],
+      "width_um": {
+        "scaling": 137.24029046038788,
+        "raw": 109.24051007330206,
+        "energy": 127.71151140532179
+      },
+      "depth_um": {
+        "scaling": 119.15328110526566,
+        "raw": 105.52184033031423,
+        "energy": 109.09186366781701
+      }
+    }
+  }
+}

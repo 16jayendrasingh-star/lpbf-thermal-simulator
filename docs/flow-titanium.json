@@ -1,0 +1,91 @@
+{
+  "source": "197b111bcb3c531d38c8dd7ea0d4e1f78c8b6b03e0fd900a5505c2b18414a4f6",
+  "Cunningham": {
+    "thermal": {
+      "h_um": 5.0,
+      "step_us": 0.35,
+      "span_um": 800.0,
+      "pad_um": 450.0,
+      "absorptivity": null
+    },
+    "balanced": {
+      "order": 48,
+      "stations": 161,
+      "depth_fraction": 0.6666666666666666,
+      "surface_weight": 1.0,
+      "capture": null,
+      "conductivity": 1.0
+    },
+    "depth_um": {
+      "total": 70,
+      "paired": 56,
+      "v2": {
+        "completed": 56,
+        "mae_um": 57.01536187640857,
+        "paired_mae_um": 57.01536187640857
+      },
+      "v4": {
+        "completed": 70,
+        "mae_um": 50.67820148841403,
+        "paired_mae_um": 36.329707898161175
+      },
+      "v4_wins": 43
+    },
+    "thermal_failures": {
+      "Enthalpy outside table": 14
+    },
+    "balanced_failures": {}
+  },
+  "Dilip": {
+    "thermal": {
+      "h_um": 5.0,
+      "step_us": 0.35,
+      "span_um": 800.0,
+      "pad_um": 400.0,
+      "absorptivity": null
+    },
+    "balanced": {
+      "order": 48,
+      "stations": 161,
+      "depth_fraction": 0.6666666666666666,
+      "surface_weight": 1.0,
+      "capture": null,
+      "conductivity": 1.0
+    },
+    "depth_um": {
+      "total": 16,
+      "paired": 7,
+      "v2": {
+        "completed": 7,
+        "mae_um": 16.10305961642928,
+        "paired_mae_um": 16.10305961642928
+      },
+      "v4": {
+        "completed": 16,
+        "mae_um": 64.20327518720623,
+        "paired_mae_um": 47.3084230292052
+      },
+      "v4_wins": 0
+    },
+    "width_um": {
+      "total": 16,
+      "paired": 7,
+      "v2": {
+        "completed": 7,
+        "mae_um": 7.222070227100388,
+        "paired_mae_um": 7.222070227100388
+      },
+      "v4": {
+        "completed": 16,
+        "mae_um": 23.975828991064233,
+        "paired_mae_um": 17.123322582630177
+      },
+      "v4_wins": 1
+    },
+    "thermal_failures": {
+      "Surface potential outside table": 8,
+      "Enthalpy outside table": 1
+    },
+    "balanced_failures": {}
+  }
+}

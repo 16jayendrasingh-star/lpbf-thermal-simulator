@@ -1,0 +1,52 @@
+{
+  "solver": "4e05b8c83f57004453942825e883065b0bcaed9a3eeaa1b8b39b0c5666be66f6",
+  "source": "197b111bcb3c531d38c8dd7ea0d4e1f78c8b6b03e0fd900a5505c2b18414a4f6",
+  "summary": [
+    {
+      "group": "38",
+      "count": 11,
+      "failures": {},
+      "attempts": 11,
+      "metrics": {
+        "width_um": {
+          "missing": 11,
+          "matched": 0,
+          "failed_with_measurement": 0,
+          "mae": null,
+          "bias": null
+        },
+        "depth_um": {
+          "missing": 0,
+          "matched": 11,
+          "failed_with_measurement": 0,
+          "mae": 43.80195005624172,
+          "bias": -43.80195005624172
+        }
+      }
+    },
+    {
+      "group": "Runbo data",
+      "count": 38,
+      "failures": {
+        "Surface outside computational domain": 5
+      },
+      "attempts": 40,
+      "metrics": {
+        "width_um": {
+          "missing": 38,
+          "matched": 0,
+          "failed_with_measurement": 0,
+          "mae": null,
+          "bias": null
+        },
+        "depth_um": {
+          "missing": 0,
+          "matched": 33,
+          "failed_with_measurement": 5,
+          "mae": 40.72165920177496,
+          "bias": 40.72165920177496
+        }
+      }
+    }
+  ]
+}

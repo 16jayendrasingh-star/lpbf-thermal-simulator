@@ -1,0 +1,12 @@
+{
+  "liquid_absorption": 0.45,
+  "transverse_k": 3.5,
+  "film_um": 10.0,
+  "spread_um": 6.0,
+  "plume_um": 12.0,
+  "recoil_um": 12.0,
+  "joint_source": true,
+  "h_um": 5.0,
+  "step_us": 0.05,
+  "sections": true
+}

@@ -1,0 +1,1757 @@
+{
+  "signature": "4e05b8c83f57004453942825e883065b0bcaed9a3eeaa1b8b39b0c5666be66f6",
+  "attempts": [
+    {
+      "case": "section2",
+      "inputs": [
+        285.0,
+        0.96,
+        49.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 5.0,
+        "step_us": 0.1,
+        "pad_um": 60.0
+      },
+      "mass_residual": 0.0,
+      "thermal_residual": 1.881060326763973e-15,
+      "optical_residual": -1.2878587085651816e-14,
+      "gas_mass_residual": -2.758928479883591e-18,
+      "gas_energy_residual": -1.4242992750125366e-15,
+      "gas_impulse_residual": 2.697417141821014e-16,
+      "div_dt": 1.999673245598943e-13,
+      "steps": 2118,
+      "sections": [
+        {
+          "x_um": -37.5,
+          "width_um": 87.74260692615928,
+          "depth_um": 232.0941049062926,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -17.5,
+          "width_um": 77.53421320577587,
+          "depth_um": 235.52797851723213,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 2.5,
+          "width_um": 76.19037655919819,
+          "depth_um": 231.27546859928879,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 22.5,
+          "width_um": 75.45725803192471,
+          "depth_um": 221.39652253841263,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 42.5,
+          "width_um": 75.43911598102699,
+          "depth_um": 158.29626626731027,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 12.303490945132296,
+        "depth_um": 77.23171224992186
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 47078,
+      "hot_skin_absorbed_fraction": 0.9713791028492736,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.8741534078566501,
+          "section": {
+            "width_um": 76.19037655919819,
+            "depth_um": 231.27546859928879,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 14300.0
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 76.19037655919819,
+        "depth_um": 231.27546859928879,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 76.45235800922372,
+        "depth_um": 232.2223565206712,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 76.30231424785592,
+        "depth_um": 231.73600721646926,
+        "gap_cells": 0
+      },
+      "peak_K": 5652.916662116029,
+      "boundary_K": 304.3275609037043,
+      "extrapolated_m3_s": 4.542982281711787e-17,
+      "max_displacement_um": 226.33057948901765,
+      "max_component_m_s": 47.415515301074095,
+      "cfl": 0.7835800781928668,
+      "gas_peak_Pa": 116614908.8419865,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 6.609711801401642e-19,
+      "mass_loss_kg": 1.2426767594685759e-09,
+      "vapor_J": 0.012742519151873443,
+      "radiation_J": 1.1387172283847944e-05,
+      "absorbed_J": 0.04152228687319088,
+      "coupling": 0.8741534078566502,
+      "central_coupling": 0.9172845904080615,
+      "escaped": 0.1258465921312393,
+      "unresolved": 1.209752193879938e-11,
+      "missed": 1.2801835915532478e-16,
+      "mean_flow_fraction": 0.1201868392466819,
+      "mean_fine_fraction": 1.0,
+      "regrids": 0,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 208.12513944000239
+    },
+    {
+      "case": "section2",
+      "inputs": [
+        285.0,
+        0.96,
+        49.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 6.666666666666667,
+        "step_us": 0.1,
+        "pad_um": 60.0
+      },
+      "mass_residual": 0.0,
+      "thermal_residual": 5.696728371436855e-16,
+      "optical_residual": -1.8540724511240114e-14,
+      "gas_mass_residual": -6.897321199708976e-18,
+      "gas_energy_residual": -1.5703812519368993e-15,
+      "gas_impulse_residual": 3.87040389752057e-16,
+      "div_dt": 1.499749113765848e-13,
+      "steps": 1852,
+      "sections": [
+        {
+          "x_um": -36.66666666666667,
+          "width_um": 81.18599111058629,
+          "depth_um": 214.59701963519478,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -16.666666666666668,
+          "width_um": 78.00352399645071,
+          "depth_um": 217.82920756513573,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 3.3333333333333335,
+          "width_um": 73.8736146601746,
+          "depth_um": 213.2179441949998,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 23.333333333333336,
+          "width_um": 73.67239778935442,
+          "depth_um": 166.36382500625493,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 43.333333333333336,
+          "width_um": 73.63056445989965,
+          "depth_um": 136.51126592749995,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 7.555426650686641,
+        "depth_um": 81.31794163763578
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 32603,
+      "hot_skin_absorbed_fraction": 0.9692208745954425,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.855246074620548,
+          "section": {
+            "width_um": 73.8736146601746,
+            "depth_um": 213.2179441949998,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 13422.222222222224
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 73.8736146601746,
+        "depth_um": 213.2179441949998,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 73.77157076306595,
+        "depth_um": 216.45123735140479,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 73.64709359462431,
+        "depth_um": 214.99651934681862,
+        "gap_cells": 0
+      },
+      "peak_K": 5438.642120331567,
+      "boundary_K": 302.56979671866605,
+      "extrapolated_m3_s": 5.563564699355141e-17,
+      "max_displacement_um": 210.04160486490682,
+      "max_component_m_s": 33.12653606387465,
+      "cfl": 0.6045508893701248,
+      "gas_peak_Pa": 99229367.20922999,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 2.1278011825933118e-18,
+      "mass_loss_kg": 1.2211061732721e-09,
+      "vapor_J": 0.012536945688281939,
+      "radiation_J": 1.0733737748121483e-05,
+      "absorbed_J": 0.04062418854447603,
+      "coupling": 0.8552460746205481,
+      "central_coupling": 0.9018171592307929,
+      "escaped": 0.1447539253743058,
+      "unresolved": 5.12746527876663e-12,
+      "missed": 2.587657323965201e-17,
+      "mean_flow_fraction": 0.13174253752007434,
+      "mean_fine_fraction": 1.0,
+      "regrids": 0,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 88.13348380899697
+    },
+    {
+      "case": "section2",
+      "inputs": [
+        285.0,
+        0.96,
+        49.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 8.0,
+        "step_us": 0.1,
+        "pad_um": 60.0
+      },
+      "mass_residual": 0.0,
+      "thermal_residual": -8.243635659931655e-16,
+      "optical_residual": -1.8984813721090177e-14,
+      "gas_mass_residual": -1.0664001422401607e-17,
+      "gas_energy_residual": -1.826024711554534e-16,
+      "gas_impulse_residual": 3.257402109258525e-16,
+      "div_dt": 1.249814627544655e-13,
+      "steps": 1827,
+      "sections": [
+        {
+          "x_um": -36.0,
+          "width_um": 83.95080617211269,
+          "depth_um": 195.23658789720628,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -12.0,
+          "width_um": 81.36727058177988,
+          "depth_um": 187.7968148007347,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 4.0,
+          "width_um": 77.24925261197595,
+          "depth_um": 180.06580182756335,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 20.0,
+          "width_um": 71.88025949166007,
+          "depth_um": 169.81134361212827,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 44.0,
+          "width_um": 70.82313440026053,
+          "depth_um": 141.2934721511731,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 13.127671771852164,
+        "depth_um": 53.943115746033186
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 23874,
+      "hot_skin_absorbed_fraction": 0.9661824398788972,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.8170178360935582,
+          "section": {
+            "width_um": 77.24925261197595,
+            "depth_um": 180.06580182756335,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 11840.0
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 77.24925261197595,
+        "depth_um": 180.06580182756335,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 79.55906154652789,
+        "depth_um": 185.45037545934792,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 78.36409919404994,
+        "depth_um": 183.16942398668306,
+        "gap_cells": 0
+      },
+      "peak_K": 5281.998107294194,
+      "boundary_K": 298.37377973021114,
+      "extrapolated_m3_s": 6.298416173392914e-17,
+      "max_displacement_um": 181.50996597653472,
+      "max_component_m_s": 32.72361411960054,
+      "cfl": 0.5303195253067154,
+      "gas_peak_Pa": 55510134.76105319,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 3.644408976774107e-18,
+      "mass_loss_kg": 1.1281544068145743e-09,
+      "vapor_J": 0.011555570529969597,
+      "radiation_J": 9.762041000008588e-06,
+      "absorbed_J": 0.03880834721444401,
+      "coupling": 0.8170178360935583,
+      "central_coupling": 0.8691089921274245,
+      "escaped": 0.1829821639064228,
+      "unresolved": 0.0,
+      "missed": 1.578737141016969e-17,
+      "mean_flow_fraction": 0.15327243505160612,
+      "mean_fine_fraction": 1.0,
+      "regrids": 0,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 49.18629998899996
+    },
+    {
+      "case": "section2",
+      "inputs": [
+        285.0,
+        0.96,
+        49.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 10.0,
+        "step_us": 0.1,
+        "pad_um": 60.0
+      },
+      "mass_residual": -1.9875321280002802e-16,
+      "thermal_residual": -1.0703880392971054e-15,
+      "optical_residual": -1.8540724511240114e-14,
+      "gas_mass_residual": -2.069196359912693e-18,
+      "gas_energy_residual": -1.2416968038570832e-15,
+      "gas_impulse_residual": 9.05111399362648e-17,
+      "div_dt": 9.995133351396268e-14,
+      "steps": 1828,
+      "sections": [
+        {
+          "x_um": -35.0,
+          "width_um": 85.04396099851772,
+          "depth_um": 168.40088515520785,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -15.0,
+          "width_um": 84.37160681803661,
+          "depth_um": 164.9655962514484,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 5.0,
+          "width_um": 81.61104005586236,
+          "depth_um": 155.43241193195604,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 25.0,
+          "width_um": 76.07693164314988,
+          "depth_um": 135.13520639753727,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 45.0,
+          "width_um": 71.12510907528144,
+          "depth_um": 116.6297187671995,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 13.918851923236275,
+        "depth_um": 51.77116638800834
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 16780,
+      "hot_skin_absorbed_fraction": 0.9660840594227555,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.7681024239136961,
+          "section": {
+            "width_um": 81.61104005586236,
+            "depth_um": 155.43241193195604,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 11500.0
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 81.61104005586236,
+        "depth_um": 155.43241193195604,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 83.26524968730328,
+        "depth_um": 163.08178903088603,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 82.16606753726427,
+        "depth_um": 160.2991551025795,
+        "gap_cells": 0
+      },
+      "peak_K": 4920.554878018558,
+      "boundary_K": 298.7002830740943,
+      "extrapolated_m3_s": 6.386237199999547e-17,
+      "max_displacement_um": 154.06967651221146,
+      "max_component_m_s": 28.16091831912184,
+      "cfl": 0.3424099552249813,
+      "gas_peak_Pa": 33268035.162206963,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 3.279448625536717e-17,
+      "mass_loss_kg": 1.1033659119225639e-09,
+      "vapor_J": 0.011267017174873196,
+      "radiation_J": 1.0359926756748846e-05,
+      "absorbed_J": 0.03648486513590057,
+      "coupling": 0.7681024239136962,
+      "central_coupling": 0.8210613488156102,
+      "escaped": 0.23189757608628514,
+      "unresolved": 0.0,
+      "missed": 1.7252865802674894e-17,
+      "mean_flow_fraction": 0.18206516541445328,
+      "mean_fine_fraction": 1.0,
+      "regrids": 0,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 26.37968357600039
+    },
+    {
+      "case": "section2",
+      "inputs": [
+        285.0,
+        0.96,
+        49.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 10.0,
+        "step_us": 0.05,
+        "pad_um": 60.0
+      },
+      "mass_residual": 1.9875321280002802e-16,
+      "thermal_residual": -1.2956303684030839e-15,
+      "optical_residual": -2.1760371282653068e-14,
+      "gas_mass_residual": -4.138392719825386e-18,
+      "gas_energy_residual": -5.112869192352695e-16,
+      "gas_impulse_residual": 9.57787059385407e-16,
+      "div_dt": 4.9999249949146666e-14,
+      "steps": 3657,
+      "sections": [
+        {
+          "x_um": -35.0,
+          "width_um": 85.68702073842374,
+          "depth_um": 163.9940129404385,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -15.0,
+          "width_um": 84.27405677407414,
+          "depth_um": 159.18776285123798,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 5.0,
+          "width_um": 80.83032986905832,
+          "depth_um": 152.63399991605263,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 25.0,
+          "width_um": 77.18218196247683,
+          "depth_um": 136.14418592970168,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 45.0,
+          "width_um": 70.9092475087458,
+          "depth_um": 116.1993641635356,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 14.777773229677933,
+        "depth_um": 47.79464877690289
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 15444,
+      "hot_skin_absorbed_fraction": 0.9655206780069279,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.7614835226738531,
+          "section": {
+            "width_um": 80.83032986905832,
+            "depth_um": 152.63399991605263,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 11200.0
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 80.83032986905832,
+        "depth_um": 152.63399991605263,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 82.5161562491115,
+        "depth_um": 155.18071069654823,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 81.17183069210785,
+        "depth_um": 153.8981679121215,
+        "gap_cells": 0
+      },
+      "peak_K": 4957.24345070412,
+      "boundary_K": 298.48036346276234,
+      "extrapolated_m3_s": 6.615805105065304e-17,
+      "max_displacement_um": 146.95002410606392,
+      "max_component_m_s": 29.093303619653547,
+      "cfl": 0.18502384007263928,
+      "gas_peak_Pa": 26844801.317058627,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 2.5175558639719025e-17,
+      "mass_loss_kg": 1.1021773072509891e-09,
+      "vapor_J": 0.011257689485527486,
+      "radiation_J": 1.0003401228508362e-05,
+      "absorbed_J": 0.03617046732700802,
+      "coupling": 0.7614835226738532,
+      "central_coupling": 0.8146445226082937,
+      "escaped": 0.2385164773261251,
+      "unresolved": 0.0,
+      "missed": 1.6653345369377483e-17,
+      "mean_flow_fraction": 0.1798789465934716,
+      "mean_fine_fraction": 1.0,
+      "regrids": 0,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 50.40378335399873
+    },
+    {
+      "case": "section2",
+      "inputs": [
+        285.0,
+        0.96,
+        49.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 10.0,
+        "step_us": 0.025,
+        "pad_um": 60.0
+      },
+      "mass_residual": -1.9875321280002802e-16,
+      "thermal_residual": -5.892398314445166e-15,
+      "optical_residual": 1.234568003383174e-13,
+      "gas_mass_residual": -7.931919379665323e-18,
+      "gas_energy_residual": 2.1181886654032594e-15,
+      "gas_impulse_residual": 2.7525612032160545e-16,
+      "div_dt": 2.4998964005878422e-14,
+      "steps": 7308,
+      "sections": [
+        {
+          "x_um": -35.0,
+          "width_um": 85.63826112230856,
+          "depth_um": 156.63786728865787,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -15.0,
+          "width_um": 83.46929125288796,
+          "depth_um": 156.33292552815533,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 5.0,
+          "width_um": 80.94256192316354,
+          "depth_um": 154.6932671203882,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 25.0,
+          "width_um": 77.85183158535673,
+          "depth_um": 141.4194294010503,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 45.0,
+          "width_um": 72.01418446707282,
+          "depth_um": 118.46688006230487,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 13.62407665523574,
+        "depth_um": 38.170987226353006
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 15377,
+      "hot_skin_absorbed_fraction": 0.9656418206586485,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.7534632011693285,
+          "section": {
+            "width_um": 80.94256192316354,
+            "depth_um": 154.6932671203882,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 11600.0
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 80.94256192316354,
+        "depth_um": 154.6932671203882,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 82.47946826835467,
+        "depth_um": 155.58051479149157,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 81.56997846690096,
+        "depth_um": 154.8974260032066,
+        "gap_cells": 0
+      },
+      "peak_K": 4925.1049290875,
+      "boundary_K": 298.37379596003143,
+      "extrapolated_m3_s": 6.768192233336463e-17,
+      "max_displacement_um": 135.2669365129431,
+      "max_component_m_s": 28.67593706359642,
+      "cfl": 0.0928608652079834,
+      "gas_peak_Pa": 31769371.23107858,
+      "max_gas_travel_cells": 0.5000000000000002,
+      "vapor_in_domain_kg": 2.1431931906349595e-17,
+      "mass_loss_kg": 1.0906423542336926e-09,
+      "vapor_J": 0.011143159650305887,
+      "radiation_J": 9.38384133200579e-06,
+      "absorbed_J": 0.035789502055543106,
+      "coupling": 0.7534632011693286,
+      "central_coupling": 0.8011462479221614,
+      "escaped": 0.24653679883079477,
+      "unresolved": 0.0,
+      "missed": 1.6436851879575725e-17,
+      "mean_flow_fraction": 0.17387581288443832,
+      "mean_fine_fraction": 1.0,
+      "regrids": 0,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 90.14945724499557
+    },
+    {
+      "case": "section2",
+      "inputs": [
+        285.0,
+        0.96,
+        49.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 8.0,
+        "step_us": 0.1,
+        "adaptive": true,
+        "pad_um": 60.0
+      },
+      "mass_residual": 2.0301221021717148e-16,
+      "thermal_residual": 1.6439409506808559e-15,
+      "optical_residual": -2.120525977034049e-14,
+      "gas_mass_residual": 3.440000458839228e-19,
+      "gas_energy_residual": -7.304098846218136e-16,
+      "gas_impulse_residual": 5.8709141816939e-16,
+      "div_dt": 1.249969961304734e-13,
+      "steps": 1827,
+      "sections": [
+        {
+          "x_um": -36.0,
+          "width_um": 84.32944784015504,
+          "depth_um": 195.74528595366752,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -12.0,
+          "width_um": 79.75624964659875,
+          "depth_um": 188.76848354524486,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 4.0,
+          "width_um": 76.74487272976785,
+          "depth_um": 184.17954246518553,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 20.0,
+          "width_um": 73.51230279403825,
+          "depth_um": 171.5613168822086,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 44.0,
+          "width_um": 71.21106245895803,
+          "depth_um": 131.1493546815991,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 13.118385381197015,
+        "depth_um": 64.59593127206841
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 23830,
+      "hot_skin_absorbed_fraction": 0.9662820060881225,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.8193965075973803,
+          "section": {
+            "width_um": 76.74487272976785,
+            "depth_um": 184.17954246518553,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 12352.0
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 76.74487272976785,
+        "depth_um": 184.17954246518553,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 77.84185323304553,
+        "depth_um": 187.6114272808042,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 77.26486975867601,
+        "depth_um": 186.37610205723547,
+        "gap_cells": 0
+      },
+      "peak_K": 5281.9981705556675,
+      "boundary_K": 298.6373995013775,
+      "extrapolated_m3_s": 6.246229763155581e-17,
+      "max_displacement_um": 182.43171085620548,
+      "max_component_m_s": 32.72361413673633,
+      "cfl": 0.5303195260015606,
+      "gas_peak_Pa": 55510341.142767265,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 3.984327573891612e-18,
+      "mass_loss_kg": 1.124203692265434e-09,
+      "vapor_J": 0.011504297129935493,
+      "radiation_J": 1.0056633423001086e-05,
+      "absorbed_J": 0.03892133411087556,
+      "coupling": 0.8193965075973804,
+      "central_coupling": 0.8703198530498553,
+      "escaped": 0.1806034924025984,
+      "unresolved": 0.0,
+      "missed": 1.825076726147166e-17,
+      "mean_flow_fraction": 0.15246332908163193,
+      "mean_fine_fraction": 0.17154757017749564,
+      "regrids": 104,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 54.087857913000335
+    },
+    {
+      "case": "section3",
+      "inputs": [
+        285.0,
+        0.96,
+        67.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 5.0,
+        "step_us": 0.1,
+        "pad_um": 60.0
+      },
+      "mass_residual": 0.0,
+      "thermal_residual": 6.571383515764247e-16,
+      "optical_residual": -1.9539925233402755e-14,
+      "gas_mass_residual": -3.4486605998544883e-18,
+      "gas_energy_residual": -8.03450873083995e-16,
+      "gas_impulse_residual": 2.6953926704575523e-16,
+      "div_dt": 1.9999051646324388e-13,
+      "steps": 1875,
+      "sections": [
+        {
+          "x_um": -37.5,
+          "width_um": 111.9437909265595,
+          "depth_um": 172.66791645771667,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -17.5,
+          "width_um": 104.50364997196644,
+          "depth_um": 169.14129302585266,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 2.5,
+          "width_um": 102.28100612095926,
+          "depth_um": 160.7899892546729,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 22.5,
+          "width_um": 101.84214767185829,
+          "depth_um": 142.37782487972078,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 42.5,
+          "width_um": 101.58241824777053,
+          "depth_um": 118.97554443241837,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 10.361372678788968,
+        "depth_um": 53.6923720252983
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 39821,
+      "hot_skin_absorbed_fraction": 0.9689264118799866,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.7506799554827545,
+          "section": {
+            "width_um": 102.28100612095926,
+            "depth_um": 160.7899892546729,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 13175.0
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 102.28100612095926,
+        "depth_um": 160.7899892546729,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 102.62401114127971,
+        "depth_um": 163.42228200370522,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 102.35417535139277,
+        "depth_um": 162.0873729524721,
+        "gap_cells": 0
+      },
+      "peak_K": 5108.011433018207,
+      "boundary_K": 302.8020225616098,
+      "extrapolated_m3_s": 6.477322755783276e-17,
+      "max_displacement_um": 159.78045029462436,
+      "max_component_m_s": 27.891001509995608,
+      "cfl": 0.7115733900550341,
+      "gas_peak_Pa": 87316215.59978105,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 2.207213658909494e-17,
+      "mass_loss_kg": 7.430677293365385e-10,
+      "vapor_J": 0.007462630882664852,
+      "radiation_J": 1.1608220576348082e-05,
+      "absorbed_J": 0.03565729788543084,
+      "coupling": 0.7506799554827546,
+      "central_coupling": 0.8080157553569098,
+      "escaped": 0.24932004451354736,
+      "unresolved": 3.6784716247496966e-12,
+      "missed": 2.042398058885392e-17,
+      "mean_flow_fraction": 0.15821503496503647,
+      "mean_fine_fraction": 1.0,
+      "regrids": 0,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 196.06373750200146
+    },
+    {
+      "case": "section3",
+      "inputs": [
+        285.0,
+        0.96,
+        67.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 6.666666666666667,
+        "step_us": 0.1,
+        "pad_um": 60.0
+      },
+      "mass_residual": 0.0,
+      "thermal_residual": 1.22564053629273e-15,
+      "optical_residual": -2.1316282072803006e-14,
+      "gas_mass_residual": -2.75892847988359e-18,
+      "gas_energy_residual": -1.6434222403990805e-16,
+      "gas_impulse_residual": 1.8210291786436133e-16,
+      "div_dt": 1.4999598523582483e-13,
+      "steps": 1832,
+      "sections": [
+        {
+          "x_um": -36.66666666666667,
+          "width_um": 110.77402893190182,
+          "depth_um": 160.2150667881675,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -16.666666666666668,
+          "width_um": 108.19733133828576,
+          "depth_um": 156.0649942642229,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 3.3333333333333335,
+          "width_um": 101.67809401692988,
+          "depth_um": 148.11565904986998,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 23.333333333333336,
+          "width_um": 100.99666113892063,
+          "depth_um": 133.01152762448226,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 43.333333333333336,
+          "width_um": 100.50303448068361,
+          "depth_um": 116.35221500040923,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 10.270994451218215,
+        "depth_um": 43.86285178775826
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 25005,
+      "hot_skin_absorbed_fraction": 0.9611288076225056,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.7155269412562099,
+          "section": {
+            "width_um": 101.67809401692988,
+            "depth_um": 148.11565904986998,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 12800.000000000002
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 101.67809401692988,
+        "depth_um": 148.11565904986998,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 101.88757597835382,
+        "depth_um": 150.94476029874875,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 101.74036669668631,
+        "depth_um": 149.4833393731069,
+        "gap_cells": 0
+      },
+      "peak_K": 4947.0668310256715,
+      "boundary_K": 299.8584688707258,
+      "extrapolated_m3_s": 7.324853676117649e-17,
+      "max_displacement_um": 147.51007382358748,
+      "max_component_m_s": 21.50854871448459,
+      "cfl": 0.49248129260927836,
+      "gas_peak_Pa": 42477649.357975,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 3.886260643104732e-17,
+      "mass_loss_kg": 6.863453276322191e-10,
+      "vapor_J": 0.006901025056173156,
+      "radiation_J": 1.0592317430592907e-05,
+      "absorbed_J": 0.03398752970966997,
+      "coupling": 0.71552694125621,
+      "central_coupling": 0.7731354116150052,
+      "escaped": 0.28447305874376866,
+      "unresolved": 0.0,
+      "missed": 2.2445758532589228e-17,
+      "mean_flow_fraction": 0.16340078225995197,
+      "mean_fine_fraction": 1.0,
+      "regrids": 0,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 89.15079779500229
+    },
+    {
+      "case": "section3",
+      "inputs": [
+        285.0,
+        0.96,
+        67.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 8.0,
+        "step_us": 0.1,
+        "pad_um": 60.0
+      },
+      "mass_residual": 0.0,
+      "thermal_residual": 1.228586200061469e-15,
+      "optical_residual": -2.098321516541546e-14,
+      "gas_mass_residual": -1.5480002064776528e-18,
+      "gas_energy_residual": -6.938893903907229e-16,
+      "gas_impulse_residual": 1.3276926734738075e-16,
+      "div_dt": 1.2496824859365323e-13,
+      "steps": 1828,
+      "sections": [
+        {
+          "x_um": -36.0,
+          "width_um": 112.81095430537269,
+          "depth_um": 143.80644168957787,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -12.0,
+          "width_um": 103.1010825001236,
+          "depth_um": 143.75155447630084,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 4.0,
+          "width_um": 102.15547813411982,
+          "depth_um": 139.46436219333827,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 20.0,
+          "width_um": 101.49713366921509,
+          "depth_um": 126.78940016124136,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 44.0,
+          "width_um": 100.34860886127234,
+          "depth_um": 109.11604874825537,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 12.46234544410035,
+        "depth_um": 34.6903929413225
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 19020,
+      "hot_skin_absorbed_fraction": 0.9539158966192011,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.6852589350348468,
+          "section": {
+            "width_um": 102.15547813411982,
+            "depth_um": 139.46436219333827,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 11968.0
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 102.15547813411982,
+        "depth_um": 139.46436219333827,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 102.31876689990733,
+        "depth_um": 141.58367298091883,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 102.18848526494082,
+        "depth_um": 140.14107963004096,
+        "gap_cells": 0
+      },
+      "peak_K": 4677.088188438268,
+      "boundary_K": 298.3258044959007,
+      "extrapolated_m3_s": 7.499410705066197e-17,
+      "max_displacement_um": 128.26163118080666,
+      "max_component_m_s": 25.212087503738434,
+      "cfl": 0.3698473635885299,
+      "gas_peak_Pa": 25476642.277366955,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 5.938681591012163e-17,
+      "mass_loss_kg": 6.547573184044702e-10,
+      "vapor_J": 0.0065807421279322495,
+      "radiation_J": 1.0086006924103909e-05,
+      "absorbed_J": 0.03254979941415522,
+      "coupling": 0.6852589350348468,
+      "central_coupling": 0.7378248552617609,
+      "escaped": 0.3147410649651321,
+      "unresolved": 0.0,
+      "missed": 1.8784973576657617e-17,
+      "mean_flow_fraction": 0.17653755934471874,
+      "mean_fine_fraction": 1.0,
+      "regrids": 0,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 49.27552706999995
+    },
+    {
+      "case": "section3",
+      "inputs": [
+        285.0,
+        0.96,
+        67.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 10.0,
+        "step_us": 0.1,
+        "pad_um": 60.0
+      },
+      "mass_residual": 0.0,
+      "thermal_residual": -7.583442036279716e-16,
+      "optical_residual": -1.9761969838327786e-14,
+      "gas_mass_residual": -1.8967633299199686e-18,
+      "gas_energy_residual": -4.017254365419975e-16,
+      "gas_impulse_residual": 1.6280173592823245e-16,
+      "div_dt": 9.998502470988859e-14,
+      "steps": 1828,
+      "sections": [
+        {
+          "x_um": -35.0,
+          "width_um": 108.72397684524422,
+          "depth_um": 124.91746629851441,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -15.0,
+          "width_um": 104.62788982072652,
+          "depth_um": 124.10576305005968,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 5.0,
+          "width_um": 101.25878037636177,
+          "depth_um": 113.70042641905457,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 25.0,
+          "width_um": 99.15261941298773,
+          "depth_um": 104.9273687238653,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 45.0,
+          "width_um": 96.65642412024525,
+          "depth_um": 96.0344159723315,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 12.067552724998976,
+        "depth_um": 28.88305032618291
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 12778,
+      "hot_skin_absorbed_fraction": 0.940994156682151,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.6504969460403557,
+          "section": {
+            "width_um": 101.25878037636177,
+            "depth_um": 113.70042641905457,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 9800.0
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 101.25878037636177,
+        "depth_um": 113.70042641905457,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 103.18792897824994,
+        "depth_um": 119.29580531205396,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 102.10701666348129,
+        "depth_um": 116.66919145310324,
+        "gap_cells": 0
+      },
+      "peak_K": 4549.484809806817,
+      "boundary_K": 299.2888923070415,
+      "extrapolated_m3_s": 7.858725733332875e-17,
+      "max_displacement_um": 103.89906901621721,
+      "max_component_m_s": 18.37239785117037,
+      "cfl": 0.24886030314598875,
+      "gas_peak_Pa": 16935072.915729012,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 2.576094396449374e-16,
+      "mass_loss_kg": 6.49443433533164e-10,
+      "vapor_J": 0.006502922741195414,
+      "radiation_J": 1.047103872289121e-05,
+      "absorbed_J": 0.030898604936916894,
+      "coupling": 0.6504969460403558,
+      "central_coupling": 0.6992235354423688,
+      "escaped": 0.3495030539596245,
+      "unresolved": 0.0,
+      "missed": 1.8918200339612636e-17,
+      "mean_flow_fraction": 0.2096711412220168,
+      "mean_fine_fraction": 1.0,
+      "regrids": 0,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 26.655021391001355
+    },
+    {
+      "case": "section3",
+      "inputs": [
+        285.0,
+        0.96,
+        67.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 10.0,
+        "step_us": 0.05,
+        "pad_um": 60.0
+      },
+      "mass_residual": 0.0,
+      "thermal_residual": -2.0418103667665584e-15,
+      "optical_residual": -2.120525977034049e-14,
+      "gas_mass_residual": -8.621651499636221e-19,
+      "gas_energy_residual": 2.191229653865441e-16,
+      "gas_impulse_residual": 9.543778155977361e-17,
+      "div_dt": 4.999549730605764e-14,
+      "steps": 3657,
+      "sections": [
+        {
+          "x_um": -35.0,
+          "width_um": 109.09961135726076,
+          "depth_um": 129.41833364874668,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -15.0,
+          "width_um": 103.9548632470052,
+          "depth_um": 131.082608930275,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 5.0,
+          "width_um": 99.26897772948436,
+          "depth_um": 124.43145310219187,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 25.0,
+          "width_um": 93.28713951530628,
+          "depth_um": 111.55501259266501,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 45.0,
+          "width_um": 92.20586089004435,
+          "depth_um": 99.42366222734158,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 16.893750467216407,
+        "depth_um": 31.65894670293342
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 11771,
+      "hot_skin_absorbed_fraction": 0.9406932518891399,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.6442656269313255,
+          "section": {
+            "width_um": 99.26897772948436,
+            "depth_um": 124.43145310219187,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 10800.0
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 99.26897772948436,
+        "depth_um": 124.43145310219187,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 102.07109615891724,
+        "depth_um": 129.13988586042,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 99.86035504872994,
+        "depth_um": 126.5721035770251,
+        "gap_cells": 0
+      },
+      "peak_K": 4564.720634366313,
+      "boundary_K": 298.6549965279165,
+      "extrapolated_m3_s": 8.13540148842535e-17,
+      "max_displacement_um": 111.56230958931488,
+      "max_component_m_s": 19.478785454872114,
+      "cfl": 0.12805029422153322,
+      "gas_peak_Pa": 17928488.505568903,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 2.270535018125361e-16,
+      "mass_loss_kg": 6.228993504691922e-10,
+      "vapor_J": 0.006257133460060173,
+      "radiation_J": 9.292027691183106e-06,
+      "absorbed_J": 0.03060261727923796,
+      "coupling": 0.6442656269313256,
+      "central_coupling": 0.6887073864281823,
+      "escaped": 0.35573437306865313,
+      "unresolved": 0.0,
+      "missed": 1.9417800700694176e-17,
+      "mean_flow_fraction": 0.2026952572994407,
+      "mean_fine_fraction": 1.0,
+      "regrids": 0,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 49.414047681006195
+    },
+    {
+      "case": "section3",
+      "inputs": [
+        285.0,
+        0.96,
+        67.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 10.0,
+        "step_us": 0.025,
+        "pad_um": 60.0
+      },
+      "mass_residual": 0.0,
+      "thermal_residual": -4.092754974329358e-15,
+      "optical_residual": 1.2145839889399213e-13,
+      "gas_mass_residual": -5.690289989759906e-18,
+      "gas_energy_residual": 0.0,
+      "gas_impulse_residual": 9.721078305009787e-16,
+      "div_dt": 2.4998218368713962e-14,
+      "steps": 7308,
+      "sections": [
+        {
+          "x_um": -35.0,
+          "width_um": 108.80552833256019,
+          "depth_um": 127.73085097495994,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -15.0,
+          "width_um": 104.14446163763228,
+          "depth_um": 127.38687793282452,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 5.0,
+          "width_um": 98.26295233472212,
+          "depth_um": 123.850160087948,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 25.0,
+          "width_um": 93.20608485617359,
+          "depth_um": 110.62948228521826,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 45.0,
+          "width_um": 92.24918819051382,
+          "depth_um": 99.98906816683518,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 16.556340142046366,
+        "depth_um": 27.741782808124754
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 13350,
+      "hot_skin_absorbed_fraction": 0.9407082845961959,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.642827750144163,
+          "section": {
+            "width_um": 98.26295233472212,
+            "depth_um": 123.850160087948,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 10900.0
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 98.26295233472212,
+        "depth_um": 123.850160087948,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 102.18400988970551,
+        "depth_um": 125.61177939276035,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 99.39231313490137,
+        "depth_um": 124.55352923382875,
+        "gap_cells": 0
+      },
+      "peak_K": 4544.774680845248,
+      "boundary_K": 298.51422337442546,
+      "extrapolated_m3_s": 8.025466400003109e-17,
+      "max_displacement_um": 109.56333209132339,
+      "max_component_m_s": 16.109965325530364,
+      "cfl": 0.05978311151758149,
+      "gas_peak_Pa": 19680940.533496507,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 2.553297250040192e-16,
+      "mass_loss_kg": 6.316366520395436e-10,
+      "vapor_J": 0.006346217808847298,
+      "radiation_J": 9.213095976796873e-06,
+      "absorbed_J": 0.030534318131847746,
+      "coupling": 0.6428277501441632,
+      "central_coupling": 0.690909006713923,
+      "escaped": 0.3571722498559583,
+      "unresolved": 0.0,
+      "missed": 1.8585133432225446e-17,
+      "mean_flow_fraction": 0.18862973712111059,
+      "mean_fine_fraction": 1.0,
+      "regrids": 0,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 79.42868569299753
+    },
+    {
+      "case": "section3",
+      "inputs": [
+        285.0,
+        0.96,
+        67.0
+      ],
+      "settings": {
+        "gas_limit": 0.5,
+        "sections": true,
+        "angle_deg": 0.0,
+        "h_um": 8.0,
+        "step_us": 0.1,
+        "adaptive": true,
+        "pad_um": 60.0
+      },
+      "mass_residual": 2.0301221021717148e-16,
+      "thermal_residual": 9.832377117451307e-16,
+      "optical_residual": -2.0650148258027912e-14,
+      "gas_mass_residual": -2.064000275303537e-18,
+      "gas_energy_residual": -1.2782172980881737e-16,
+      "gas_impulse_residual": 1.1953770125076555e-16,
+      "div_dt": 1.2498643582411604e-13,
+      "steps": 1828,
+      "sections": [
+        {
+          "x_um": -36.0,
+          "width_um": 112.06250118736199,
+          "depth_um": 146.0527557042792,
+          "gap_cells": 0
+        },
+        {
+          "x_um": -12.0,
+          "width_um": 102.72440855144109,
+          "depth_um": 143.50267206236725,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 4.0,
+          "width_um": 101.80176491641825,
+          "depth_um": 137.66280712889426,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 20.0,
+          "width_um": 101.1305683735041,
+          "depth_um": 125.97754412691535,
+          "gap_cells": 0
+        },
+        {
+          "x_um": 44.0,
+          "width_um": 99.99378896922309,
+          "depth_um": 108.44779010395484,
+          "gap_cells": 0
+        }
+      ],
+      "section_range_um": {
+        "width_um": 12.068712218138899,
+        "depth_um": 37.60496560032436
+      },
+      "uniform_sections": false,
+      "window_shifts": 0,
+      "exported_heat_J": 0.0,
+      "gas_steps": 18412,
+      "hot_skin_absorbed_fraction": 0.9539088372713337,
+      "rejected": 0,
+      "passes": [
+        {
+          "start_us": 0.0,
+          "skin_start_K": 298.15,
+          "entry_K": 298.15,
+          "y_um": 0.0,
+          "coupling": 0.6850019367612409,
+          "section": {
+            "width_um": 101.80176491641825,
+            "depth_um": 137.66280712889426,
+            "gap_cells": 0,
+            "remelt_area_um2": 0.0,
+            "hot_area_um2": 11648.0
+          }
+        }
+      ],
+      "interpolated": {
+        "width_um": 101.80176491641825,
+        "depth_um": 137.66280712889426,
+        "gap_cells": 0
+      },
+      "upstream": {
+        "width_um": 102.09803408041086,
+        "depth_um": 140.51696694341678,
+        "gap_cells": 0
+      },
+      "midpoint": {
+        "width_um": 101.89279188805926,
+        "depth_um": 139.2234739450173,
+        "gap_cells": 0
+      },
+      "peak_K": 4677.088232028986,
+      "boundary_K": 298.6037110935368,
+      "extrapolated_m3_s": 7.516205465599564e-17,
+      "max_displacement_um": 126.6558560347271,
+      "max_component_m_s": 25.212089450726104,
+      "cfl": 0.37262881408668036,
+      "gas_peak_Pa": 26048047.94770362,
+      "max_gas_travel_cells": 0.5000000000000001,
+      "vapor_in_domain_kg": 7.699175190190112e-17,
+      "mass_loss_kg": 6.477683892556891e-10,
+      "vapor_J": 0.0065054268631858925,
+      "radiation_J": 1.0165655506032777e-05,
+      "absorbed_J": 0.032537591996158945,
+      "coupling": 0.685001936761241,
+      "central_coupling": 0.7368588062772188,
+      "escaped": 0.31499806323873836,
+      "unresolved": 0.0,
+      "missed": 1.8784973576657617e-17,
+      "mean_flow_fraction": 0.18352170600187537,
+      "mean_fine_fraction": 0.205050650593936,
+      "regrids": 110,
+      "warnings": [
+        "single_valued_surface",
+        "reduced_vapor",
+        "high_vapor_pressure",
+        "properties_extrapolated"
+      ],
+      "seconds": 58.42459446099383
+    }
+  ]
+}

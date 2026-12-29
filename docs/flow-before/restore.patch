@@ -1,0 +1,51 @@
+--- a/src/lpbf/flow/settings.py
++++ b/src/lpbf/flow/settings.py
+@@ -31,7 +31,7 @@
+         if not (
+             0 < self.power_W <= 1000
+             and 0.05 <= self.speed_m_s <= 5
+-            and 0 < self.beam_um <= 350
++            and 0 < self.beam_um <= 250
+         ):
+             raise ValueError("Invalid laser input")
+ 
+@@ -128,8 +128,6 @@
+             raise ValueError("Invalid vapor model")
+ 
+     def domain(self, scan):
+-        if scan.beam_um > 250:
+-            raise ValueError("Beam too wide for the flow domain")
+         if scan.beam_um < 4 * self.h_um:
+             raise ValueError("Unresolved beam")
+         air = round(220 / self.h_um)
+--- a/src/lpbf/flow/solver.py
++++ b/src/lpbf/flow/solver.py
+@@ -112,23 +112,18 @@
+             samples = self.planes.sample(m, t, index)
+             if self.observer is not None:
+                 post = m.copy()
+-            # Both operators mutate their inputs. Commit only after vapor
+-            # subcycling succeeds, including when it exhausts its step budget.
+-            velocity = self.v.copy()
+-            vapor = self.gas.copy()
+             cfl, speed, div, share = momentum.advance(
+-                m, e, t, p, depth, velocity, h, dt, bounds, scan.material, opt
+-            )
+-            if not div < 1.0e-8:
+-                raise ArithmeticError("Projection failed")
+-            balance.emit(vapor, source, depth, dt, h, scan.material, opt)
++                m, e, t, p, depth, self.v, h, dt, bounds, scan.material, opt
++            )
+         except ArithmeticError:
+             if dt <= 1.0e-10:
+                 raise
+             self.dt *= 0.5
+             self.rejected += 1
+             return
+-        self.v, self.gas = velocity, vapor
++        if not div < 1.0e-8:
++            raise ArithmeticError("Projection failed")
++        balance.emit(self.gas, source, depth, dt, h, scan.material, opt)
+         if self.observer is not None:
+             self.observer(self.time, dt, track, spot, post, t, self.v, flux, level)
+         self.planes.accept(samples)

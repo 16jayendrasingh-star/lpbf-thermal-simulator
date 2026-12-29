@@ -128,9 +128,12 @@ def bayesian_posterior_ab(grid_rows, obs_b, eval_rows):
             vals = np.array([r[key] for r in sub], dtype=float)
             order = np.argsort(vals)
             cdf = np.cumsum(weights[order])
-            q05 = float(np.interp(0.05, cdf, vals[order]))
-            q50 = float(np.interp(0.50, cdf, vals[order]))
-            q95 = float(np.interp(0.95, cdf, vals[order]))
+            idx_q = np.clip(
+                np.searchsorted(cdf, [0.05, 0.50, 0.95], side="left"),
+                0,
+                len(vals) - 1,
+            )
+            q05, q50, q95 = (float(vals[order][i]) for i in idx_q)
             mean = float(np.sum(weights * vals))
             case_out[key] = {"mean": mean, "q05": q05, "q50": q50, "q95": q95}
         peaks = np.array([r["peak_K"] for r in sub], dtype=float)
@@ -265,7 +268,11 @@ def constrained_bo_run(
             t_gp = perf_counter()
             Xu_arr = np.asarray(X_u)
             feas_y = np.array([1.0 if h["feasible"] else 0.0 for h in history])
-            ok_idx = [i for i, h in enumerate(history) if h["obj"] is not None]
+            ok_idx = [
+                i
+                for i, h in enumerate(history)
+                if h["obj"] is not None and np.isfinite(h["obj"])
+            ]
             cand_u = rng.uniform(0.0, 1.0, size=(n_candidates, d))
             # Avoid exact duplicates.
             min_dist = cdist(cand_u, Xu_arr).min(axis=1)
@@ -279,7 +286,9 @@ def constrained_bo_run(
             p_feas = np.clip(ndtr((pf_mu - 0.5) / np.maximum(pf_std, 1e-6)), 1e-4, 1.0)
 
             feas_objs = [
-                h["obj"] for h in history if h["feasible"] and h["obj"] is not None
+                h["obj"]
+                for h in history
+                if h["feasible"] and h["obj"] is not None and np.isfinite(h["obj"])
             ]
             if len(ok_idx) >= 3 and feas_objs:
                 gp_obj = MaternGP(noise=1e-4).fit(
@@ -306,7 +315,7 @@ def constrained_bo_run(
     best_trace = []
     cur = None
     for h in history:
-        if h["feasible"] and h["obj"] is not None:
+        if h["feasible"] and h["obj"] is not None and np.isfinite(h["obj"]):
             cur = h["obj"] if cur is None else min(cur, h["obj"])
         best_trace.append(cur)
     return {
@@ -350,7 +359,7 @@ def baseline_search_run(eval_fn, bounds, *, method="lhs", budget=20, seed=0):
     best_trace = []
     cur = None
     for h in history:
-        if h["feasible"] and h["obj"] is not None:
+        if h["feasible"] and h["obj"] is not None and np.isfinite(h["obj"]):
             cur = h["obj"] if cur is None else min(cur, h["obj"])
         best_trace.append(cur)
     return {

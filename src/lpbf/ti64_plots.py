@@ -449,7 +449,7 @@ def build_figures():
     )
     ax.set(
         title="Cross-Alloy Normalized Enthalpy Collapse: IN625 (bare) + Ti-6Al-4V (powder bed)",
-        xlabel="Normalized enthalpy ΔH/hₛ  (σ = D4σ/4, unfitted A: 0.30 IN625 / 0.35 Ti-6Al-4V)",
+        xlabel="Normalized enthalpy ΔH/hₛ  (σ = D4σ/4; unfitted A: 0.30/0.35; T_ref/Tₛ: IN625 0.66, Ti-6Al-4V 0.58)",
         ylabel="Measured melt-pool aspect ratio (D/W)",
     )
     ax.legend(fontsize=8.2, frameon=True, framealpha=0.92)

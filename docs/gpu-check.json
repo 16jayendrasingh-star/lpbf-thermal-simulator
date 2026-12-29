@@ -1,0 +1,64 @@
+{
+  "device": "NVIDIA GeForce RTX 3050 A Laptop GPU",
+  "cupy": "14.3.0",
+  "projection_cpu_s": 0.06910061600137851,
+  "projection_cuda_s": 0.0047311300004366785,
+  "projection_speedup": 14.605520456001123,
+  "max_difference": 2.4424906541753444e-15,
+  "short_track": {
+    "cpu": {
+      "elapsed_s": 2.6538567539973883,
+      "result": {
+        "warnings": [
+          "single_hit_optics",
+          "diffuse_interface",
+          "equal_density_carrier",
+          "properties_extrapolated"
+        ],
+        "steps": 89,
+        "h_um": 10.0,
+        "depth_um": 80.0,
+        "width_um": 80.0,
+        "peak_K": 4289.735848669076,
+        "boundary_K": 298.1579550410598,
+        "max_column_deficit_um": 70.35504116626349,
+        "mass_loss_kg": 5.983918704140794e-11,
+        "thermal_residual": 1.1989944859554906e-15,
+        "mass_residual": 0.0,
+        "div_dt": 3.4638958368304885e-16,
+        "absorbed_J": 0.002849999999999996,
+        "vapor_J": 0.0005386247922992789,
+        "radiated_J": 3.0924560576650885e-07,
+        "max_component_m_s": 10.542512618546077,
+        "cfl": 0.5468205978872182
+      }
+    },
+    "cuda": {
+      "elapsed_s": 5.815893047998543,
+      "result": {
+        "warnings": [
+          "single_hit_optics",
+          "diffuse_interface",
+          "equal_density_carrier",
+          "properties_extrapolated"
+        ],
+        "steps": 89,
+        "h_um": 10.0,
+        "depth_um": 80.0,
+        "width_um": 80.0,
+        "peak_K": 4289.735848669076,
+        "boundary_K": 298.1579550410598,
+        "max_column_deficit_um": 70.35504116626313,
+        "mass_loss_kg": 5.983918704140796e-11,
+        "thermal_residual": 1.5415643390856307e-15,
+        "mass_residual": 0.0,
+        "div_dt": 2.5757174171303635e-16,
+        "absorbed_J": 0.002849999999999996,
+        "vapor_J": 0.0005386247922992793,
+        "radiated_J": 3.092456057665089e-07,
+        "max_component_m_s": 10.542512618546088,
+        "cfl": 0.5468205978872146
+      }
+    }
+  }
+}

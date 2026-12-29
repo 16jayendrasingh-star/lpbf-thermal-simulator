@@ -37,7 +37,7 @@ Sweeping $P \in [60, 360]\text{ W}$ and $v \in [0.2, 2.0]\text{ m/s}$ ($11 \time
 
 - **121 / 121 converged**, `0` failures, `0` boundary-heating warnings, **max $|\text{energy residual}| = 5.55 \times 10^{-16}$**.
 - Regime counts at $H = 90\text{ µm}$, $L = 30\text{ µm}$: **15** conduction window, **65** lack of fusion, **31** balling risk ($L/W > \pi$), **3** keyhole risk ($\Delta H / h_s \ge 30$ or $D/W \ge 0.5$), **7** no melt.
-- **85 / 121** cells exceed the 3186.15 K nickel boiling proxy (never clamped); **3** high-power/slow cells had melt tails extending past the length-measurement window (`length_um = null`, retained transparently).
+- **85 / 121** cells exceed the 3186.15 K nickel boiling proxy (never clamped); **3** lowest-power, fastest `no_melt` cells — `(60 W, 1.4 m/s)`, `(60 W, 1.7 m/s)`, and `(60 W, 2.0 m/s)` — never reached solidus (`W = 0.0`, `D = 0.0`, `peak_face_K = 1549.3 / 1464.1 / 1398.7 K < 1563.15 K`, `length_um = null`).
 
 ## 4. Zero-Tuning Keyhole Collapse Test (34 NIST IN625 Tracks)
 

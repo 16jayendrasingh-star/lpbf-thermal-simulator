@@ -6,6 +6,7 @@ summary to ``docs/v2_printability_in625.json``.
 """
 
 import json
+import os
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 from hashlib import sha256
@@ -491,7 +492,7 @@ def run_stage1():
     # Warm up Numba kernel before threading.
     resolved_run(179.2, 0.8, BEAM_D4SIGMA_UM, MESH_UM, STEP_US, "control", MARGIN_UM)
     coords = [(p, v) for p in POWERS_W for v in SPEEDS_M_S]
-    with ThreadPoolExecutor(10) as pool:
+    with ThreadPoolExecutor(min(10, os.cpu_count() or 1)) as pool:
         grid = list(pool.map(_execute_cell, coords))
     analytical = _build_analytical_comparison()
     experimental = _build_experimental_regime_table()

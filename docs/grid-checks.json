@@ -1,0 +1,64 @@
+[
+  {
+    "settings": {
+      "h_um": 16.0,
+      "adaptive": true
+    },
+    "result": {
+      "refined_at_us": 2.4,
+      "warnings": [
+        "single_hit_optics",
+        "diffuse_interface",
+        "equal_density_carrier",
+        "properties_extrapolated",
+        "boundary_heating"
+      ],
+      "steps": 462,
+      "h_um": 8.0,
+      "depth_um": 112.0,
+      "width_um": 96.0,
+      "peak_K": 4548.1085674992555,
+      "boundary_K": 660.320813391471,
+      "max_column_deficit_um": 107.03163291425346,
+      "mass_loss_kg": 5.569034237607464e-10,
+      "thermal_residual": -6.594880756578933e-15,
+      "mass_residual": 0.0,
+      "div_dt": 7.105427357601001e-16,
+      "absorbed_J": 0.014250000000000028,
+      "vapor_J": 0.005018497441777551,
+      "radiated_J": 3.3964420792961745e-06,
+      "max_component_m_s": 14.517234573918321,
+      "cfl": 0.6426882785178335
+    }
+  },
+  {
+    "settings": {
+      "h_um": 8.0,
+      "pad_um": 80.0
+    },
+    "result": {
+      "warnings": [
+        "single_hit_optics",
+        "diffuse_interface",
+        "equal_density_carrier",
+        "properties_extrapolated"
+      ],
+      "steps": 461,
+      "h_um": 8.0,
+      "depth_um": 112.0,
+      "width_um": 96.0,
+      "peak_K": 4438.82334282489,
+      "boundary_K": 298.1919389318654,
+      "max_column_deficit_um": 107.51088668657707,
+      "mass_loss_kg": 5.529232042905824e-10,
+      "thermal_residual": -6.594880756578933e-15,
+      "mass_residual": 0.0,
+      "div_dt": 5.329070518200751e-16,
+      "absorbed_J": 0.014250000000000028,
+      "vapor_J": 0.0049819110583592405,
+      "radiated_J": 3.3877691216130724e-06,
+      "max_component_m_s": 11.62994207981708,
+      "cfl": 0.6570223601652307
+    }
+  }
+]

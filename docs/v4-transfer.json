@@ -1,0 +1,58 @@
+{
+  "warnings": [
+    "single_hit_optics",
+    "diffuse_interface",
+    "equal_density_carrier",
+    "properties_extrapolated",
+    "boundary_heating"
+  ],
+  "steps": 457,
+  "h_um": 8.0,
+  "depth_um": 104.0,
+  "width_um": 96.0,
+  "peak_K": 4506.712613313441,
+  "boundary_K": 501.9616409448762,
+  "max_column_deficit_um": 99.87547227293427,
+  "mass_loss_kg": 5.2429951043521e-10,
+  "thermal_residual": -6.454564144736827e-15,
+  "mass_residual": 0.0,
+  "div_dt": 3.8441472227646044e-16,
+  "absorbed_J": 0.01425000000000003,
+  "vapor_J": 0.0047036559571105785,
+  "radiated_J": 3.6952332991675177e-06,
+  "max_component_m_s": 9.383731155186464,
+  "cfl": 0.5374347220796782,
+  "inputs": [
+    285,
+    0.96,
+    72
+  ],
+  "v3": {
+    "warnings": [
+      "melt_limit_active",
+      "steep_wall",
+      "above_boiling_proxy"
+    ],
+    "contact_steps": 3620,
+    "steps": 11250,
+    "coupling": 0.3324815721569911,
+    "escape": 0.6675184278430015,
+    "unresolved": 0.0,
+    "input_J_m": 296.8749994142146,
+    "stored_J_m": 45.85702246415938,
+    "vapor_J_m": 52.816818025049,
+    "radiation_J_m": 0.03162605012899013,
+    "thermal_residual": -2.1923609170206478e-14,
+    "optical_residual": -7.438494264988549e-15,
+    "speed_max_m_s": 4.748666715456709,
+    "peak_K": 4290.6707302982395,
+    "max_slope": 4.184794131344397,
+    "max_displacement_um": 18.436166990839347,
+    "volume_drift_m2": 1.395910297075087e-24,
+    "edge_K": 298.6255309124185,
+    "width_um": 128.0,
+    "max_remap_substeps": 1,
+    "fusion_depth_um": 41.526949814618405,
+    "fusion_width_um": 128.0
+  }
+}

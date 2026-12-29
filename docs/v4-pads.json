@@ -1,0 +1,66 @@
+{
+  "source": "2cfaac96aaca3dabb77b7029f842cdcc7e75c5a2cf3577d0734823246364a931",
+  "forecast": "f31c78047ec48e6744521089913861c656ab0586296a0da200d59f821952ddfb",
+  "results": [
+    {
+      "axis": "X",
+      "metric": "depth_um",
+      "rows": 94,
+      "matched": 94,
+      "max_position_range": 0.23095298055581037,
+      "cold": {
+        "mae": 21.00191051928283,
+        "bias": -20.969409961653916
+      },
+      "memory": {
+        "mae": 18.77357629899452,
+        "bias": -18.741075741365606
+      }
+    },
+    {
+      "axis": "X",
+      "metric": "width_um",
+      "rows": 94,
+      "matched": 94,
+      "max_position_range": 0.1080211906155929,
+      "cold": {
+        "mae": 27.002214637982757,
+        "bias": -27.002214637982757
+      },
+      "memory": {
+        "mae": 25.95997948264625,
+        "bias": -25.95997948264625
+      }
+    },
+    {
+      "axis": "Y",
+      "metric": "depth_um",
+      "rows": 92,
+      "matched": 92,
+      "max_position_range": 0.700314533789253,
+      "cold": {
+        "mae": 24.466343268076724,
+        "bias": -10.086973791441148
+      },
+      "memory": {
+        "mae": 23.754266666194287,
+        "bias": -6.341602977068876
+      }
+    },
+    {
+      "axis": "Y",
+      "metric": "width_um",
+      "rows": 92,
+      "matched": 92,
+      "max_position_range": 0.3275506969568563,
+      "cold": {
+        "mae": 25.58019070181254,
+        "bias": -25.58019070181254
+      },
+      "memory": {
+        "mae": 23.82840809354428,
+        "bias": -23.82840809354428
+      }
+    }
+  ]
+}

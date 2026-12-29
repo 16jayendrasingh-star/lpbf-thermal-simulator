@@ -1,6 +1,8 @@
 [project]
 name = "lpbf-thermal-simulator"
-version = "3.0.0"
+version = "4.0.0"
+description = "Research models for single-track laser melting, from conduction to free-surface flow"
+readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.12,<3.13"
@@ -19,11 +21,18 @@ dependencies = [
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
+[project.scripts]
+lpbf-simulate = "lpbf.simulate:main"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/lpbf"]
 
 [tool.hatch.build.targets.wheel.force-include]
 "configs/in718.json" = "lpbf/in718.json"
+"configs/ti64.json" = "lpbf/ti64.json"
+"configs/flow.json" = "lpbf/flow.json"
+"configs/flow-joint.json" = "lpbf/flow-joint.json"
+"configs/flow-fine.json" = "lpbf/flow-fine.json"
 
 [dependency-groups]
 dev = [

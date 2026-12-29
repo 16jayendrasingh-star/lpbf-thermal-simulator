@@ -1,0 +1,88 @@
+{
+  "solver": "8f1ae697e079528157f50d8ad318c6d521114b180d5f7a4854cf4248beaae7c2",
+  "cupy": "14.3.0",
+  "device": "NVIDIA GeForce RTX 3050 A Laptop GPU",
+  "replay": {
+    "frames": 128,
+    "samples": 4,
+    "cpu_s": 0.29944291499850806,
+    "cuda_s": 0.044957837999390904,
+    "speedup": 6.66052747026147,
+    "max_abs_errors": [
+      1.8041124150158794e-16,
+      4.6629367034256575e-15,
+      0.0
+    ]
+  },
+  "short_inputs": [
+    285.0,
+    0.96,
+    67.0
+  ],
+  "short_settings": {
+    "span_um": 40.0,
+    "cool_us": 2.0,
+    "samples": 2,
+    "integrated_beam": true
+  },
+  "short": {
+    "cpu": {
+      "seconds": 0.38187246400048025,
+      "output": {
+        "steps": 221,
+        "rejected": 0,
+        "h_um": 10.0,
+        "step_us": 0.2,
+        "depth_um": 70.0,
+        "width_um": 100.0,
+        "peak_K": 4576.674852548652,
+        "boundary_K": 298.6648797656453,
+        "max_displacement_um": 67.0000912451485,
+        "max_component_m_s": 20.43872889289066,
+        "coupling": 0.44265261785446214,
+        "unresolved": 0.0,
+        "thermal_residual": 5.572096138258821e-16,
+        "mass_residual": 0.0,
+        "optical_residual": -1.1102230246251565e-15,
+        "div_dt": 1.9972734692909918e-13,
+        "cfl": 0.5201310543932087,
+        "mass_loss_kg": 9.507738671429238e-11,
+        "vapor_J": 0.0008612143192834253,
+        "absorbed_J": 0.005256499837021738,
+        "warnings": [
+          "single_valued_surface",
+          "properties_extrapolated"
+        ]
+      }
+    },
+    "cuda": {
+      "seconds": 0.4546237479953561,
+      "output": {
+        "steps": 221,
+        "rejected": 0,
+        "h_um": 10.0,
+        "step_us": 0.2,
+        "depth_um": 70.0,
+        "width_um": 100.0,
+        "peak_K": 4576.674852548653,
+        "boundary_K": 298.6648797656453,
+        "max_displacement_um": 67.00009124514878,
+        "max_component_m_s": 20.43872889289067,
+        "coupling": 0.44265261785446214,
+        "unresolved": 0.0,
+        "thermal_residual": 1.857365379419607e-16,
+        "mass_residual": 0.0,
+        "optical_residual": -4.440892098500626e-16,
+        "div_dt": 1.9950859835689237e-13,
+        "cfl": 0.520131054393214,
+        "mass_loss_kg": 9.507738671429213e-11,
+        "vapor_J": 0.0008612143192834235,
+        "absorbed_J": 0.005256499837021738,
+        "warnings": [
+          "single_valued_surface",
+          "properties_extrapolated"
+        ]
+      }
+    }
+  }
+}
